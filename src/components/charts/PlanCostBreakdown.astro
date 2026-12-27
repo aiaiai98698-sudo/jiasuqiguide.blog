@@ -1,0 +1,54 @@
+---
+export interface PlanBreakdownItem {
+  planName: string;
+  priceText: string;
+  trafficText: string;
+  initialPayment: number | null;
+  effectiveMonthlyCost: number | null;
+  billingPeriod: string;
+  resetType: string;
+}
+export interface Props {
+  brandName: string;
+  plans: PlanBreakdownItem[];
+}
+const { brandName, plans } = Astro.props;
+---
+<figure class="chart-card">
+  <h3 class="chart-title">{brandName} 套餐首付与周期拆分对照表</h3>
+  <p class="chart-sub">原始资料价摘录（2026-12-27）｜明确区分“实际首次付款”与“折算月均”，待结算页核验</p>
+  <div class="table-wrap" style="margin-bottom:8px;">
+    <table>
+      <thead>
+        <tr>
+          <th>套餐名称</th>
+          <th>资料标价</th>
+          <th>实际首付</th>
+          <th>折算月均</th>
+          <th>周期属性</th>
+          <th>流量与重置摘要</th>
+        </tr>
+      </thead>
+      <tbody>
+        {plans.map((p) => (
+          <tr>
+            <td><strong>{p.planName}</strong></td>
+            <td class="num">{p.priceText}</td>
+            <td class="num">{p.initialPayment !== null ? `${p.initialPayment} 元` : '未知'}</td>
+            <td class="num">{p.effectiveMonthlyCost !== null ? `${p.effectiveMonthlyCost.toFixed(2)} 元/月` : '不适用（按次/非月均）'}</td>
+            <td>{p.billingPeriod}</td>
+            <td>{p.trafficText}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <figcaption class="chart-foot">提示：年付折算月均不等同于可单月按该价格购买；一次性套餐流量为总计额度，不按月刷新。</figcaption>
+</figure>
+
+<style>
+  .chart-card { margin: 24px 0; padding: 20px; background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+  .chart-title { margin: 0 0 4px; font-size: 1.06rem; }
+  .chart-sub { margin: 0 0 12px; font-size: 0.82rem; color: var(--color-ink-muted); }
+  .chart-foot { font-size: 0.82rem; color: var(--color-ink-muted); }
+</style>

@@ -1,0 +1,119 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+import DurationComparison from '../components/charts/DurationComparison.astro';
+import BillingCoverageChart from '../components/charts/BillingCoverageChart.astro';
+import BillingOverlapMatrix from '../components/charts/BillingOverlapMatrix.astro';
+import ActiveDayCostChart from '../components/charts/ActiveDayCostChart.astro';
+import { BILLING_PILLAR_SECTIONS } from '../content/buying/billing-pillar';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '选购指南', href: '/recommend/' },
+  { name: '收费方式', href: '/billing/' },
+];
+
+const faqs = [
+  {
+    question: '年付折合 8.25 元/月，能按这个价格只买一个月吗？',
+    answer: '不能。折算月均只是把年付实际首付除以 12 个月得到的分摊参考值，绝大多数年付特惠档并不支持单月购买。选购时必须先核对“实际首次付款金额”是否在预算内。',
+  },
+  {
+    question: '按小时计费的加速器一定比包月更省钱吗？',
+    answer: '不一定。每周仅使用 1–3 天且确认支持手动暂停、有效期内能用完时，计时通常更有优势；但若每天高频使用、经常忘记暂停，或赠送时长不可暂停，包月/季付的封顶成本往往更可控。',
+  },
+  {
+    question: '为什么 79 家机场品牌研究中的 33/79 不能理解为“33 家当前全部在售”？',
+    answer: '33/79（41.77%）是对 2026-12-27 原始资料价格栏同时出现“/年”和“/次”文字的品牌数复算结果，属于静态资料文字统计，未逐一核查实时结算页库存与线上可购状态。',
+  },
+  {
+    question: '一次性流量包里的“共 247 GB”和“每月 168 GB”有什么本质区别？',
+    answer: '一次性流量包是买断一份总池子，随用随扣、用完即止，不会按月重新补满；周期套餐则是每期（如每 30 天或自然月 1 日）清空上期余额并重新下发当期额度。',
+  },
+  {
+    question: '如果某个月完全没用加速器（使用 0 天），有效使用日成本怎么算？',
+    answer: '在数学和本站规范中，分母为 0 时有效使用日成本严格标记为“不可计算”，绝不输出 Infinity 或 NaN；该周期内已支付且不可结转的周期费用属于 100% 闲置支出。',
+  },
+];
+---
+<TopicLayout
+  title="加速器怎么收费？按小时、包月、年付与按流量计费完整选购指南｜加速器指南"
+  description="万字级加速器收费机制全景指南：深度拆解按小时暂停条件、包月/年付首付与折算月均、一次性流量与周期重置、流量倍率、有效使用日成本、79家品牌33/79复算研究与避坑反例。"
+  h1="加速器怎么收费？按小时、包月、年付与按流量计费完整选购指南"
+  canonicalPath="/billing/"
+  ogImagePath="/brand/og/og-billing.png"
+  categoryLabel="选购指南"
+  contentLevel="S++ 核心支柱（万字原创）"
+  evidenceBadge="已复算研究与规则核对"
+  answerFirst="加速器与代理服务的收费方式可归为“按时长（看暂停条件与有效期）”“按周期（看实际首付、折算月均与刷新日）”与“按流量（看一次性总量与节点倍率）”三大类。没有哪一种必然最划算：必须结合你的每周使用天数、每次时长、流量规模与额外软件费用共同核算；先确认有必要买，再比真实支出。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '计费对比计算器（2–4 方案首付试算）', href: '/tools/billing/' },
+    { title: '原创研究一：79 家品牌计费调查（33/79）', href: '/research/billing-models/' },
+    { title: '原创研究二：有效使用成本模型', href: '/research/active-day-cost/' },
+    { title: '流量倍率计算器与说明', href: '/traffic/multiplier/' },
+    { title: '流量重置日历工具', href: '/traffic/reset/' },
+    { title: '退款与自动续费核对指南', href: '/renewal/' },
+  ]}
+>
+  <nav class="toc-box" aria-label="本文章节目录" data-pagefind-ignore="all">
+    <strong>本文目录（16 章完整计费机制研究）</strong>
+    <ol>
+      {BILLING_PILLAR_SECTIONS.map((sec) => (
+        <li><a href={`#${sec.id}`}>{sec.heading}</a></li>
+      ))}
+    </ol>
+  </nav>
+
+  {BILLING_PILLAR_SECTIONS.map((sec) => (
+    <section id={sec.id}>
+      <h2>{sec.heading}</h2>
+      {sec.paragraphs.map((p) => (
+        <p>{p}</p>
+      ))}
+      {sec.id === 'billing-overview' && <DurationComparison />}
+      {sec.id === 'billing-active-cost' && <ActiveDayCostChart />}
+      {sec.id === 'billing-79-study' && (
+        <>
+          <BillingCoverageChart />
+          <BillingOverlapMatrix />
+        </>
+      )}
+    </section>
+  ))}
+
+  <div class="callout" style="margin-top:28px;">
+    <strong>下一步实操：</strong>本页负责讲清全部计费规则与反例；如需代入你自己的每周使用天数、预算上限和真实报价，请直接打开 <a href="/tools/billing/">计费对比计算器</a> 进行个人化试算，或前往 <a href="/tools/needs/">需求自测工具</a> 先判断是否需要购买。
+  </div>
+</TopicLayout>
+
+<style>
+  .toc-box {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    font-size: 0.9rem;
+  }
+  .toc-box ol {
+    margin: 10px 0 0;
+    padding-left: 1.3rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 18px;
+  }
+  .toc-box a {
+    text-decoration: none;
+    color: var(--color-deep-sea);
+  }
+  .toc-box a:hover {
+    text-decoration: underline;
+    color: var(--color-teal-dark);
+  }
+  @media (max-width: 700px) {
+    .toc-box ol {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

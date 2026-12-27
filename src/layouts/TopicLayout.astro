@@ -1,0 +1,176 @@
+---
+import BaseLayout, { type BreadcrumbItem } from './BaseLayout.astro';
+import { SITE_CONFIG } from '../config/site';
+
+export interface RelatedLink {
+  title: string;
+  href: string;
+}
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface Props {
+  title: string;
+  description: string;
+  h1: string;
+  canonicalPath: string;
+  categoryLabel: string;
+  contentLevel?: string;
+  evidenceBadge?: string;
+  reviewDate?: string;
+  answerFirst: string;
+  breadcrumbs: BreadcrumbItem[];
+  relatedLinks?: RelatedLink[];
+  toolLinks?: RelatedLink[];
+  faqs?: FaqItem[];
+  pageType?: 'Article' | 'TechArticle' | 'CollectionPage' | 'WebPage' | 'Dataset';
+  extraSchemas?: Array<Record<string, unknown>>;
+  ogImagePath?: string;
+}
+
+const {
+  title,
+  description,
+  h1,
+  canonicalPath,
+  categoryLabel,
+  contentLevel = 'S 完整专题',
+  evidenceBadge = '公开资料与研究规则核对',
+  reviewDate = SITE_CONFIG.researchBaselineDate,
+  answerFirst,
+  breadcrumbs,
+  relatedLinks = [],
+  toolLinks = [
+    { title: '网络加速需求自测', href: '/tools/needs/' },
+    { title: '计费方式与首付对比', href: '/tools/billing/' },
+    { title: '使用前后体验记录', href: '/tools/experience/' },
+  ],
+  faqs = [],
+  pageType = 'Article',
+  extraSchemas = [],
+  ogImagePath = '/brand/og-cover.png',
+} = Astro.props;
+
+const schemas = [...extraSchemas];
+if (faqs.length > 0) {
+  schemas.push({
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: f.answer,
+      },
+    })),
+  });
+}
+---
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={canonicalPath}
+  breadcrumbs={breadcrumbs}
+  dateModified={reviewDate}
+  pageType={pageType}
+  extraSchemas={schemas}
+  currentPath={canonicalPath}
+  ogImagePath={ogImagePath}
+>
+  <div class="container article-layout">
+    <article class="article-prose" data-pagefind-filter={`分类:${categoryLabel}`}>
+      <nav class="breadcrumb" aria-label="面包屑导航" data-pagefind-ignore="all">
+        {breadcrumbs.map((b, i) => (
+          <>
+            {i > 0 && <span aria-hidden="true">/</span>}
+            {i === breadcrumbs.length - 1 ? (
+              <span aria-current="page">{b.name}</span>
+            ) : (
+              <a href={b.href}>{b.name}</a>
+            )}
+          </>
+        ))}
+      </nav>
+
+      <h1>{h1}</h1>
+
+      <div class="article-meta-bar" data-pagefind-ignore="all">
+        <span class="badge badge-sea">{categoryLabel}</span>
+        <span class="badge badge-aqua">{contentLevel}</span>
+        <span class="badge badge-unknown">{evidenceBadge}</span>
+        <span>复核日期：{reviewDate}</span>
+      </div>
+
+      <section class="callout-answer" aria-label="首屏核心结论">
+        <span class="answer-label">首屏直答</span>
+        <p style="margin-bottom:0">{answerFirst}</p>
+      </section>
+
+      <slot />
+
+      {faqs.length > 0 && (
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">常见问题</h2>
+          {faqs.map((faq) => (
+            <div class="faq-item">
+              <h3>{faq.question}</h3>
+              <p>{faq.answer}</p>
+            </div>
+          ))}
+        </section>
+      )}
+    </article>
+
+    <aside class="article-sidebar" aria-label="相关工具与延伸阅读" data-pagefind-ignore="all">
+      <div class="sidebar-box">
+        <h3>配套交互工具</h3>
+        <ul class="sidebar-list">
+          {toolLinks.map((t) => (
+            <li><a href={t.href}>→ {t.title}</a></li>
+          ))}
+        </ul>
+      </div>
+
+      {relatedLinks.length > 0 && (
+        <div class="sidebar-box">
+          <h3>延伸阅读与语义路径</h3>
+          <ul class="sidebar-list">
+            {relatedLinks.map((r) => (
+              <li><a href={r.href}>{r.title}</a></li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      <div class="sidebar-box">
+        <h3>证据与商业隔离说明</h3>
+        <p style="font-size:0.84rem; color:var(--color-ink-secondary); margin-bottom:10px;">
+          本站区分“资料摘录”“官方条款”“规则推导”与“个人实测”。关闭推广入口后，所有工具结论、研究数据与客观说明保持完全一致。
+        </p>
+        <a href="/methodology/" style="font-size:0.84rem; font-weight:700;">查看研究方法与口径 →</a>
+      </div>
+    </aside>
+  </div>
+</BaseLayout>
+
+<style>
+  .faq-item {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+    padding: 16px 20px;
+    margin-bottom: 12px;
+  }
+  .faq-item h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 1.05rem;
+  }
+  .faq-item p {
+    margin-bottom: 0;
+    color: var(--color-ink-secondary);
+  }
+</style>

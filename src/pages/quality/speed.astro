@@ -1,0 +1,75 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import PersonalExperienceComparison from '../../components/charts/PersonalExperienceComparison.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '体验排查', href: '/quality/speed/' },
+  { name: '网络测速', href: '/quality/speed/' },
+];
+
+const faqs = [
+  {
+    question: '为什么加速器指南不在网页里放一个“一键测速动画”？',
+    answer: '静态网页本身不具备跨地区多节点的真实测速后端。伪造滚动数字或基于单一浏览器请求的假测速动画会误导判断。本站鼓励用户使用合法的第三方专业测速平台（如 Cloudflare Speed Test）并将真实结果录入本地体验记录工具。',
+  },
+  {
+    question: '下载速度很快，为什么还是觉得网页卡、视频会议掉线？',
+    answer: '决定交互流畅度的往往是“负载下延迟（Loaded Latency）”、抖动（Jitter）与丢包率，而不只是空闲状态下的下载峰值。测速时必须同时记录这五项指标。',
+  },
+];
+---
+<TopicLayout
+  title="网络测速怎么看才科学？五项核心指标、合法测速工具与条件记录表｜加速器指南"
+  description="系统解释下载、上传、往返延迟、抖动、丢包与负载影响的真实含义，推荐合法免费测速工具，提供同条件前后对照记录方法，拒绝伪造在线测速动画。"
+  h1="如何科学做网络测速：五项核心指标与同条件记录表"
+  canonicalPath="/quality/speed/"
+  categoryLabel="体验排查"
+  contentLevel="S+ 深度专题"
+  evidenceBadge="开源与官方测速口径·零伪造测速"
+  answerFirst="科学测速不是刷出一个好看的下载最高值，而是在固定设备、固定接入方式（优先有线）与固定时间段下，同时记录“下载速率、上传速率、往返延迟、网络抖动、丢包率”以及“负载下延迟变化”。本站绝不制作虚假网页测速动画；请使用合法专业工具测得真实样本后，录入本地体验记录工具对比。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '使用前后体验记录工具', href: '/tools/experience/' },
+    { title: '原创研究三：体验前后对照方法', href: '/research/experience-method/' },
+    { title: '延迟高原因判断树', href: '/quality/latency/' },
+    { title: '晚高峰分时段排查表', href: '/quality/peak/' },
+  ]}
+>
+  <h2>一、五项测速核心指标与实际体感对应关系</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>指标名称</th>
+          <th>常用单位</th>
+          <th>主要影响的场景</th>
+          <th>常见误读提醒</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>下载速率（Download）</td><td>Mbps</td><td>大文件下载、4K 视频缓冲、游戏更新</td><td>100 Mbps ≈ 12.5 MB/s，且测速节点近不代表海外目标快</td></tr>
+        <tr><td>上传速率（Upload）</td><td>Mbps</td><td>直播推流、视频会议发流、云盘素材上传</td><td>家宽上下行严重不对称，上传占满会拖垮全屋延迟</td></tr>
+        <tr><td>往返延迟（RTT / Ping）</td><td>ms</td><td>联机游戏操作跟手度、实时语音响应</td><td>受物理地理距离光速下限约束，单次最小值无代表性</td></tr>
+        <tr><td>网络抖动（Jitter）</td><td>ms</td><td>视频会议机械音、游戏瞬移回弹</td><td>平均延迟低但抖动剧烈，实际体验往往比稳定高延迟更差</td></tr>
+        <tr><td>丢包率（Packet Loss）</td><td>%</td><td>掉线重连、画面花屏、操作无响应</td><td>需结合发送样本包数量解读；变化值优先以“个百分点”表述</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>二、融合免费资源库的合法专业测速入口</h2>
+  <p>以下为本站依据免费资源知识库核对的合法公开测速平台（访问外部站点请遵循对应服务条款）：</p>
+  <ul>
+    <li><a href="https://speed.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare Speed Test</a>：可同时展示下载、上传、空闲延迟、负载延迟（Loaded Latency）、抖动与丢包率，非常适合用来排查视频会议与晚高峰缓冲膨胀（Bufferbloat）。</li>
+    <li><a href="https://fast.com/" target="_blank" rel="noopener noreferrer">FAST.com（Netflix 官方）</a>：侧重衡量流媒体服务器直连下行速率及负载延迟，适合配合高清视频专题核对实际下行吞吐。</li>
+  </ul>
+
+  <h2>三、同条件前后对照标准示例</h2>
+  <PersonalExperienceComparison />
+
+  <h2>四、测速记录条件清单</h2>
+  <p>
+    每次测速请务必登记：本地日期与时区、设备与系统、接入方式（有线/5GHz Wi-Fi/5G 蜂窝）、测试目标节点以及当时局域网是否存在其他大流量下载。随后直接进入 <a href="/tools/experience/">体验记录工具</a> 保存并导出您的本地对照日志。
+  </p>
+</TopicLayout>

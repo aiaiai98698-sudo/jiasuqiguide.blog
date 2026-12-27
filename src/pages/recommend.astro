@@ -1,0 +1,122 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+import DurationComparison from '../components/charts/DurationComparison.astro';
+import BillingCoverageChart from '../components/charts/BillingCoverageChart.astro';
+import { RECOMMEND_PILLAR_SECTIONS } from '../content/buying/recommend-pillar';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '选购指南', href: '/recommend/' },
+  { name: '加速器推荐', href: '/recommend/' },
+];
+
+const faqs = [
+  {
+    question: '哪些情况其实根本不需要购买加速器？',
+    answer: '如果当前访问目标服务没有明确延迟、丢包或断流障碍；或卡顿来自电脑帧率掉帧、路由器穿墙信号弱、局域网被下载占满上传；又或者目标服务器本身正在维护停机，都不建议直接付费购买加速器。',
+  },
+  {
+    question: '为什么加速器指南不做“全网综合第一名”排行榜？',
+    answer: '游戏专线加速器、海外回国服务、VPN 与代理机场解决的是不同网络层的用户任务，无法用单一主观评分合并排名；更严禁把商业推广顺序伪装为客观实测质量第一。',
+  },
+  {
+    question: '新用户第一次评估加速服务，应该先买包月还是年付？',
+    answer: '优先选择无需绑卡的合法官方试用或单月最低门槛档位，在自己常用宽带与晚高峰完成同条件前后记录后再决定是否升级更长周期，切忌仅看年付折算月均便直接支付高额首付。',
+  },
+];
+---
+<TopicLayout
+  title="加速器推荐与消费选购旗舰指南｜先判断有没有必要买，再按场景与计费选对产品｜加速器指南"
+  description="加速器推荐、加速器怎么选与加速器哪个好完整消费决策指南：覆盖不购买诊断、五大产品类别决策表、八大场景匹配、首付与倍率核验、79家品牌33/79研究与六步零冲动清单。"
+  h1="加速器推荐与消费选购总览：先判断是否有必要买"
+  canonicalPath="/recommend/"
+  ogImagePath="/brand/og/og-recommend.png"
+  categoryLabel="选购指南"
+  contentLevel="S+ 核心旗舰"
+  evidenceBadge="公开规则与79家资料复算"
+  answerFirst="不存在一款适合所有人的“万能第一加速器”。正确选购顺序是：先排查是否属于无需购买的本地问题 → 再确认目标任务属于游戏联机、海外回国、合规办公还是代理流量 → 接着按每周使用频率选择计时、包月或一次性流量结构 → 最后通过官方试用或最小单月门槛记录使用前后对照，确认有效再续费。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '网络加速需求自测工具', href: '/tools/needs/' },
+    { title: '收费方式超级旗舰（1.2万+字）', href: '/billing/' },
+    { title: '计费对比计算器（含560套餐库）', href: '/tools/billing/' },
+    { title: '加速器和 VPN、代理软件区别', href: '/vpn-vs-accelerator/' },
+    { title: '真实月付套餐数据筛选页', href: '/plans/monthly/' },
+    { title: '一次性不限时流量包汇总页', href: '/plans/one-time/' },
+    { title: '79 家机场资料与评测入口', href: '/reviews/' },
+  ]}
+>
+  <nav class="toc-box" aria-label="本页目录" data-pagefind-ignore="all">
+    <strong>本文目录（8 章完整选购决策框架）</strong>
+    <ol>
+      {RECOMMEND_PILLAR_SECTIONS.map((sec) => (
+        <li><a href={`#${sec.id}`}>{sec.heading}</a></li>
+      ))}
+    </ol>
+  </nav>
+
+  {RECOMMEND_PILLAR_SECTIONS.map((sec) => (
+    <section id={sec.id}>
+      <h2>{sec.heading}</h2>
+      {sec.paragraphs.map((p) => (
+        <p>{p}</p>
+      ))}
+
+      {sec.id === 'rec-categories' && (
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>核心需求分类</th>
+                <th>对应产品类别</th>
+                <th>优先核对指标</th>
+                <th>下一步专题入口</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>PC / 手机 / 主机外服游戏联机</td><td>游戏专线加速器（计时或包月）</td><td>暂停规则、赠送时长顺序、主机硬件成本</td><td><a href="/gaming/">游戏加速器专题</a></td></tr>
+              <tr><td>海外华人访问国内影音/应用</td><td>海外回国加速服务</td><td>目标平台版权条款、支持地区、商店续费</td><td><a href="/return/">回国加速器专题</a></td></tr>
+              <tr><td>多端灵活代理与按量/周期流量</td><td>代理服务（机场）+ 第三方客户端</td><td>首付门槛、重置周期、节点倍率、软件额外费</td><td><a href="/reviews/">机场评测专题</a></td></tr>
+              <tr><td>企业合规远程办公与视频会议</td><td>本地上行优化 / 企业合规网络</td><td>持续上行带宽、网络抖动、丢包率</td><td><a href="/scenes/meeting/">视频会议专题</a></td></tr>
+              <tr><td>高清流媒体与大文件素材传输</td><td>按月大流量或高吞吐合规通道</td><td>码率流量预算、倍率损耗、持续速率</td><td><a href="/scenes/video/">高清视频</a> / <a href="/scenes/transfer/">大文件传输</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      )}
+
+      {sec.id === 'rec-pricing-transparency' && <DurationComparison />}
+      {sec.id === 'rec-evidence-and-isolation' && <BillingCoverageChart />}
+    </section>
+  ))}
+
+  <section id="rec-quick-matrix">
+    <h2>九、五类高频人群快捷决策对照</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>典型用户画像</th>
+            <th>最容易踩的坑</th>
+            <th>推荐优先行动路径</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>周末联机玩家（每周 2 天）</td><td>直接买包年导致 70%+ 天数闲置</td><td><a href="/tools/needs/">需求自测</a> → <a href="/gaming/">核对可暂停计时规则</a> → <a href="/tools/billing/">计费对比</a></td></tr>
+          <tr><td>海外华人/马来西亚中文用户</td><td>未核对版权区域即绑卡开通自动续费年卡</td><td><a href="/return/">回国边界</a> → <a href="/trial/">无绑卡试用核查</a> → <a href="/tools/experience/">前后体验记录</a></td></tr>
+          <tr><td>远程视频会议/跨国办公</td><td>只看下载峰值忽略上传带宽与抖动</td><td><a href="/scenes/meeting/">会议带宽核查</a> → <a href="/quality/jitter/">抖动排查</a> → 有线直连对照</td></tr>
+          <tr><td>4K 流媒体/AI 素材创作者</td><td>买小流量轻量年付，半月撞上限</td><td><a href="/scenes/video/">视频预算</a> / <a href="/scenes/transfer/">传输耗时</a> → <a href="/plans/monthly/">真实月付筛选</a></td></tr>
+          <tr><td>偶尔出差应急用户</td><td>买包月忘记取消续费，一年白付十个月</td><td><a href="/plans/one-time/">一次性流量包汇总</a> → <a href="/renewal/">续费取消核对</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</TopicLayout>
+
+<style>
+  .toc-box { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 16px 20px; margin-bottom: 24px; font-size: 0.9rem; }
+  .toc-box ol { margin: 10px 0 0; padding-left: 1.3rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 18px; }
+  .toc-box a { text-decoration: none; color: var(--color-deep-sea); }
+  .toc-box a:hover { text-decoration: underline; color: var(--color-teal-dark); }
+  @media (max-width: 700px) { .toc-box ol { grid-template-columns: 1fr; } }
+</style>

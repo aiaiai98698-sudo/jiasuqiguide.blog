@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-27",
+  "models": [
+    {
+      "code": "DURATION",
+      "nameZh": "按时长计费（分钟/小时）",
+      "primaryCheck": "暂停条件、赠送时长不可暂停规则、计时起点、最小扣费粒度、有效期",
+      "pauseRulePolicy": "官方未明文说明暂停资格时一律标 UNKNOWN，禁止假定支持暂停",
+      "applicableScenes": [
+        "电脑游戏",
+        "主机联机",
+        "低频周末使用"
+      ]
+    },
+    {
+      "code": "MONTHLY",
+      "nameZh": "按月周期订阅（真实月付）",
+      "primaryCheck": "刷新锚点（自然月/购买日/30天）、流量倍率、自动续费与取消入口",
+      "trueMonthlyEligibility": "仅允许可单月独立结算的档位进入真实月付榜",
+      "applicableScenes": [
+        "首月试错验证",
+        "月度高频稳定使用",
+        "高清视频/大流量"
+      ]
+    },
+    {
+      "code": "QUARTERLY",
+      "nameZh": "按季周期订阅（3个月）",
+      "primaryCheck": "实际首付金额、折算月均、单期刷新规则与退款窗口",
+      "trueMonthlyEligibility": "不可进入真实月付榜",
+      "applicableScenes": [
+        "经试用验证后的中期稳定使用"
+      ]
+    },
+    {
+      "code": "YEARLY",
+      "nameZh": "按年周期订阅（12个月）",
+      "primaryCheck": "实际首付门槛 vs 折算月均（首付÷12）、单月峰值是否超月度刷新额度",
+      "trueMonthlyEligibility": "严禁将年付折算月均（如 99元/年=8.25元/月）混入真实可单月购买榜",
+      "applicableScenes": [
+        "经充分验证且月度用量稳定的全年刚需用户"
+      ]
+    },
+    {
+      "code": "ONE_TIME_TRAFFIC",
+      "nameZh": "一次性总量流量包（按次）",
+      "primaryCheck": "总流量池用完即止（不按月刷新）、节点倍率、有效期与长期运营边界",
+      "misreadGuard": "严禁将“共 247GB”写成“每月 247GB”",
+      "applicableScenes": [
+        "临时出差",
+        "备用应急线路",
+        "极低频不规律使用"
+      ]
+    },
+    {
+      "code": "HYBRID",
+      "nameZh": "原始价格栏多周期混合",
+      "primaryCheck": "须拆解单行内所有独立计费周期与实际首付，禁止直接按出现次数等同在售 SKU",
+      "applicableScenes": [
+        "需逐项展开核对结算页"
+      ]
+    },
+    {
+      "code": "UNKNOWN",
+      "nameZh": "计费规则未知",
+      "primaryCheck": "缺失字段保留 null/未知，严禁自动填零或乐观推定",
+      "applicableScenes": [
+        "需向官方结算页核实后再纳入比较"
+      ]
+    }
+  ],
+  "formulas": {
+    "amortizedMonthlyCost": "周期实际支付总金额 ÷ 周期包含月数",
+    "effectiveDailyCost": "期间实际总支出（含额外软件/硬件首期费）÷ 实际使用天数（0天时输出不可计算，禁 Infinity/NaN）",
+    "effectiveHourlyCost": "期间实际总支出 ÷ 有效使用小时数（0小时时输出不可计算）",
+    "billedTrafficGB": "实际双向传输流量 × 节点倍率（已计费流量禁止重复乘倍率）",
+    "videoDecimalGB": "平均码率(Mbps) × 3600 × 观看小时 ÷ 8000"
+  }
+}

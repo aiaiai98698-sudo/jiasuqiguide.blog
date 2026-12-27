@@ -1,0 +1,52 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '使用场景', href: '/scenes/pc/' },
+  { name: '主机联机', href: '/scenes/console/' },
+];
+---
+<TopicLayout
+  title="主机加速器与 PS5/Xbox/Switch 联机指南｜兼容证据、家庭网络与硬件成本｜加速器指南"
+  description="客观拆解 PlayStation、Xbox 与 Switch 联机加速方案：对比电脑共享、路由器插件与专用加速盒的附加硬件成本与真实兼容边界，不推断所有服务均支持主机。"
+  h1="主机联机加速怎么选：设备兼容证据与附加硬件成本"
+  canonicalPath="/scenes/console/"
+  categoryLabel="使用场景"
+  contentLevel="S 完整专题"
+  evidenceBadge="硬件成本与兼容边界核对"
+  answerFirst="游戏主机（PlayStation、Xbox、Nintendo Switch）系统封闭，无法直接安装常规桌面加速客户端。评估主机加速时，必须把“订阅月费 + 路由器或加速盒硬件成本 + 家庭网络布线条件”合并计算；同时严禁想当然地推断所有通用机场或桌面加速器都支持主机 NAT 优化。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '游戏加速器专题', href: '/gaming/' },
+    { title: '家庭共享与多设备并发', href: '/scenes/family/' },
+    { title: '客户端选择（含 OpenWrt 软路由条件）', href: '/clients/' },
+    { title: '计费对比工具（含额外硬件/软件成本）', href: '/tools/billing/' },
+  ]}
+>
+  <h2>一、三种主机联机加速路径与附加成本对比</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>实现路径</th>
+          <th>工作原理</th>
+          <th>额外硬件/折腾成本</th>
+          <th>适用边界与限制</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>PC 客户端共享代理</strong></td><td>电脑安装游戏加速器，主机通过局域网网关/IP 指向电脑</td><td>零额外硬件，但游玩期间电脑必须全程开机</td><td>适合电脑与主机同处一室、偶发联机玩家</td></tr>
+        <tr><td><strong>路由器插件 / OpenWrt</strong></td><td>在兼容固件的路由器上安装加速插件或 OpenClash 等工具</td><td>需购买性能与固件兼容的路由器（约百元至数百元）</td><td>需核对路由器 CPU、内存与固件版本，维护门槛中等</td></tr>
+        <tr><td><strong>品牌专用主机加速盒</strong></td><td>串联在主路由与主机间的独立硬件盒子</td><td>硬件买断费 + 持续主机会员订阅费</td><td>开箱门槛低，但绑定特定品牌生态，迁移成本高</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>二、购买前必须核实的家庭网络与兼容证据</h2>
+  <ul>
+    <li><strong>优先解决 NAT 类型与有线接入：</strong>主机联机极易受多层路由（光猫路由模式 + 二级路由器）造成严格 NAT（如 Switch NAT D/F）影响，先检查有线直连与 UPnP / 光猫桥接往往比盲买加速器更治本。</li>
+    <li><strong>核实服务商主机兼容声明：</strong>不能仅因某服务标注“支持全平台”就默认支持 PS5/Xbox/Switch 联机，须查看是否提供明确的主机配置文档与 UDP 转发说明。</li>
+    <li><strong>区分下载商店加速与对战联机加速：</strong>主机商店下载大型游戏（数十至上百 GB）消耗流量巨大，若走按流量计费节点可能瞬间耗尽额度。</li>
+  </ul>
+</TopicLayout>

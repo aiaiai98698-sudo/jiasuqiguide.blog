@@ -1,0 +1,66 @@
+{
+  "runAt": "2026-12-27",
+  "mode": "OFFLINE_SAFE",
+  "autoPublish": false,
+  "autoIndexSubmit": false,
+  "stepsExecuted": 7,
+  "stepsSucceeded": 7,
+  "logs": [
+    {
+      "label": "1. 数据导入与去重",
+      "cmd": "npm run data:import",
+      "startedAt": "2026-12-27T07:50:12.896Z",
+      "endedAt": "2026-12-27T07:50:14.182Z",
+      "exitCode": 0,
+      "output": "> jiasuqiguide-blog@4.1.0 data:import\n> tsx scripts/data-import.ts\n\n[data:import] SUCCESS | Brands: 79 (promo: 34, non-promo: 45) | Plans: 560 | Clients: 28"
+    },
+    {
+      "label": "2. 79家与560行数据校验",
+      "cmd": "npm run data:validate",
+      "startedAt": "2026-12-27T07:50:14.183Z",
+      "endedAt": "2026-12-27T07:50:15.400Z",
+      "exitCode": 0,
+      "output": "> jiasuqiguide-blog@4.1.0 data:validate\n> tsx scripts/data-validate.ts\n\n[data:validate] PASS | 79 brands (34 promo / 45 non-promo isolated), 560 plans, 28 clients, 33/79 study verified."
+    },
+    {
+      "label": "3. 原创计费研究复算",
+      "cmd": "npm run research:recalculate",
+      "startedAt": "2026-12-27T07:50:15.400Z",
+      "endedAt": "2026-12-27T07:50:16.511Z",
+      "exitCode": 0,
+      "output": "> jiasuqiguide-blog@4.1.0 research:recalculate\n> tsx scripts/research-recalculate.ts\n\n[research:recalculate] PASS | Brands=79 Rows=560 | /月=71/345 | /年=55/126 | /次=42/136 | 年+次=33/79 (41.77%) | 不限时=33/103 | 一次性=16/67"
+    },
+    {
+      "label": "4. 关键词与集群审计",
+      "cmd": "npm run keywords:audit",
+      "startedAt": "2026-12-27T07:50:16.512Z",
+      "endedAt": "2026-12-27T07:50:18.203Z",
+      "exitCode": 0,
+      "output": "> jiasuqiguide-blog@4.1.0 keywords:audit\n> tsx scripts/keywords-tools.ts audit\n\n[keywords:audit] PASS | Candidates=11869 (VerifiedClues=150, Hypothesis=11719) | Clusters=406"
+    },
+    {
+      "label": "5. 页面矩阵与升级队列生成",
+      "cmd": "npm run pages:upgrade-plan",
+      "startedAt": "2026-12-27T07:50:18.203Z",
+      "endedAt": "2026-12-27T07:50:19.354Z",
+      "exitCode": 0,
+      "output": "> jiasuqiguide-blog@4.1.0 pages:upgrade-plan\n> tsx scripts/pages-tools.ts upgrade-plan\n\n[pages:upgrade-plan] PASS | 24 topics matrix, site registry, keyword ownership, cross-site audit & upgrade queue written."
+    },
+    {
+      "label": "6. SERP状态与竞品记录刷新",
+      "cmd": "npm run serp:diff",
+      "startedAt": "2026-12-27T07:50:19.354Z",
+      "endedAt": "2026-12-27T07:50:20.746Z",
+      "exitCode": 0,
+      "output": "> jiasuqiguide-blog@4.1.0 serp:diff\n> tsx scripts/serp-tools.ts diff\n\n[serp:diff] PASS | Honest NOT_RUN snapshots logged (2 markets) | 6 representative competitor studies saved."
+    },
+    {
+      "label": "7. 单元测试验证",
+      "cmd": "npm test",
+      "startedAt": "2026-12-27T07:50:20.746Z",
+      "endedAt": "2026-12-27T07:50:23.359Z",
+      "exitCode": 0,
+      "output": "> jiasuqiguide-blog@4.1.0 test\n> vitest run\n\n\n RUN  v5.1.2 <WORKSPACE_ROOT>\n\n ✓ tests/core-cases.test.ts (8 tests) 53ms\n ✓ tests/experience.test.ts (5 tests) 35ms\n ✓ tests/billing.test.ts (8 tests) 25ms\n\n Test Files  3 passed (3)\n      Tests  21 passed (21)\n   Start at  15:50:22\n   Duration  798ms (import 37%, tests 26%, transform 22%, worker 14%)"
+    }
+  ]
+}

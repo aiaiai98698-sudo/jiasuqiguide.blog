@@ -1,0 +1,41 @@
+{
+  "capturedAt": "2026-12-27",
+  "stage": "BEFORE_V3_UPGRADE",
+  "totalPages": 123,
+  "totalEffectiveHan": 82537,
+  "byLevel": {
+    "NON_SEARCH": {
+      "pages": 2,
+      "totalEffectiveHan": 98
+    },
+    "L1_CORE": {
+      "pages": 20,
+      "totalEffectiveHan": 22715
+    },
+    "L2_SUBTOPIC": {
+      "pages": 100,
+      "totalEffectiveHan": 59336
+    },
+    "L0_HOME": {
+      "pages": 1,
+      "totalEffectiveHan": 388
+    }
+  },
+  "flagships": {
+    "/billing/": 10861,
+    "/recommend/": 830,
+    "/brands/guangsuyun/": 2085,
+    "/research/billing-models/": 1027,
+    "/gaming/": 1099,
+    "/scenes/meeting/": 863,
+    "/quality/latency/": 322,
+    "/clients/": 555
+  },
+  "keywordsTotal": 10245,
+  "keywordClusters": 104,
+  "internalEdges": 10108,
+  "brokenLinks": 0,
+  "orphanPages": 0,
+  "entityEdges": 356,
+  "seoErrors": 0
+}

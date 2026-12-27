@@ -1,0 +1,13 @@
+[
+  {
+    "experimentId": "EXP-001",
+    "status": "PENDING_LIVE_DATA",
+    "hypothesis": "在计费对比页将实际首次付款与有效使用日成本同时提前展示，可提升用户停留并降低误解年付折算价的概率。",
+    "experimentURL": "/tools/billing/",
+    "controlURL": "/billing/",
+    "primaryVariable": "首付金额与有效使用日成本首屏并列卡片",
+    "observationWindow": "上线后连续 28 天（需真实授权站长/分析数据）",
+    "rollback": "恢复默认表格排序顺序",
+    "actualResult": "NOT_RUN（本期未授权公开部署与线上统计接入）"
+  }
+]

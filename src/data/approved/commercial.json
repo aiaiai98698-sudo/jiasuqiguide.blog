@@ -1,0 +1,620 @@
+{
+  "schemaVersion": "1.0",
+  "globalAffiliateDefault": true,
+  "disclosureStandard": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+  "primaryBrandId": "JC-001",
+  "entries": [
+    {
+      "brandId": "JC-001",
+      "brandName": "光速云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 1,
+      "affiliateURLRaw": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+      "couponRaw": "AMM",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "home-commercial-band",
+        "brand-detail-guangsuyun"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-002",
+      "brandName": "暮光加速",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 2,
+      "affiliateURLRaw": "https://varnexa.twilightaff.com/#/?code=D1LHglg3",
+      "couponRaw": "muguang5555",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-003",
+      "brandName": "飞猫云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 3,
+      "affiliateURLRaw": "https://guangs.flycataff.com/#/?code=6uq0Xe9y",
+      "couponRaw": "flycat888",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-004",
+      "brandName": "微风网络",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 4,
+      "affiliateURLRaw": "https://edp01.breezenetaff.com/#/?code=t3huofyI",
+      "couponRaw": "flat888",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-005",
+      "brandName": "大佬云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 5,
+      "affiliateURLRaw": "https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN",
+      "couponRaw": "dly88",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-006",
+      "brandName": "星岛梦",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 6,
+      "affiliateURLRaw": "https://guangs.xingdaomeng.com/#/?code=1TynBYnR",
+      "couponRaw": "nmw888",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-007",
+      "brandName": "极连云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 7,
+      "affiliateURLRaw": "https://guangs.jlyvipaff.com/#/?code=VM1rKGUu",
+      "couponRaw": "ji8888",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-008",
+      "brandName": "速界",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 8,
+      "affiliateURLRaw": "https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB",
+      "couponRaw": "sss1111",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-009",
+      "brandName": "隐形人",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 9,
+      "affiliateURLRaw": "https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT",
+      "couponRaw": "yxr888、moon80",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-010",
+      "brandName": "U1s1",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 10,
+      "affiliateURLRaw": "https://guangs.vipaff.cc/#/?code=xhX5X22f",
+      "couponRaw": "akaka",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-011",
+      "brandName": "唯兔云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 11,
+      "affiliateURLRaw": "https://guangs.v2yunvipaff.com/#/?code=xIutqOBA",
+      "couponRaw": "weitu666",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-012",
+      "brandName": "光年梯",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 12,
+      "affiliateURLRaw": "https://guangs.gntaff.com/#/?code=X1FoxjGE",
+      "couponRaw": "gnt6666",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-013",
+      "brandName": "快狸",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 13,
+      "affiliateURLRaw": "https://work.kuailicloud.cc/#/?code=AiqyM8oG",
+      "couponRaw": "kl888（八折）、kuaili101（三年付六折）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-014",
+      "brandName": "二猫云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 14,
+      "affiliateURLRaw": "https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW",
+      "couponRaw": "ermao5555",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-015",
+      "brandName": "Roxi",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 15,
+      "affiliateURLRaw": "https://www.roxi123.us/leon",
+      "couponRaw": "leon（邀请码）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-016",
+      "brandName": "小明Cloud",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 16,
+      "affiliateURLRaw": "https://gs.xiaomingtg.com",
+      "couponRaw": "xm688",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-017",
+      "brandName": "无忧链接",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 17,
+      "affiliateURLRaw": "https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL",
+      "couponRaw": "wuyou666",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-018",
+      "brandName": "Firefly",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 18,
+      "affiliateURLRaw": "https://vip02.fireflyaff.com/#/?code=2n7VURre",
+      "couponRaw": "firefly（新用户八折，年付版除外）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-019",
+      "brandName": "宇宙云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 19,
+      "affiliateURLRaw": "https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1",
+      "couponRaw": "YUZHOU553（新用户八折）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-020",
+      "brandName": "灵猫网络",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 20,
+      "affiliateURLRaw": "https://vip01.civetnet.com/#/?code=Xn87CtPJ",
+      "couponRaw": "lmao888、lingmao（后者八折，年付小包除外）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-021",
+      "brandName": "一翻云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 21,
+      "affiliateURLRaw": "https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r",
+      "couponRaw": "1FLYYUN（九折）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-022",
+      "brandName": "SOGO云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 22,
+      "affiliateURLRaw": "https://guangs.sogoyunaff.cc/#/?code=327Vs0w7",
+      "couponRaw": "SOGO10000、sss777（前者九折）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-023",
+      "brandName": "可信云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 23,
+      "affiliateURLRaw": "https://guangs.kosingaff.com/#/register?code=UYDtNlCY",
+      "couponRaw": "kkk333",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-024",
+      "brandName": "闪跃",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 24,
+      "affiliateURLRaw": "https://vip02.flashleapaff.com/#/?code=3lgzm9mm",
+      "couponRaw": "shanyue（闪动、飞跃、瞬移、跃迁八折）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-025",
+      "brandName": "全球云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 25,
+      "affiliateURLRaw": "https://guangs.gcvipaff.com/#/?code=Ov2nvU9C",
+      "couponRaw": "qq88、qqy7777（前者八折）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-026",
+      "brandName": "闪电鼠",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 26,
+      "affiliateURLRaw": "https://qwerty.shandianshuaff.com/#/?code=rUE75iYh",
+      "couponRaw": "sd88",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-027",
+      "brandName": "云界线",
+      "enabled": false,
+      "eligible": true,
+      "displayOrder": 27,
+      "affiliateURLRaw": null,
+      "couponRaw": "yjx888（常规套餐首单八折）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-028",
+      "brandName": "榴莲云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 28,
+      "affiliateURLRaw": "https://qwerty.liulianyunaff.com#/?code=hS5pvbfE",
+      "couponRaw": "ll88",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-029",
+      "brandName": "神行加速",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 29,
+      "affiliateURLRaw": "https://qwerty.shenxingaff.com/#/?code=gawDQqVE",
+      "couponRaw": "xs0077",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-030",
+      "brandName": "环球梯",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 30,
+      "affiliateURLRaw": "https://qwerty.huanqiutiaff.com/?code=9I4KRNPH",
+      "couponRaw": "HQ66（限量八折）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-031",
+      "brandName": "梯子云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 31,
+      "affiliateURLRaw": "https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0",
+      "couponRaw": "tiziyun",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-032",
+      "brandName": "灵动云",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 32,
+      "affiliateURLRaw": "https://varnexa.lingdongaff.com/#/?code=wZvEhEoI",
+      "couponRaw": null,
+      "couponVerified": false,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-033",
+      "brandName": "浪网（WaveNet）",
+      "enabled": true,
+      "eligible": true,
+      "displayOrder": 33,
+      "affiliateURLRaw": "https://varnexa.wavenetaff.com/#/?code=xwAM4tTd",
+      "couponRaw": null,
+      "couponVerified": false,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    },
+    {
+      "brandId": "JC-034",
+      "brandName": "边缘节点",
+      "enabled": false,
+      "eligible": true,
+      "displayOrder": 34,
+      "affiliateURLRaw": null,
+      "couponRaw": "TH888（八折，待确认）",
+      "couponVerified": true,
+      "verifiedAt": "2026-12-27",
+      "expiry": null,
+      "placements": [
+        "brand-directory-promo-group",
+        "brand-detail-page"
+      ],
+      "disclosure": "含推广链接，通过链接注册或购买可能为本站带来佣金。",
+      "approval": "APPROVED_BY_HUMAN"
+    }
+  ]
+}

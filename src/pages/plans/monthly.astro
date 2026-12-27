@@ -1,0 +1,80 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import plans from '../../data/approved/plans.json';
+import brands from '../../data/approved/brands.json';
+
+const slugByBrand = new Map(brands.map((b) => [b.brandId, b.slug]));
+
+// Strictly true monthly-purchasable plans ONLY (excludes yearly-only amortized monthly plans!)
+const trueMonthlyPlans = plans
+  .filter((p) => p.billingModel === 'MONTHLY' && p.monthlyPurchasePrice !== null)
+  .sort((a, b) => (a.monthlyPurchasePrice ?? 999999) - (b.monthlyPurchasePrice ?? 999999));
+
+const excludedYearlyCount = plans.filter((p) => p.billingModel === 'YEARLY').length;
+const uniqueBrandsCount = new Set(trueMonthlyPlans.map((p) => p.brandId)).size;
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '560条套餐价格库', href: '/plans/' },
+  { name: '真实月付套餐筛选', href: '/plans/monthly/' },
+];
+---
+<TopicLayout
+  title="真实可单月购买的机场月付套餐数据库｜严格排除仅年付折算低价｜加速器指南"
+  description="从 79 家品牌 560 条原始套餐库中严格筛出真实支持单月购买的月付套餐，自动排除所有仅年付折算月均档位，按标称首付透明排列并区分推广与非推广组。"
+  h1="真实可单月购买套餐数据库（严格排除年付折算）"
+  canonicalPath="/plans/monthly/"
+  categoryLabel="套餐"
+  contentLevel="T 程序化真实数据页"
+  evidenceBadge={`真实月付 ${trueMonthlyPlans.length} 档 · 覆盖 ${uniqueBrandsCount} 家`}
+  answerFirst={`本页从 560 条原始套餐记录中严格筛出 ${trueMonthlyPlans.length} 档“真实月付”套餐（覆盖 ${uniqueBrandsCount} 家品牌），并主动排除了 ${excludedYearlyCount} 档“仅支持年付、仅展示折算月均”的套餐（例如 99 元/年折合 8.25 元/月或 96 元/年折合 8 元/月）。本表按资料首付从低到高客观展示，推广品牌不获加权，全部资料价待结算页核验。`}
+  breadcrumbs={breadcrumbs}
+  pageType="Dataset"
+  relatedLinks={[
+    { title: '查看一次性/不限时流量包汇总', href: '/plans/one-time/' },
+    { title: '返回全部 560 条套餐总库', href: '/plans/' },
+    { title: '计费对比计算器（支持直接导入）', href: '/tools/billing/' },
+    { title: '收费方式超级旗舰指南', href: '/billing/' },
+  ]}
+>
+  <h2>一、为什么必须把“真实月付”和“年付折算月均”彻底拆开？</h2>
+  <p>
+    许多低价导购榜会把 96 元/年（折合 8 元/月）或 99 元/年（折合 8.25 元/月）直接塞进“十元以内月付推荐”，导致只想花十几二十元先测一个月晚高峰的新手点进结算页才发现必须一次性刷卡近百元。本页严格执行本站测试口径（Test Case 2）：仅纳入 <code>billingModel === MONTHLY</code> 且具备明确月付标价的记录；不同币种（CNY、USD、HKD 等）按原始币种标明，不做模糊隐式换算。
+  </p>
+
+  <h2>二、全部 {trueMonthlyPlans.length} 档真实月付原始资料表（按标价数值参考排列，待核验）</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>品牌（分组）</th>
+          <th>套餐名称</th>
+          <th>原始价格栏</th>
+          <th>币种</th>
+          <th>月付首付</th>
+          <th>流量与重置摘要</th>
+        </tr>
+      </thead>
+      <tbody>
+        {trueMonthlyPlans.map((p) => (
+          <tr>
+            <td style="white-space:nowrap;">
+              <a href={`/brands/${slugByBrand.get(p.brandId) || ''}/`}><strong>{p.brandName}</strong></a>
+              <span class="badge badge-unknown" style="margin-left:4px;">{p.promotionEligible ? '推广组' : '非推广'}</span>
+            </td>
+            <td>{p.originalPlanName}</td>
+            <td class="num">{p.sourcePriceText}</td>
+            <td class="num">{p.currency}</td>
+            <td class="num"><strong>{p.monthlyPurchasePrice}</strong></td>
+            <td>{p.sourceTrafficText}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>三、数据局限与选购提醒</h2>
+  <p>
+    表中全部标价均摘录自 2026-12-27 原始资料汇编，未经实时结算页逐一核验，亦不代表网络速度或晚高峰稳定性排序。非推广品牌（45 家组）不附带任何推广链接与购买引导。建议优先将 2 至 4 档备选导入 <a href="/tools/billing/">计费对比工具</a> 叠加您的每周使用天数核算有效日成本。
+  </p>
+</TopicLayout>

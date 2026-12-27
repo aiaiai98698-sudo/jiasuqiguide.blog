@@ -1,0 +1,38 @@
+---
+const checks = [
+  { id: 'TC-1', title: '确认试用期限与真实流量/时长上限', detail: '区分“限时 24 小时免费体验”“限量 1GB 体验”与“永久免费但限速/限节点”，不要把营销活动标语当作长期权益。' },
+  { id: 'TC-2', title: '检查是否要求绑定银行卡、支付宝免密或 Apple 订阅', detail: '凡需预先签署代扣协议的“0 元试用”，必须在日历标注扣款前至少 24 小时的取消截止时间。' },
+  { id: 'TC-3', title: '核对设备与并发限制', detail: '确认试用账号是否允许在你的目标设备（PC、手机、路由器或主机）上登录并测试同一目标服务。' },
+  { id: 'TC-4', title: '确认试用节点与正式付费节点是否同一线路池', detail: '部分服务商的免费试用池与付费专线隔离，试用结果不能直接外推为付费档位的晚高峰表现。' },
+  { id: 'TC-5', title: '在试用前先完成一次裸连基线记录', detail: '先记录关闭加速时的延迟、丢包、抖动和画质表现，再开启试用对照，避免纯凭主观印象下单。' },
+  { id: 'TC-6', title: '截图留存取消订阅路径与退款排除条款', detail: '核实取消自动续费是在官网后台、App Store 订阅管理还是第三方支付平台操作，确认生效时间。' },
+];
+---
+<section class="chart-card" aria-label="试用前核查清单">
+  <h3 class="chart-title">免费试用前六项必核清单</h3>
+  <p class="chart-sub">勾选状态仅保存在当前页面供阅读核对，不上传任何信息</p>
+  <ul class="checklist">
+    {checks.map((c) => (
+      <li class="check-item">
+        <label class="check-label">
+          <input type="checkbox" />
+          <span>
+            <strong>{c.id}｜{c.title}</strong>
+            <span class="check-detail">{c.detail}</span>
+          </span>
+        </label>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  .chart-card { margin: 24px 0; padding: 20px; background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+  .chart-title { margin: 0 0 4px; font-size: 1.06rem; }
+  .chart-sub { margin: 0 0 14px; font-size: 0.82rem; color: var(--color-ink-muted); }
+  .checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .check-item { border: 1px solid #E5EEF2; border-radius: 6px; padding: 10px 12px; background: var(--color-warm-white); }
+  .check-label { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; }
+  .check-label input { margin-top: 4px; width: 16px; height: 16px; accent-color: var(--color-teal); flex-shrink: 0; }
+  .check-detail { display: block; font-size: 0.88rem; color: var(--color-ink-secondary); margin-top: 3px; }
+</style>

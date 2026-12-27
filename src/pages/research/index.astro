@@ -1,0 +1,75 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import researchBilling from '../../data/approved/research-billing.json';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '原创研究中心', href: '/research/' },
+];
+---
+<TopicLayout
+  title="原创研究中心｜计费方式调查、有效使用成本与体验对照方法｜加速器指南"
+  description="加速器指南独立原创研究入口，公开 79 家机场品牌 560 行套餐计费结构复算、不同使用频率有效日/小时成本模型与个人体验前后对照研究方法。"
+  h1="加速器指南原创研究中心"
+  canonicalPath="/research/"
+  categoryLabel="研究"
+  contentLevel="S++ 研究总览"
+  evidenceBadge="已复算研究与公开方法"
+  answerFirst="本站原创研究坚持“单一数据源、公式可复算、缺失不虚构、与商业推广彻底隔离”。关闭全站所有推广入口时，以下三项核心研究的数据、图表与结论保持完全不变。"
+  breadcrumbs={breadcrumbs}
+  pageType="CollectionPage"
+  relatedLinks={[
+    { title: '收费方式万字核心支柱', href: '/billing/' },
+    { title: '79 家品牌资料数据库', href: '/brands/' },
+    { title: '560 条原始套餐价格库', href: '/plans/' },
+    { title: '研究方法与证据规范', href: '/methodology/' },
+  ]}
+>
+  <h2>当期三项独立原创研究</h2>
+  <div class="research-grid">
+    <article class="card">
+      <span class="badge badge-pass">研究一 · 可复算样本 N=79</span>
+      <h3><a href="/research/billing-models/">79 家机场品牌计费方式与购买周期调查</a></h3>
+      <p>
+        基于 2026-12-27 整理之 79 家品牌、560 行原始套餐价格表自动复算：价格栏含 <code>/月</code> 为 {researchBilling.unitCoverage.monthly.brands} 家（{researchBilling.unitCoverage.monthly.rows} 行），含 <code>/年</code> 为 {researchBilling.unitCoverage.yearly.brands} 家（{researchBilling.unitCoverage.yearly.rows} 行），含 <code>/次</code> 为 {researchBilling.unitCoverage.oneTime.brands} 家（{researchBilling.unitCoverage.oneTime.rows} 行），同时出现 <code>/年</code> 与 <code>/次</code> 为 <strong>{researchBilling.headlineMetric.displayFraction}（{researchBilling.headlineMetric.percentage}%）</strong>。
+      </p>
+      <a href="/research/billing-models/" class="btn btn-primary">查看完整研究与复算表 →</a>
+    </article>
+
+    <article class="card">
+      <span class="badge badge-aqua">研究二 · 7 类用户频率模型</span>
+      <h3><a href="/research/active-day-cost/">使用频率与有效支出成本研究</a></h3>
+      <p>
+        同一套 25 元/月套餐，对每天使用者而言约 0.89 元/使用日，对临时出差 3 天者则跃升至 8.33 元/使用日。系统构建 7 类独立使用场景模型，明确区分实际首付、分摊成本与跨期剩余权益。
+      </p>
+      <a href="/research/active-day-cost/" class="btn btn-primary">查看成本模型与公式 →</a>
+    </article>
+
+    <article class="card">
+      <span class="badge badge-sea">研究三 · 对照实验设计</span>
+      <h3><a href="/research/experience-method/">个人网络体验前后对照研究方法</a></h3>
+      <p>
+        定义 22 项标准化记录字段，规定同设备、同网络、同目标的归因前提，要求延迟/抖动/丢包保留变差负值、丢包变化优先以“个百分点”表达，拒绝伪造在线测速或以主观印象替代观测。
+      </p>
+      <a href="/research/experience-method/" class="btn btn-primary">查看研究方法规范 →</a>
+    </article>
+  </div>
+
+  <h2>研究纪律与局限公开</h2>
+  <ul>
+    <li><strong>不伪造排名与收录：</strong>Google 马来西亚简体中文与 Bing 中国大陆指定入口在首轮策划阶段未获得可核实自动化排名快照，本站不将普通公开检索伪装为指定市场 Top 10 报告。</li>
+    <li><strong>不伪造测速与价格趋势：</strong>在缺少多期真实复核快照前，只呈现基线版本而不拉直虚构趋势线；在无授权测试环境前，不展示未经核实的延迟排行。</li>
+    <li><strong>可独立复算：</strong>任何开发者或读者均可依据仓库内 <code>scripts/research-recalculate.ts</code> 与 <code>tests/billing.test.ts</code> 逐项复核公式与结果。</li>
+  </ul>
+</TopicLayout>
+
+<style>
+  .research-grid {
+    display: grid;
+    gap: 18px;
+    margin-block: 16px 28px;
+  }
+  .research-grid h3 {
+    margin-top: 10px;
+  }
+</style>

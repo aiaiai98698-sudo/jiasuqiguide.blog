@@ -1,0 +1,37 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+import { SITE_CONFIG } from '../config/site';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '联系纠错', href: '/contact/' },
+];
+---
+<TopicLayout
+  title="联系站长与数据纠错｜加速器指南"
+  description="通过站长 Telegram（@XXFF555333）提交价格纠错、条款更新、断链反馈与研究口径建议；声明本站仅负责站点内容纠错，不冒充任何品牌官方客服。"
+  h1="联系站长与资料纠错"
+  canonicalPath="/contact/"
+  categoryLabel="研究"
+  contentLevel="A 站点说明"
+  evidenceBadge="仅限本站内容纠错"
+  answerFirst={`如您发现本站收录的 79 家品牌套餐价格、流量重置规则、客户端官方入口、退款条款或计算公式存在过时与偏差，欢迎联系站长 Telegram：${SITE_CONFIG.adminTg} 反馈纠错。`}
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '资料来源清单', href: '/sources/' },
+    { title: '更新记录', href: '/updates/' },
+    { title: '推广披露说明', href: '/disclosure/' },
+  ]}
+>
+  <div class="callout callout-warn">
+    <strong>重要身份声明：</strong>
+    站长 Telegram <code>{SITE_CONFIG.adminTg}</code> <strong>仅用于加速器指南（jiasuqiguide.blog）本站内容纠错、资料勘误与研究交流，绝不冒充光速云或任何第三方加速品牌的官方客服</strong>。如遇订单支付、账号封禁或退款售后问题，请直接联系您实际付款的服务商官方售后通道。
+  </div>
+
+  <h2>提交纠错时建议附带的信息</h2>
+  <ol>
+    <li>涉及本站的完整页面地址（例如 <code>/brands/guangsuyun/</code> 或 <code>/billing/</code>）。</li>
+    <li>具体偏差描述（如套餐标价变更、刷新规则调整或官方仓库迁移）。</li>
+    <li>可核实的公开官方页面链接或观察日期（请勿发送包含个人订阅地址、密码、订单隐私或银行卡信息的截图）。</li>
+  </ol>
+</TopicLayout>

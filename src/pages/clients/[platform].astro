@@ -1,0 +1,122 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import clients from '../../data/approved/clients.json';
+import { CLIENT_PLATFORMS, type PlatformMeta } from '../../content/clients/platforms';
+
+export function getStaticPaths() {
+  return CLIENT_PLATFORMS.map((meta) => ({
+    params: { platform: meta.slug },
+    props: { meta },
+  }));
+}
+
+const { meta } = Astro.props as { meta: PlatformMeta };
+const matchedClients = clients.filter((c) =>
+  c.platforms.some((p) => meta.matchTokens.some((tok) => p.toLowerCase().includes(tok.toLowerCase())))
+);
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '客户端选择', href: '/clients/' },
+  { name: `${meta.label} 客户端`, href: `/clients/${meta.slug}/` },
+];
+---
+<TopicLayout
+  title={meta.title}
+  description={meta.description}
+  h1={meta.h1}
+  canonicalPath={`/clients/${meta.slug}/`}
+  categoryLabel="客户端"
+  contentLevel="A 三级平台专题"
+  evidenceBadge={`28份客户端库筛选 · 命中 ${matchedClients.length} 款`}
+  answerFirst={meta.answerFirst}
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '返回全平台客户端总览（28款）', href: '/clients/' },
+    { title: '计费对比工具（计入额外软件费用）', href: '/tools/billing/' },
+    { title: '加速器和 VPN、代理软件区别', href: '/vpn-vs-accelerator/' },
+    { title: '家庭多设备共享与主机联机', href: '/scenes/family/' },
+  ]}
+>
+  <h2>一、{meta.label} 平台核心费用门槛与核查清单</h2>
+  <p><strong>软件授权费用特征：</strong>{meta.costBarrier}</p>
+  <ul>
+    {meta.keyChecks.map((ck) => (
+      <li>{ck}</li>
+    ))}
+  </ul>
+
+  <h2>二、{meta.label} 平台已收录客户端对照表（共 {matchedClients.length} 款）</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>客户端名称</th>
+          <th>主要内核</th>
+          <th>核心研究方向</th>
+          <th>软件费用与授权说明</th>
+          <th>官方入口</th>
+        </tr>
+      </thead>
+      <tbody>
+        {matchedClients.map((c) => (
+          <tr>
+            <td><strong>{c.name}</strong></td>
+            <td>{c.core}</td>
+            <td>{c.researchFocus}</td>
+            <td>{c.licenseOrPrice}</td>
+            <td>
+              {c.officialUrl.startsWith('http') ? (
+                <a href={c.officialUrl} target="_blank" rel="noopener noreferrer">官方项目/商店</a>
+              ) : (
+                <span>以官方商店为准</span>
+              )}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>三、各客户端关键事实问答（源自知识库 V2.0）</h2>
+  {matchedClients.slice(0, 6).map((c) => (
+    <section class="client-qa-card">
+      <h3>{c.name}（资料核对：{c.checkedAt}）</h3>
+      <p>{c.summary}</p>
+      {c.qa.length > 0 && (
+        <ul>
+          {c.qa.slice(0, 2).map((item) => (
+            <li><strong>{item.q}</strong> {item.a}</li>
+          ))}
+        </ul>
+      )}
+    </section>
+  ))}
+
+  <h2>四、切换查看其他操作系统平台</h2>
+  <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;">
+    {CLIENT_PLATFORMS.map((p) => (
+      <a
+        href={`/clients/${p.slug}/`}
+        class:list={['btn', p.slug === meta.slug ? 'btn-primary' : 'btn-outline']}
+        style="padding:6px 12px; font-size:0.86rem;"
+      >
+        {p.label}
+      </a>
+    ))}
+  </div>
+</TopicLayout>
+
+<style>
+  .client-qa-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+    margin-bottom: 12px;
+  }
+  .client-qa-card h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+  }
+</style>

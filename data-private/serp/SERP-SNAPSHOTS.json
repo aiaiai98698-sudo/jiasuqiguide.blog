@@ -1,0 +1,38 @@
+[
+  {
+    "snapshotId": "SERP-2026-12-27-MY-GOOGLE-ZH-DESKTOP",
+    "query": "首轮20词批量校准",
+    "engine": "google",
+    "requestedMarket": "MY",
+    "observedMarket": "NOT_CAPTURED",
+    "language": "zh-CN",
+    "device": "desktop",
+    "timestamp": "2026-12-27T08:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "source": "planning-phase-disclosure",
+    "personalization": "off",
+    "targetDepth": 10,
+    "actualCount": 0,
+    "completeness": "NOT_RUN",
+    "failureReason": "本期未接入付费 SERP API，且严格禁止自动绕过搜索引擎验证码或反爬限流；保留合法 CSV/JSON 人工采样导入接口。",
+    "evidencePath": "data-private/serp/SERP-SNAPSHOTS.json"
+  },
+  {
+    "snapshotId": "SERP-2026-12-27-CN-BING-ZH-DESKTOP",
+    "query": "首轮20词批量校准",
+    "engine": "bing",
+    "requestedMarket": "CN",
+    "observedMarket": "NOT_CAPTURED",
+    "language": "zh-CN",
+    "device": "desktop",
+    "timestamp": "2026-12-27T08:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "source": "planning-phase-disclosure",
+    "personalization": "off",
+    "targetDepth": 10,
+    "actualCount": 0,
+    "completeness": "NOT_RUN",
+    "failureReason": "Bing 中国大陆指定入口本轮未获得可核实排名快照；待站长平台授权或人工采样导入后计算。",
+    "evidencePath": "data-private/serp/SERP-SNAPSHOTS.json"
+  }
+]

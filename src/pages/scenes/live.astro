@@ -1,0 +1,38 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import LiveStreamBudgetTool from '../../components/tools/LiveStreamBudgetTool.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '使用场景', href: '/scenes/pc/' },
+  { name: '直播推流', href: '/scenes/live/' },
+];
+---
+<TopicLayout
+  title="直播推流需要多少上传速度？码率预算、持续上行与防丢帧排查｜加速器指南"
+  description="拆解直播推流的视频码率、音频码率、持续上行余量与网络抖动要求，内置直播推流上行带宽预算计算器，帮助开播前核对链路稳定性。"
+  h1="直播推流需要多少上传速度：码率预算与防掉帧核对"
+  canonicalPath="/scenes/live/"
+  categoryLabel="使用场景"
+  contentLevel="S 完整专题"
+  evidenceBadge="推流参数公式与模拟工具"
+  answerFirst="直播推流卡顿与掉帧的决定性瓶颈几乎永远在“持续上传带宽不足”与“晚高峰上行抖动/丢包”。建议按（视频码率 + 音频码率）× 1.35 至 1.5 倍安全余量预留持续上行带宽；例如 6000 kbps 视频 + 160 kbps 音频推流，建议稳定上行不低于 9.24 Mbps，且绝对避免使用不稳定无线连接开播。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '网络抖动怎么测试与解读', href: '/quality/jitter/' },
+    { title: '网络丢包率排查', href: '/quality/loss/' },
+    { title: '网络测速与负载测试方法', href: '/quality/speed/' },
+    { title: '晚高峰分时段记录', href: '/quality/peak/' },
+  ]}
+>
+  <h2>一、直播推流上行带宽预算计算器</h2>
+  <LiveStreamBudgetTool />
+
+  <h2>二、影响推流稳定性的四项关键指标</h2>
+  <ul>
+    <li><strong>持续上行 ≠ 测速瞬间峰值：</strong>普通测速跑出的 30 Mbps 峰值可能在持续高负载推流 10 分钟后回落或剧烈波动，开播前应在同晚间时段做持续压力观察。</li>
+    <li><strong>丢帧分为“编码丢帧”与“网络丢帧”：</strong>OBS 等推流软件的统计面板会明确区分渲染延迟、编码过载与网络丢帧；只有确认“网络丢帧”占比上升时，才归因于网络链路问题。</li>
+    <li><strong>遵守各平台当前官方码率上限：</strong>不同直播平台（如 B站、抖音、Twitch、YouTube Live）对 1080p60 与 4K 推流设定了各自的最大视频码率、关键帧间隔（通常 2 秒）与音频上限，请以平台最新创作者文档为准，盲目拉高码率反而会被服务器拒收或强制转码。</li>
+    <li><strong>跨区推流需谨慎核对合规与流量消耗：</strong>6 Mbps 推流每小时约消耗 2.7 GB 上行流量，若叠加高倍率跨境链路，单月常态开播将产生数百 GB 计费流量。</li>
+  </ul>
+</TopicLayout>

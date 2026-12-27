@@ -1,0 +1,1056 @@
+{
+  "expectIndexable": false,
+  "checkedPages": 131,
+  "errorCount": 0,
+  "errors": [],
+  "pages": [
+    {
+      "route": "/404.html",
+      "title": "页面未找到（404）｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/404.html",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/about/",
+      "title": "关于加速器指南（AccelGuide）｜独立定位与跨站分工｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/about/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/billing/",
+      "title": "加速器怎么收费？按小时、包月、年付与按流量计费完整选购指南｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/billing/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/breezenet/",
+      "title": "微风网络（JC-004）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/breezenet/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/civetnet/",
+      "title": "灵猫网络（JC-020）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/civetnet/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/dalaoyun/",
+      "title": "大佬云（JC-005）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/dalaoyun/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/edgenova/",
+      "title": "边缘节点（JC-034）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/edgenova/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/ermaoyun/",
+      "title": "二猫云（JC-014）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/ermaoyun/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/firefly/",
+      "title": "Firefly（JC-018）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/firefly/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/flashleap/",
+      "title": "闪跃（JC-024）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/flashleap/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/flycat/",
+      "title": "飞猫云（JC-003）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/flycat/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/globalcloud/",
+      "title": "全球云（JC-025）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/globalcloud/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/guangnianti/",
+      "title": "光年梯（JC-012）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/guangnianti/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/guangsuyun/",
+      "title": "光速云独立深度评测（JC-001）｜7档套餐首付、盈亏平衡、客户端成本与证据边界｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/guangsuyun/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/huanqiuti/",
+      "title": "环球梯（JC-030）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/huanqiuti/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/",
+      "title": "79家机场品牌资料数据库｜推广34家与非推广45家完整档案｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/invisible/",
+      "title": "隐形人（JC-009）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/invisible/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-035/",
+      "title": "魔戒（JC-035）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-035/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-036/",
+      "title": "良心云（JC-036）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-036/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-037-sakuracat/",
+      "title": "SakuraCat（JC-037）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-037-sakuracat/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-038-ikuuu/",
+      "title": "iKuuu（JC-038）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-038-ikuuu/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-039-glados/",
+      "title": "GLaDOS（JC-039）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-039-glados/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-040/",
+      "title": "飞鸟云（JC-040）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-040/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-041-cocoduck/",
+      "title": "COCODUCK 小黄鸭（JC-041）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-041-cocoduck/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-042/",
+      "title": "一分机场（JC-042）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-042/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-043-mitce/",
+      "title": "Mitce（JC-043）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-043-mitce/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-044-night-furyx/",
+      "title": "夜煞云 Night Furyx（JC-044）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-044-night-furyx/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-045-riolu/",
+      "title": "Riolu 精灵学院（JC-045）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-045-riolu/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-046/",
+      "title": "丛雨云（JC-046）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-046/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-047-fscloud/",
+      "title": "FSCloud（JC-047）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-047-fscloud/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-048/",
+      "title": "一元机场（JC-048）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-048/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-049-mesl-cloud/",
+      "title": "MESL Cloud（JC-049）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-049-mesl-cloud/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-050-xfltd/",
+      "title": "XFLTD 养鸡场（JC-050）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-050-xfltd/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-051/",
+      "title": "大哥云（JC-051）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-051/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-052-bitz-net/",
+      "title": "Bitz+Net（JC-052）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-052-bitz-net/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-053-cokecloud/",
+      "title": "CokeCloud（JC-053）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-053-cokecloud/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-054-liltpupu/",
+      "title": "LiltPupu 千速喵（JC-054）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-054-liltpupu/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-055-ykkcloud/",
+      "title": "YkkCloud（JC-055）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-055-ykkcloud/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-056-catnet/",
+      "title": "CatNet（JC-056）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-056-catnet/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-057/",
+      "title": "小鲤鱼（JC-057）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-057/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-058/",
+      "title": "雨燕云（JC-058）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-058/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-059-bigme/",
+      "title": "BigME 大米机场（JC-059）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-059-bigme/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-060-justmysocks/",
+      "title": "JustMySocks（JC-060）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-060-justmysocks/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-061-taishan-net/",
+      "title": "TaiShan Net（JC-061）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-061-taishan-net/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-062-wgetcloud/",
+      "title": "WgetCloud（JC-062）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-062-wgetcloud/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-063/",
+      "title": "果粒橙（JC-063）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-063/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-064-cyberguard-cg/",
+      "title": "CyberGuard（CG 加速器）（JC-064）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-064-cyberguard-cg/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-065/",
+      "title": "一枝红杏（JC-065）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-065/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-066-nexitally/",
+      "title": "Nexitally 奶昔（JC-066）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-066-nexitally/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-067-tag/",
+      "title": "TAG（JC-067）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-067-tag/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-068-cylink/",
+      "title": "次元链接 Cylink（JC-068）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-068-cylink/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-069/",
+      "title": "青云梯（JC-069）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-069/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-070-fastlink/",
+      "title": "FastLink（JC-070）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-070-fastlink/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-071-amytelecom/",
+      "title": "AmyTelecom（JC-071）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-071-amytelecom/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-072/",
+      "title": "狗狗加速（JC-072）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-072/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-073-flowercloud/",
+      "title": "FlowerCloud（JC-073）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-073-flowercloud/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-074-ssrdog/",
+      "title": "SSRDOG（JC-074）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-074-ssrdog/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-075/",
+      "title": "悠兔（JC-075）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-075/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-076-infiniport/",
+      "title": "Infiniport（JC-076）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-076-infiniport/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-077/",
+      "title": "泡泡狗（JC-077）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-077/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-078-fatcat/",
+      "title": "FATCAT 肥猫云（JC-078）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-078-fatcat/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jc-079/",
+      "title": "飞机云（JC-079）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jc-079/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/jilianyun/",
+      "title": "极连云（JC-007）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/jilianyun/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/kexinyun/",
+      "title": "可信云（JC-023）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/kexinyun/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/kuaili/",
+      "title": "快狸（JC-013）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/kuaili/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/lingdongcloud/",
+      "title": "灵动云（JC-032）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/lingdongcloud/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/liulianyun/",
+      "title": "榴莲云（JC-028）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/liulianyun/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/roxi/",
+      "title": "Roxi（JC-015）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/roxi/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/shandianshu/",
+      "title": "闪电鼠（JC-026）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/shandianshu/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/shenxing/",
+      "title": "神行加速（JC-029）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/shenxing/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/sogoyun/",
+      "title": "SOGO云（JC-022）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/sogoyun/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/speedworld/",
+      "title": "速界（JC-008）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/speedworld/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/tiziyun/",
+      "title": "梯子云（JC-031）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/tiziyun/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/twilight/",
+      "title": "暮光加速（JC-002）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/twilight/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/u1s1/",
+      "title": "U1s1（JC-010）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/u1s1/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/wavenet/",
+      "title": "浪网（WaveNet）（JC-033）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/wavenet/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/weitu/",
+      "title": "唯兔云（JC-011）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/weitu/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/worryfree/",
+      "title": "无忧链接（JC-017）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/worryfree/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/xiaoming-cloud/",
+      "title": "小明Cloud（JC-016）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/xiaoming-cloud/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/xingdaomeng/",
+      "title": "星岛梦（JC-006）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/xingdaomeng/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/yifanyun/",
+      "title": "一翻云（JC-021）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/yifanyun/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/yunjiexian/",
+      "title": "云界线（JC-027）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/yunjiexian/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/brands/yuzoucloud/",
+      "title": "宇宙云（JC-019）资料档案与套餐核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/brands/yuzoucloud/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/clients/android/",
+      "title": "Android 安卓代理客户端怎么选｜v2rayNG / FlClash / Karing / sing-box 对照｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/clients/android/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/clients/",
+      "title": "加速器与代理客户端选择指南｜12款主流客户端费用、平台与内核对照｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/clients/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/clients/ios/",
+      "title": "iOS 苹果代理客户端怎么选｜Shadowrocket / Stash / Quantumult X / Surge 额外费用｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/clients/ios/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/clients/linux/",
+      "title": "Linux 代理客户端怎么选｜DEB/RPM/AppImage 与 v2rayA/Clash Verge Rev 对照｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/clients/linux/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/clients/macos/",
+      "title": "macOS / Mac 代理客户端怎么选｜开源免费与 Surge Mac 付费成本对比｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/clients/macos/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/clients/openwrt/",
+      "title": "OpenWrt 软路由客户端怎么选｜OpenClash / PassWall2 / HomeProxy 硬件与固件门槛｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/clients/openwrt/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/clients/windows/",
+      "title": "Windows 加速器与代理客户端怎么选｜Clash Verge Rev / v2rayN / FlClash 费用与门槛｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/clients/windows/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/contact/",
+      "title": "联系站长与数据纠错｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/contact/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/disclosure/",
+      "title": "商业推广披露与客观研究隔离声明｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/disclosure/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/gaming/",
+      "title": "游戏加速器选购与计费深度指南｜时长暂停、赠送规则与多端成本对照｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/gaming/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/",
+      "title": "加速器指南｜加速器推荐、游戏加速器对比与网络体验研究",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/methodology/",
+      "title": "研究方法与证据治理规范｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/methodology/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/plans/",
+      "title": "560条机场原始套餐价格与计费周期数据库｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/plans/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/plans/monthly/",
+      "title": "真实可单月购买的机场月付套餐数据库｜严格排除仅年付折算低价｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/plans/monthly/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/plans/one-time/",
+      "title": "一次性不限时流量包套餐数据库｜按次计费总流量与有效期核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/plans/one-time/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/privacy/",
+      "title": "隐私与本地数据处理说明｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/privacy/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/quality/jitter/",
+      "title": "网络抖动（Jitter）是什么意思？延迟波动口径与游戏会议影响｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/quality/jitter/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/quality/latency/",
+      "title": "游戏延迟高、Ping高怎么办？四段链路拆解、五步判断树与物理光速底噪｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/quality/latency/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/quality/loss/",
+      "title": "网络丢包率怎么看？样本量、连续丢包与百分点变化解读｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/quality/loss/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/quality/peak/",
+      "title": "晚高峰网速慢、晚上游戏卡顿怎么排查？分时段对照记录法｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/quality/peak/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/quality/speed/",
+      "title": "网络测速怎么看才科学？五项核心指标、合法测速工具与条件记录表｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/quality/speed/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/recommend/",
+      "title": "加速器推荐与消费选购旗舰指南｜先判断有没有必要买，再按场景与计费选对产品｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/recommend/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/renewal/",
+      "title": "加速器退款与自动续费取消指南｜渠道入口、截止时间与政策核对｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/renewal/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/research/active-day-cost/",
+      "title": "使用频率与有效支出成本研究｜相同价格在不同人群中的真实单日与小时成本｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/research/active-day-cost/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/research/billing-models/",
+      "title": "79家机场品牌套餐计费方式与购买周期资料研究（33/79深度复算报告）｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/research/billing-models/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/research/experience-method/",
+      "title": "个人网络加速体验前后对照研究方法｜同条件记录与防误判口径｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/research/experience-method/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/research/",
+      "title": "原创研究中心｜计费方式调查、有效使用成本与体验对照方法｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/research/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/return/",
+      "title": "海外回国加速器选购指南｜地区边界、版权限制与试用核查｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/return/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/reviews/",
+      "title": "机场评测与 79 家品牌套餐研究方法｜透明维度、首付门槛与非推广隔离｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/reviews/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/scenes/console/",
+      "title": "主机加速器与 PS5/Xbox/Switch 联机指南｜兼容证据、家庭网络与硬件成本｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/scenes/console/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/scenes/family/",
+      "title": "家庭多设备网络共享指南｜并发限制、账号条款与家庭带宽分配｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/scenes/family/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/scenes/live/",
+      "title": "直播推流需要多少上传速度？码率预算、持续上行与防丢帧排查｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/scenes/live/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/scenes/meeting/",
+      "title": "视频会议卡顿怎么查？Zoom 官方 KB0083105 带宽、上行抖动与会前排查指南｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/scenes/meeting/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/scenes/mobile/",
+      "title": "手机游戏卡顿与手游加速器排查指南｜Wi-Fi/5G 切换、后台限制与同条件对照｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/scenes/mobile/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/scenes/pc/",
+      "title": "电脑游戏加速器选购与卡顿排查指南｜区分帧率、输入延迟与网络延迟｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/scenes/pc/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/scenes/transfer/",
+      "title": "大文件上传与下载耗时估算｜Mbps/MB/s 换算、AI 素材协作与吞吐分析｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/scenes/transfer/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/scenes/video/",
+      "title": "高清视频需要多少网速与流量？码率换算与流量预算工具｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/scenes/video/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/search/",
+      "title": "全站全文搜索｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/search/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/sitemap/",
+      "title": "HTML 网站地图｜加速器指南全站目录",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/sitemap/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/sources/",
+      "title": "资料来源与参考文档清单｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/sources/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/tools/billing/",
+      "title": "加速器计费对比工具｜首付、有效使用日与小时成本试算｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/tools/billing/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/tools/experience/",
+      "title": "网络加速使用前后体验记录工具｜本地对照与CSV/JSON导出｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/tools/experience/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/tools/needs/",
+      "title": "网络加速需求自测工具｜先判断有没有必要买加速器｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/tools/needs/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/traffic/multiplier/",
+      "title": "机场流量倍率怎么算？实际传输量与计费流量换算器｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/traffic/multiplier/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/traffic/reset/",
+      "title": "机场流量什么时候重置？六类刷新规则详解与可导出 .ics 流量重置日历｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/traffic/reset/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/trial/",
+      "title": "免费加速器试用核查指南｜区分真免费、限时体验与自动转付费｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/trial/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/updates/",
+      "title": "网站更新记录与版本日志｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/updates/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    },
+    {
+      "route": "/vpn-vs-accelerator/",
+      "title": "加速器、VPN、代理软件与机场服务有什么区别？产品类别决策表｜加速器指南",
+      "robots": "noindex, nofollow",
+      "canonical": "https://jiasuqiguide.blog/vpn-vs-accelerator/",
+      "h1Count": 1,
+      "faqMismatch": 0
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "studyId": "RESEARCH-02-ACTIVE-DAY-COST",
+  "observedAt": "2026-12-27",
+  "observationWindowNote": "4周=28天模拟窗口，不等同于固定自然月",
+  "zeroActiveDaysRule": "返回 null / 显示“不可计算”，禁止输出 Infinity 或 NaN",
+  "scenarios": [
+    {
+      "id": "AD-1",
+      "name": "周末游戏",
+      "activeDays": 8,
+      "activeHours": 24,
+      "spend": 24,
+      "dailyCost": 3,
+      "hourlyCost": 1,
+      "idleRatio": 0.7143,
+      "isSimulation": true
+    },
+    {
+      "id": "AD-2",
+      "name": "每天短时",
+      "activeDays": 28,
+      "activeHours": 28,
+      "spend": 25,
+      "dailyCost": 0.89,
+      "hourlyCost": 0.89,
+      "idleRatio": 0,
+      "isSimulation": true
+    },
+    {
+      "id": "AD-3",
+      "name": "假期集中",
+      "activeDays": 7,
+      "activeHours": 42,
+      "spend": 25,
+      "dailyCost": 3.57,
+      "hourlyCost": 0.6,
+      "idleRatio": 0.75,
+      "isSimulation": true
+    },
+    {
+      "id": "AD-4",
+      "name": "临时出差",
+      "activeDays": 3,
+      "activeHours": 9,
+      "spend": 25,
+      "dailyCost": 8.33,
+      "hourlyCost": 2.78,
+      "idleRatio": 0.8929,
+      "isSimulation": true
+    },
+    {
+      "id": "AD-5",
+      "name": "长期办公",
+      "activeDays": 20,
+      "activeHours": 160,
+      "spend": 34,
+      "dailyCost": 1.7,
+      "hourlyCost": 0.21,
+      "idleRatio": 0.2857,
+      "isSimulation": true
+    },
+    {
+      "id": "AD-6",
+      "name": "一次性流量留存",
+      "activeDays": null,
+      "activeHours": null,
+      "spend": 147,
+      "note": "首月用30GB，余217GB不自动计浪费，首付147元单列",
+      "isSimulation": true
+    },
+    {
+      "id": "AD-7",
+      "name": "家庭多设备含软件费",
+      "activeDays": 28,
+      "activeHours": null,
+      "spend": 88,
+      "note": "68元订阅+20元付费客户端，日均3.14元",
+      "isSimulation": true
+    }
+  ]
+}

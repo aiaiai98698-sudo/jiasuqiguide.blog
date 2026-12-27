@@ -1,0 +1,1949 @@
+{
+  "sourceFile": "data-private/raw/机场博客与VPN站_域名品牌及栏目命名词库.txt",
+  "importedAt": "2026-12-27",
+  "categoryCount": 13,
+  "termCount": 208,
+  "comboCount": 18,
+  "confusionRuleCount": 6,
+  "boundaryNote": "本词库为命名与术语治理参考素材，组合名未核验域名可注册性与商标状态，不作搜索量或排名收益承诺。",
+  "referenceDocs": [
+    {
+      "title": "Google 搜索中心｜网站名称",
+      "url": "https://developers.google.com/search/docs/appearance/site-names?hl=zh-CN"
+    },
+    {
+      "title": "Google 搜索中心｜排名系统指南中的完全匹配网域系统",
+      "url": "https://developers.google.com/search/docs/ranking/ranking-systems-guide?hl=zh-cn"
+    }
+  ],
+  "categories": [
+    {
+      "code": "01",
+      "name": "行业核心词",
+      "purpose": "说明网站研究什么",
+      "defaultUrl": "/vpn-vs-accelerator/",
+      "terms": [
+        {
+          "id": "LEX-001",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Jichang",
+          "meaningZh": "机场拼音",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-002",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Airport",
+          "meaningZh": "航空机场",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-003",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "VPN",
+          "meaningZh": "虚拟专用网络",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-004",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Proxy",
+          "meaningZh": "网络代理",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-005",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Node",
+          "meaningZh": "节点",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-006",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Cloud",
+          "meaningZh": "云",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-007",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Clash",
+          "meaningZh": "代理软件项目名",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-008",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Network",
+          "meaningZh": "网络",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-009",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Net",
+          "meaningZh": "网络简称",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-010",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "IP",
+          "meaningZh": "网际协议，常指IP地址",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-011",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "DNS",
+          "meaningZh": "域名系统",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-012",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "ISP",
+          "meaningZh": "互联网服务提供商",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-013",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Provider",
+          "meaningZh": "服务商",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-014",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Service",
+          "meaningZh": "服务",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-015",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Connection",
+          "meaningZh": "连接",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-016",
+          "categoryCode": "01",
+          "categoryName": "行业核心词",
+          "term": "Internet",
+          "meaningZh": "互联网",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        }
+      ]
+    },
+    {
+      "code": "02",
+      "name": "搜索内容词",
+      "purpose": "指南、评测与榜单",
+      "defaultUrl": "/recommend/",
+      "terms": [
+        {
+          "id": "LEX-017",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Guide",
+          "meaningZh": "指南",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-018",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Review",
+          "meaningZh": "评测",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-019",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Rank",
+          "meaningZh": "名次或排名",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-020",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Ranking",
+          "meaningZh": "排名或榜单",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-021",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Top",
+          "meaningZh": "排名前列的",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-022",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Best",
+          "meaningZh": "最佳的",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-023",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Wiki",
+          "meaningZh": "协作式百科",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-024",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Compare",
+          "meaningZh": "比较",
+          "mappedUrl": "/tools/billing/"
+        },
+        {
+          "id": "LEX-025",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "List",
+          "meaningZh": "列表",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-026",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Hub",
+          "meaningZh": "聚合中心",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-027",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Lab",
+          "meaningZh": "实验室",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-028",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Tools",
+          "meaningZh": "工具集",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-029",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Finder",
+          "meaningZh": "查找器",
+          "mappedUrl": "/tools/needs/"
+        },
+        {
+          "id": "LEX-030",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Index",
+          "meaningZh": "索引",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-031",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Recommend",
+          "meaningZh": "推荐，动词",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-032",
+          "categoryCode": "02",
+          "categoryName": "搜索内容词",
+          "term": "Picks",
+          "meaningZh": "精选推荐",
+          "mappedUrl": "/recommend/"
+        }
+      ]
+    },
+    {
+      "code": "03",
+      "name": "商业价值词",
+      "purpose": "价格、优惠与选购",
+      "defaultUrl": "/billing/",
+      "terms": [
+        {
+          "id": "LEX-033",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Price",
+          "meaningZh": "价格",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-034",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Value",
+          "meaningZh": "性价比或价值",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-035",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Budget",
+          "meaningZh": "预算",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-036",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Deals",
+          "meaningZh": "优惠信息",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-037",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Coupon",
+          "meaningZh": "优惠券",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-038",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Plan",
+          "meaningZh": "套餐",
+          "mappedUrl": "/plans/"
+        },
+        {
+          "id": "LEX-039",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Choice",
+          "meaningZh": "选择",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-040",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Select",
+          "meaningZh": "挑选或精选的",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-041",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Cheap",
+          "meaningZh": "便宜的",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-042",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Free",
+          "meaningZh": "免费的",
+          "mappedUrl": "/trial/"
+        },
+        {
+          "id": "LEX-043",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Premium",
+          "meaningZh": "高端的",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-044",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Discount",
+          "meaningZh": "折扣",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-045",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Cost",
+          "meaningZh": "成本",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-046",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Pricing",
+          "meaningZh": "定价与收费方案",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-047",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Offer",
+          "meaningZh": "优惠方案",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-048",
+          "categoryCode": "03",
+          "categoryName": "商业价值词",
+          "term": "Trial",
+          "meaningZh": "试用",
+          "mappedUrl": "/trial/"
+        }
+      ]
+    },
+    {
+      "code": "04",
+      "name": "网络属性词",
+      "purpose": "描述连接与线路",
+      "defaultUrl": "/quality/latency/",
+      "terms": [
+        {
+          "id": "LEX-049",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Speed",
+          "meaningZh": "速度",
+          "mappedUrl": "/quality/speed/"
+        },
+        {
+          "id": "LEX-050",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Fast",
+          "meaningZh": "快速的",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-051",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Stable",
+          "meaningZh": "稳定的",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-052",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Turbo",
+          "meaningZh": "涡轮增压，借指加速",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-053",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Boost",
+          "meaningZh": "提升或加速",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-054",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Global",
+          "meaningZh": "全球的",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-055",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Link",
+          "meaningZh": "链路或链接",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-056",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Connect",
+          "meaningZh": "连接",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-057",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Edge",
+          "meaningZh": "网络边缘",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-058",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Stream",
+          "meaningZh": "数据流",
+          "mappedUrl": "/scenes/video/"
+        },
+        {
+          "id": "LEX-059",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Access",
+          "meaningZh": "访问或接入",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-060",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Tunnel",
+          "meaningZh": "隧道",
+          "mappedUrl": "/vpn-vs-accelerator/"
+        },
+        {
+          "id": "LEX-061",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Route",
+          "meaningZh": "路由或路径",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-062",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Relay",
+          "meaningZh": "中继",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-063",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Direct",
+          "meaningZh": "直连的",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-064",
+          "categoryCode": "04",
+          "categoryName": "网络属性词",
+          "term": "Path",
+          "meaningZh": "路径",
+          "mappedUrl": "/quality/latency/"
+        }
+      ]
+    },
+    {
+      "code": "05",
+      "name": "科技品牌词",
+      "purpose": "适合搭配一个具体用途",
+      "defaultUrl": "/brands/",
+      "terms": [
+        {
+          "id": "LEX-065",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Nova",
+          "meaningZh": "新星",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-066",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "NovaCloud",
+          "meaningZh": "新星云，组合示例",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-067",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Nexus",
+          "meaningZh": "连接枢纽",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-068",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Orbit",
+          "meaningZh": "轨道",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-069",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Sky",
+          "meaningZh": "天空",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-070",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Star",
+          "meaningZh": "星辰",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-071",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Wave",
+          "meaningZh": "波浪",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-072",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Flow",
+          "meaningZh": "流动或流",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-073",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Matrix",
+          "meaningZh": "矩阵",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-074",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Quantum",
+          "meaningZh": "量子",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-075",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Galaxy",
+          "meaningZh": "银河或星系",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-076",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Horizon",
+          "meaningZh": "地平线",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-077",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Fusion",
+          "meaningZh": "融合",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-078",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Core",
+          "meaningZh": "核心",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-079",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Vector",
+          "meaningZh": "向量",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-080",
+          "categoryCode": "05",
+          "categoryName": "科技品牌词",
+          "term": "Beacon",
+          "meaningZh": "信标",
+          "mappedUrl": "/brands/"
+        }
+      ]
+    },
+    {
+      "code": "06",
+      "name": "高速性能词",
+      "purpose": "品牌修饰与性能意象",
+      "defaultUrl": "/gaming/",
+      "terms": [
+        {
+          "id": "LEX-081",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Ultra",
+          "meaningZh": "超级",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-082",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Hyper",
+          "meaningZh": "超强",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-083",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Max",
+          "meaningZh": "最大值",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-084",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Pro",
+          "meaningZh": "专业版",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-085",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Elite",
+          "meaningZh": "精英",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-086",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Prime",
+          "meaningZh": "优质的",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-087",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Flash",
+          "meaningZh": "闪现或瞬间",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-088",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Lightning",
+          "meaningZh": "闪电",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-089",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Swift",
+          "meaningZh": "敏捷的",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-090",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Rapid",
+          "meaningZh": "迅速的",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-091",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Express",
+          "meaningZh": "快速的",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-092",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Smooth",
+          "meaningZh": "流畅的",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-093",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Sprint",
+          "meaningZh": "冲刺",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-094",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Pulse",
+          "meaningZh": "脉冲",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-095",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Surge",
+          "meaningZh": "激增",
+          "mappedUrl": "/gaming/"
+        },
+        {
+          "id": "LEX-096",
+          "categoryCode": "06",
+          "categoryName": "高速性能词",
+          "term": "Velocity",
+          "meaningZh": "速度",
+          "mappedUrl": "/gaming/"
+        }
+      ]
+    },
+    {
+      "code": "07",
+      "name": "技术研究词",
+      "purpose": "测试、监测与基础指标",
+      "defaultUrl": "/quality/speed/",
+      "terms": [
+        {
+          "id": "LEX-097",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Test",
+          "meaningZh": "测试",
+          "mappedUrl": "/quality/speed/"
+        },
+        {
+          "id": "LEX-098",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Research",
+          "meaningZh": "研究",
+          "mappedUrl": "/quality/speed/"
+        },
+        {
+          "id": "LEX-099",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Benchmark",
+          "meaningZh": "基准测试",
+          "mappedUrl": "/quality/speed/"
+        },
+        {
+          "id": "LEX-100",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Monitor",
+          "meaningZh": "监测或监视器",
+          "mappedUrl": "/quality/speed/"
+        },
+        {
+          "id": "LEX-101",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Status",
+          "meaningZh": "状态",
+          "mappedUrl": "/quality/speed/"
+        },
+        {
+          "id": "LEX-102",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Check",
+          "meaningZh": "检查",
+          "mappedUrl": "/quality/speed/"
+        },
+        {
+          "id": "LEX-103",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Ping",
+          "meaningZh": "连通性探测工具",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-104",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Latency",
+          "meaningZh": "时延",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-105",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Traffic",
+          "meaningZh": "网络流量",
+          "mappedUrl": "/quality/speed/"
+        },
+        {
+          "id": "LEX-106",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Bandwidth",
+          "meaningZh": "带宽",
+          "mappedUrl": "/quality/speed/"
+        },
+        {
+          "id": "LEX-107",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Protocol",
+          "meaningZh": "协议",
+          "mappedUrl": "/quality/speed/"
+        },
+        {
+          "id": "LEX-108",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Server",
+          "meaningZh": "服务器",
+          "mappedUrl": "/quality/speed/"
+        },
+        {
+          "id": "LEX-109",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Client",
+          "meaningZh": "客户端",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-110",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Jitter",
+          "meaningZh": "时延抖动",
+          "mappedUrl": "/quality/jitter/"
+        },
+        {
+          "id": "LEX-111",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Packet Loss",
+          "meaningZh": "丢包",
+          "mappedUrl": "/quality/loss/"
+        },
+        {
+          "id": "LEX-112",
+          "categoryCode": "07",
+          "categoryName": "技术研究词",
+          "term": "Throughput",
+          "meaningZh": "吞吐量",
+          "mappedUrl": "/quality/speed/"
+        }
+      ]
+    },
+    {
+      "code": "08",
+      "name": "国际网络词",
+      "purpose": "跨境网络与基础设施",
+      "defaultUrl": "/return/",
+      "terms": [
+        {
+          "id": "LEX-113",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "World",
+          "meaningZh": "世界",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-114",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Globe",
+          "meaningZh": "地球",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-115",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "International",
+          "meaningZh": "国际的",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-116",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Fiber",
+          "meaningZh": "光纤",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-117",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Optical",
+          "meaningZh": "光学的",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-118",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Gateway",
+          "meaningZh": "网关",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-119",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Bridge",
+          "meaningZh": "网桥或桥接",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-120",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Mesh",
+          "meaningZh": "网状网络",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-121",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Backbone",
+          "meaningZh": "骨干网",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-122",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Transit",
+          "meaningZh": "网络转接",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-123",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Signal",
+          "meaningZh": "信号",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-124",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Sync",
+          "meaningZh": "同步",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-125",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Peering",
+          "meaningZh": "网络对等互联",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-126",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Region",
+          "meaningZh": "区域",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-127",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Subsea Cable",
+          "meaningZh": "海底光缆",
+          "mappedUrl": "/return/"
+        },
+        {
+          "id": "LEX-128",
+          "categoryCode": "08",
+          "categoryName": "国际网络词",
+          "term": "Data Center",
+          "meaningZh": "数据中心",
+          "mappedUrl": "/return/"
+        }
+      ]
+    },
+    {
+      "code": "09",
+      "name": "导航与工具词",
+      "purpose": "帮助用户查找、筛选和计算",
+      "defaultUrl": "/tools/needs/",
+      "terms": [
+        {
+          "id": "LEX-129",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Nav",
+          "meaningZh": "导航简称",
+          "mappedUrl": "/tools/needs/"
+        },
+        {
+          "id": "LEX-130",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Directory",
+          "meaningZh": "分类目录",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-131",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Atlas",
+          "meaningZh": "图集或地图集",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-132",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Map",
+          "meaningZh": "地图",
+          "mappedUrl": "/tools/needs/"
+        },
+        {
+          "id": "LEX-133",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Radar",
+          "meaningZh": "雷达或动态追踪",
+          "mappedUrl": "/tools/needs/"
+        },
+        {
+          "id": "LEX-134",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Compass",
+          "meaningZh": "指南针",
+          "mappedUrl": "/tools/needs/"
+        },
+        {
+          "id": "LEX-135",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Explorer",
+          "meaningZh": "浏览查询工具",
+          "mappedUrl": "/tools/needs/"
+        },
+        {
+          "id": "LEX-136",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Lookup",
+          "meaningZh": "查询",
+          "mappedUrl": "/tools/needs/"
+        },
+        {
+          "id": "LEX-137",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Filter",
+          "meaningZh": "筛选器",
+          "mappedUrl": "/tools/needs/"
+        },
+        {
+          "id": "LEX-138",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Selector",
+          "meaningZh": "选择器",
+          "mappedUrl": "/tools/needs/"
+        },
+        {
+          "id": "LEX-139",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Matcher",
+          "meaningZh": "匹配工具",
+          "mappedUrl": "/tools/billing/"
+        },
+        {
+          "id": "LEX-140",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Calculator",
+          "meaningZh": "计算器",
+          "mappedUrl": "/tools/billing/"
+        },
+        {
+          "id": "LEX-141",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Tracker",
+          "meaningZh": "追踪器",
+          "mappedUrl": "/tools/experience/"
+        },
+        {
+          "id": "LEX-142",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Dashboard",
+          "meaningZh": "数据看板",
+          "mappedUrl": "/tools/needs/"
+        },
+        {
+          "id": "LEX-143",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Database",
+          "meaningZh": "数据库",
+          "mappedUrl": "/brands/"
+        },
+        {
+          "id": "LEX-144",
+          "categoryCode": "09",
+          "categoryName": "导航与工具词",
+          "term": "Toolkit",
+          "meaningZh": "工具箱",
+          "mappedUrl": "/tools/needs/"
+        }
+      ]
+    },
+    {
+      "code": "10",
+      "name": "套餐与计费词",
+      "purpose": "区分实付、折算与流量规则",
+      "defaultUrl": "/billing/",
+      "terms": [
+        {
+          "id": "LEX-145",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Monthly",
+          "meaningZh": "月付或每月",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-146",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Quarterly",
+          "meaningZh": "季付或每季",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-147",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Annual",
+          "meaningZh": "年度的",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-148",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Billing Cycle",
+          "meaningZh": "账期",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-149",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Upfront Cost",
+          "meaningZh": "首次需支付的金额",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-150",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Monthly Equivalent",
+          "meaningZh": "折算月均费用",
+          "mappedUrl": "/billing/"
+        },
+        {
+          "id": "LEX-151",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Renewal",
+          "meaningZh": "续费",
+          "mappedUrl": "/renewal/"
+        },
+        {
+          "id": "LEX-152",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Refund",
+          "meaningZh": "退款",
+          "mappedUrl": "/renewal/"
+        },
+        {
+          "id": "LEX-153",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Data Cap",
+          "meaningZh": "流量上限",
+          "mappedUrl": "/traffic/multiplier/"
+        },
+        {
+          "id": "LEX-154",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Data Allowance",
+          "meaningZh": "套餐所含流量",
+          "mappedUrl": "/traffic/multiplier/"
+        },
+        {
+          "id": "LEX-155",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Usage",
+          "meaningZh": "已用量",
+          "mappedUrl": "/traffic/multiplier/"
+        },
+        {
+          "id": "LEX-156",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Reset",
+          "meaningZh": "重置",
+          "mappedUrl": "/traffic/reset/"
+        },
+        {
+          "id": "LEX-157",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Multiplier",
+          "meaningZh": "倍率",
+          "mappedUrl": "/traffic/multiplier/"
+        },
+        {
+          "id": "LEX-158",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Top-up",
+          "meaningZh": "充值或加购",
+          "mappedUrl": "/traffic/multiplier/"
+        },
+        {
+          "id": "LEX-159",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Expiry",
+          "meaningZh": "到期",
+          "mappedUrl": "/traffic/reset/"
+        },
+        {
+          "id": "LEX-160",
+          "categoryCode": "10",
+          "categoryName": "套餐与计费词",
+          "term": "Device Limit",
+          "meaningZh": "设备数量限制",
+          "mappedUrl": "/scenes/family/"
+        }
+      ]
+    },
+    {
+      "code": "11",
+      "name": "客户端与排障词",
+      "purpose": "教程、兼容性与常见故障",
+      "defaultUrl": "/clients/",
+      "terms": [
+        {
+          "id": "LEX-161",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Setup",
+          "meaningZh": "初始设置",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-162",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Install",
+          "meaningZh": "安装",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-163",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Config",
+          "meaningZh": "配置简称",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-164",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Profile",
+          "meaningZh": "配置文件",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-165",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Subscription",
+          "meaningZh": "订阅",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-166",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Import",
+          "meaningZh": "导入",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-167",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Update",
+          "meaningZh": "更新",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-168",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Compatibility",
+          "meaningZh": "兼容性",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-169",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Platform",
+          "meaningZh": "平台",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-170",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Version",
+          "meaningZh": "版本",
+          "mappedUrl": "/clients/"
+        },
+        {
+          "id": "LEX-171",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Timeout",
+          "meaningZh": "超时",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-172",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Error",
+          "meaningZh": "错误",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-173",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Fix",
+          "meaningZh": "修复",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-174",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Diagnostics",
+          "meaningZh": "诊断",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-175",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "Troubleshooting",
+          "meaningZh": "故障排查",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-176",
+          "categoryCode": "11",
+          "categoryName": "客户端与排障词",
+          "term": "FAQ",
+          "meaningZh": "常见问题",
+          "mappedUrl": "/clients/"
+        }
+      ]
+    },
+    {
+      "code": "12",
+      "name": "研究与历史记录词",
+      "purpose": "让读者看懂数据从哪来",
+      "defaultUrl": "/methodology/",
+      "terms": [
+        {
+          "id": "LEX-177",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Report",
+          "meaningZh": "报告",
+          "mappedUrl": "/research/"
+        },
+        {
+          "id": "LEX-178",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Methodology",
+          "meaningZh": "研究方法",
+          "mappedUrl": "/research/"
+        },
+        {
+          "id": "LEX-179",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Dataset",
+          "meaningZh": "数据集",
+          "mappedUrl": "/research/"
+        },
+        {
+          "id": "LEX-180",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Sample",
+          "meaningZh": "样本",
+          "mappedUrl": "/tools/experience/"
+        },
+        {
+          "id": "LEX-181",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Baseline",
+          "meaningZh": "基线",
+          "mappedUrl": "/tools/experience/"
+        },
+        {
+          "id": "LEX-182",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Trend",
+          "meaningZh": "趋势",
+          "mappedUrl": "/methodology/"
+        },
+        {
+          "id": "LEX-183",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "History",
+          "meaningZh": "历史记录",
+          "mappedUrl": "/tools/experience/"
+        },
+        {
+          "id": "LEX-184",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Snapshot",
+          "meaningZh": "快照",
+          "mappedUrl": "/tools/experience/"
+        },
+        {
+          "id": "LEX-185",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Peak Hours",
+          "meaningZh": "高峰时段",
+          "mappedUrl": "/quality/peak/"
+        },
+        {
+          "id": "LEX-186",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Off-Peak Hours",
+          "meaningZh": "非高峰时段",
+          "mappedUrl": "/quality/peak/"
+        },
+        {
+          "id": "LEX-187",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Uptime",
+          "meaningZh": "正常运行时间",
+          "mappedUrl": "/methodology/"
+        },
+        {
+          "id": "LEX-188",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Outage",
+          "meaningZh": "服务中断",
+          "mappedUrl": "/methodology/"
+        },
+        {
+          "id": "LEX-189",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Availability",
+          "meaningZh": "可用性",
+          "mappedUrl": "/methodology/"
+        },
+        {
+          "id": "LEX-190",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Incident",
+          "meaningZh": "事件或故障",
+          "mappedUrl": "/methodology/"
+        },
+        {
+          "id": "LEX-191",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Changelog",
+          "meaningZh": "变更记录",
+          "mappedUrl": "/methodology/"
+        },
+        {
+          "id": "LEX-192",
+          "categoryCode": "12",
+          "categoryName": "研究与历史记录词",
+          "term": "Evidence",
+          "meaningZh": "证据",
+          "mappedUrl": "/research/"
+        }
+      ]
+    },
+    {
+      "code": "13",
+      "name": "中文拼音词",
+      "purpose": "面向中文读者的命名备选",
+      "defaultUrl": "/recommend/",
+      "terms": [
+        {
+          "id": "LEX-193",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Tizi",
+          "meaningZh": "梯子",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-194",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Yun",
+          "meaningZh": "云",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-195",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Jiedian",
+          "meaningZh": "节点",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-196",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Xianlu",
+          "meaningZh": "线路",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-197",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Daohang",
+          "meaningZh": "导航",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-198",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Zhinan",
+          "meaningZh": "指南",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-199",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Pingce",
+          "meaningZh": "评测",
+          "mappedUrl": "/quality/latency/"
+        },
+        {
+          "id": "LEX-200",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Cesu",
+          "meaningZh": "测速",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-201",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Bangdan",
+          "meaningZh": "榜单",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-202",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Duibi",
+          "meaningZh": "对比",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-203",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Jiage",
+          "meaningZh": "价格",
+          "mappedUrl": "/plans/"
+        },
+        {
+          "id": "LEX-204",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Taocan",
+          "meaningZh": "套餐",
+          "mappedUrl": "/plans/"
+        },
+        {
+          "id": "LEX-205",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Youhui",
+          "meaningZh": "优惠",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-206",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Gongju",
+          "meaningZh": "工具",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-207",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Jiaocheng",
+          "meaningZh": "教程",
+          "mappedUrl": "/recommend/"
+        },
+        {
+          "id": "LEX-208",
+          "categoryCode": "13",
+          "categoryName": "中文拼音词",
+          "term": "Baike",
+          "meaningZh": "百科",
+          "mappedUrl": "/recommend/"
+        }
+      ]
+    }
+  ],
+  "comboExamples": [
+    {
+      "groupCode": "01",
+      "groupName": "综合指南与推荐",
+      "enName": "JichangGuide",
+      "zhName": "机场指南",
+      "task": "帮新手按预算、设备与用途选择"
+    },
+    {
+      "groupCode": "01",
+      "groupName": "综合指南与推荐",
+      "enName": "JichangPicks",
+      "zhName": "机场精选",
+      "task": "解释入选条件、适合人群和局限"
+    },
+    {
+      "groupCode": "01",
+      "groupName": "综合指南与推荐",
+      "enName": "ProxyCompass",
+      "zhName": "代理罗盘",
+      "task": "帮读者区分代理服务类型与适用场景"
+    },
+    {
+      "groupCode": "02",
+      "groupName": "品牌导航与查询",
+      "enName": "JichangAtlas",
+      "zhName": "机场图鉴",
+      "task": "按品牌查档案、套餐与资料来源"
+    },
+    {
+      "groupCode": "02",
+      "groupName": "品牌导航与查询",
+      "enName": "NodeAtlas",
+      "zhName": "节点地图",
+      "task": "按地区查看节点分布与更新时间"
+    },
+    {
+      "groupCode": "02",
+      "groupName": "品牌导航与查询",
+      "enName": "ProxyFinder",
+      "zhName": "代理查找器",
+      "task": "根据条件筛出匹配的服务"
+    },
+    {
+      "groupCode": "03",
+      "groupName": "套餐与价格",
+      "enName": "PlanCompass",
+      "zhName": "套餐罗盘",
+      "task": "按首付预算、周期与流量需求选套餐"
+    },
+    {
+      "groupCode": "03",
+      "groupName": "套餐与价格",
+      "enName": "PlanTracker",
+      "zhName": "套餐追踪",
+      "task": "记录价格、流量和续费条款的变化"
+    },
+    {
+      "groupCode": "03",
+      "groupName": "套餐与价格",
+      "enName": "PriceRadar",
+      "zhName": "价格雷达",
+      "task": "列出涨降价、优惠期限与核验时间"
+    },
+    {
+      "groupCode": "04",
+      "groupName": "测速与线路研究",
+      "enName": "RouteLab",
+      "zhName": "线路实验室",
+      "task": "公布测试环境、方法与可复查记录"
+    },
+    {
+      "groupCode": "04",
+      "groupName": "测速与线路研究",
+      "enName": "NodePulse",
+      "zhName": "节点脉搏",
+      "task": "观察同一节点在不同时段的可用性"
+    },
+    {
+      "groupCode": "04",
+      "groupName": "测速与线路研究",
+      "enName": "LatencyMap",
+      "zhName": "时延地图",
+      "task": "对比同一测试条件下的地区时延"
+    },
+    {
+      "groupCode": "05",
+      "groupName": "客户端与故障排查",
+      "enName": "ClientGuide",
+      "zhName": "客户端指南",
+      "task": "按系统、软件与版本组织教程"
+    },
+    {
+      "groupCode": "05",
+      "groupName": "客户端与故障排查",
+      "enName": "SetupWiki",
+      "zhName": "配置百科",
+      "task": "维护设置项、术语与兼容性说明"
+    },
+    {
+      "groupCode": "05",
+      "groupName": "客户端与故障排查",
+      "enName": "ProxyFix",
+      "zhName": "代理排障",
+      "task": "按报错现象查原因与验证步骤"
+    },
+    {
+      "groupCode": "06",
+      "groupName": "网络知识与数据工具",
+      "enName": "RouteWiki",
+      "zhName": "线路百科",
+      "task": "解释网络术语与线路差异"
+    },
+    {
+      "groupCode": "06",
+      "groupName": "网络知识与数据工具",
+      "enName": "TrafficCalc",
+      "zhName": "流量计算器",
+      "task": "依据用量和倍率估算所需流量，Calc 为 Calculator 的缩写"
+    },
+    {
+      "groupCode": "06",
+      "groupName": "网络知识与数据工具",
+      "enName": "NetworkBrief",
+      "zhName": "网络简报",
+      "task": "按周汇总有来源的变化，Brief 指简报"
+    }
+  ],
+  "confusionRules": [
+    {
+      "id": "RULE-01",
+      "topic": "Jichang 与 Airport",
+      "rule": "中文圈的“机场”有特定语境。Airport 单独出现时容易让英文读者想到航空出行。 面向中文用户可用 Jichang 配中文副标题。面向英文用户应根据实际内容选 Proxy 或 VPN。"
+    },
+    {
+      "id": "RULE-02",
+      "topic": "Guide、Picks、Ranking 与 Directory",
+      "rule": "讲选择过程用 Guide，编辑精选用 Picks，有明确排序规则用 Ranking，只做分类收录用 Directory。 Recommend 是动词。做栏目名时，推荐清单可以写 Picks 或 Recommendations。"
+    },
+    {
+      "id": "RULE-03",
+      "topic": "Review 与 Lab",
+      "rule": "资料解读可以用 Review 并说明资料来源。用 Lab 做站名，应能给出测试方法和记录。 只整理供应商资料时，可用“品牌档案”，避免读者以为做过独立实测。"
+    },
+    {
+      "id": "RULE-04",
+      "topic": "Price、Pricing 与 Tracker",
+      "rule": "单项价格用 Price，套餐定价页用 Pricing。能查到多个时间点的记录，再用 Tracker 表示持续追踪。 年付 120 元可写“折合 10 元/月，首次付 120 元”，仅凭折算价不能写“支持 10 元月付”。"
+    },
+    {
+      "id": "RULE-05",
+      "topic": "Fast、Stable、Best、Free 与 Premium",
+      "rule": "这些词带有明确预期。性能结论写清测试条件，榜单写清排序标准，免费试用标注期限和限制。 推广位置单独标注，避免与按实测结果排序的榜单混在一起。"
+    },
+    {
+      "id": "RULE-06",
+      "topic": "Clash、NovaCloud 与其他现成名称",
+      "rule": "Clash 指具体软件项目，宜用于相关教程标题。NovaCloud 是组合词示例。 采用任何候选名之前，查询重名站点、项目名、商标和域名状态，避免让读者误认成官方站。"
+    }
+  ]
+}

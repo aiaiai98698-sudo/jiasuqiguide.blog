@@ -1,0 +1,54 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '使用场景', href: '/scenes/pc/' },
+  { name: '家庭共享', href: '/scenes/family/' },
+];
+---
+<TopicLayout
+  title="家庭多设备网络共享指南｜并发限制、账号条款与家庭带宽分配｜加速器指南"
+  description="研究多设备家庭网络加速与共享的真实边界：明确“不限设备数”不等于允许跨户共享，核对同时在线限制、家庭上行抢占与路由器部署总成本。"
+  h1="家庭多设备共享加速怎么规划：并发限制、条款与总成本"
+  canonicalPath="/scenes/family/"
+  categoryLabel="使用场景"
+  contentLevel="S 完整专题"
+  evidenceBadge="条款边界与并发核对"
+  answerFirst="家庭多设备场景最容易踩的两大误区是：第一，把服务商页面上的“不限设备数量”直接理解为“允许亲友跨地址多人合租共享”；第二，只看套餐月费而忽略路由器硬件、并发公网 IP 约束与家庭局域网上行抢占。多终端规划必须先核对服务条款，再按峰值并发流量选档。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '主机联机与路由器硬件成本', href: '/scenes/console/' },
+    { title: '客户端选择（含 OpenWrt 软路由）', href: '/clients/' },
+    { title: '计费对比计算器', href: '/tools/billing/' },
+    { title: '79 家品牌资料库', href: '/brands/' },
+  ]}
+>
+  <h2>一、“不限设备数”为什么不等于“允许跨户多人共享”？</h2>
+  <p>
+    在本站 79 家品牌资料库中，不少品牌（如光速云等）在套餐说明中标注“不限客户端数量”或“多设备同时在线”，但同时注明<strong>并发公网 IP 数与账号共享规则以实际服务条件为准</strong>。在技术风控上，家庭宽带下手机、电脑、平板与电视共用同一个家庭出口公网 IP，与五位分散在不同城市、拥有五个不同公网 IP 的合租者在服务端日志上截然不同。违反账号共享条款往往会触发自动限速或封禁订阅。
+  </p>
+
+  <h2>二、家庭多任务网络稳定性核查表</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>家庭并发冲突场景</th>
+          <th>表现症状</th>
+          <th>治本排查与配置动作</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>书房视频会议 + 客厅电视 4K 播放</td><td>会议语音断续、画面糊</td><td>在主路由器启用智能队列管理（SQM/QoS），为会议设备分配上行优先权</td></tr>
+        <tr><td>卧室电脑联机 + 手机自动相册云同步</td><td>游戏延迟瞬间飙升丢包</td><td>将手机云盘备份设为仅夜间闲时执行，电脑保持有线直连</td></tr>
+        <tr><td>多台设备需要统一接入代理规则</td><td>每台终端单独维护订阅繁琐</td><td>评估具备足够 CPU 性能的合规网关/OpenWrt 路由器，同时计入硬件与维护成本</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>三、家庭场景总拥有成本核算</h2>
+  <p>
+    规划家庭共享时，请先统计全家月度总流量峰值（特别是客厅 4K 流媒体与游戏下载更新），并把可能涉及的苹果端付费客户端费用与路由器硬件成本一起填入 <a href="/tools/billing/">计费对比计算器</a>，避免低估首年真实支出。
+  </p>
+</TopicLayout>

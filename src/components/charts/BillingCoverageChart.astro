@@ -1,0 +1,198 @@
+---
+import research from '../../data/approved/research-billing.json';
+
+const u = research.unitCoverage;
+const items = [
+  {
+    key: 'monthly',
+    label: '价格栏含 /月',
+    brands: u.monthly.brands,
+    brandPct: u.monthly.brandPct,
+    rows: u.monthly.rows,
+    rowPct: u.monthly.rowPct,
+    color: '#062F46',
+  },
+  {
+    key: 'yearly',
+    label: '价格栏含 /年',
+    brands: u.yearly.brands,
+    brandPct: u.yearly.brandPct,
+    rows: u.yearly.rows,
+    rowPct: u.yearly.rowPct,
+    color: '#087C83',
+  },
+  {
+    key: 'oneTime',
+    label: '价格栏含 /次',
+    brands: u.oneTime.brands,
+    brandPct: u.oneTime.brandPct,
+    rows: u.oneTime.rows,
+    rowPct: u.oneTime.rowPct,
+    color: '#19979F',
+  },
+];
+const chartId = 'billing-coverage-chart';
+---
+<figure class="chart-card" id={chartId}>
+  <div class="chart-head">
+    <div>
+      <h3 class="chart-title">79 家机场品牌价格栏计费文字覆盖率</h3>
+      <p class="chart-sub">
+        来源：79 家资料汇编（{research.observedAt}）｜样本：N = {research.sample.totalBrands} 家品牌，{research.sample.totalPlanRows} 行原始价格表
+      </p>
+    </div>
+    <div class="chart-toggle" role="group" aria-label="切换品牌数与原始行数视图">
+      <button type="button" class="toggle-btn active" data-mode="brands" aria-pressed="true">按品牌数（分母 79）</button>
+      <button type="button" class="toggle-btn" data-mode="rows" aria-pressed="false">按原始行数（分母 560）</button>
+    </div>
+  </div>
+
+  <div class="svg-bars" data-view="brands">
+    <svg viewBox="0 0 680 186" width="680" height="186" role="img" aria-label="79家品牌价格栏/月、/年、/次覆盖率横向条形图">
+      {items.map((item, idx) => {
+        const y = 18 + idx * 54;
+        const barWBrand = Math.round((item.brandPct / 100) * 390);
+        const barWRow = Math.round((item.rowPct / 100) * 390);
+        return (
+          <g transform={`translate(0, ${y})`}>
+            <text x="0" y="22" font-size="14" font-weight="700" fill="#101C25">{item.label}</text>
+            <rect x="135" y="4" width="390" height="28" rx="4" fill="#EDF3F5" />
+            <rect
+              class="bar-rect"
+              x="135"
+              y="4"
+              width={barWBrand}
+              height="28"
+              rx="4"
+              fill={item.color}
+              data-w-brands={barWBrand}
+              data-w-rows={barWRow}
+            />
+            <text
+              class="bar-value"
+              x="536"
+              y="23"
+              font-size="14"
+              font-weight="700"
+              fill="#062F46"
+              data-t-brands={`${item.brands} 家 (${item.brandPct}%)`}
+              data-t-rows={`${item.rows} 行 (${item.rowPct}%)`}
+            >
+              {item.brands} 家 ({item.brandPct}%)
+            </text>
+          </g>
+        );
+      })}
+    </svg>
+  </div>
+
+  <div class="table-wrap" style="margin-top:12px; margin-bottom:10px;">
+    <table>
+      <thead>
+        <tr>
+          <th>计费单位文字</th>
+          <th>命中品牌数（共 79 家）</th>
+          <th>品牌覆盖率</th>
+          <th>原始行命中数（共 560 行）</th>
+          <th>原始行占比</th>
+        </tr>
+      </thead>
+      <tbody>
+        {items.map((i) => (
+          <tr>
+            <td><strong>{i.label}</strong></td>
+            <td class="num">{i.brands} 家</td>
+            <td class="num">{i.brandPct}%</td>
+            <td class="num">{i.rows} 行</td>
+            <td class="num">{i.rowPct}%</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <figcaption class="chart-foot">
+    口径说明：单一价格行可同时包含多个计费标签，因此三类行数之和（{u.monthly.rows + u.yearly.rows + u.oneTime.rows}）大于去重原始总行数（560），严禁直接相加替代 SKU 总数；缺失或未写明周期的行不计入命中。
+  </figcaption>
+</figure>
+
+<script is:inline>
+  (() => {
+    const root = document.getElementById('billing-coverage-chart');
+    if (!root) return;
+    const buttons = root.querySelectorAll('.toggle-btn');
+    const rects = root.querySelectorAll('.bar-rect');
+    const texts = root.querySelectorAll('.bar-value');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-mode');
+        buttons.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+        rects.forEach((r) => {
+          const w = r.getAttribute(mode === 'rows' ? 'data-w-rows' : 'data-w-brands');
+          if (w) r.setAttribute('width', w);
+        });
+        texts.forEach((t) => {
+          const v = t.getAttribute(mode === 'rows' ? 'data-t-rows' : 'data-t-brands');
+          if (v) t.textContent = v;
+        });
+      });
+    });
+  })();
+</script>
+
+<style>
+  .chart-card {
+    margin: 24px 0;
+    padding: 20px;
+    background: #FFFFFF;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+  }
+  .chart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .chart-title {
+    margin: 0 0 4px;
+    font-size: 1.08rem;
+  }
+  .chart-sub {
+    margin: 0;
+    font-size: 0.82rem;
+    color: var(--color-ink-muted);
+  }
+  .chart-toggle {
+    display: inline-flex;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+  }
+  .toggle-btn {
+    padding: 6px 12px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    border: none;
+    background: #FFFFFF;
+    color: var(--color-deep-sea);
+    cursor: pointer;
+  }
+  .toggle-btn.active {
+    background: var(--color-deep-sea);
+    color: #FFFFFF;
+  }
+  .bar-rect {
+    transition: width 0.25s ease;
+  }
+  .chart-foot {
+    font-size: 0.82rem;
+    color: var(--color-ink-muted);
+  }
+</style>

@@ -1,0 +1,38 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+import { SITE_CONFIG } from '../config/site';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '推广披露', href: '/disclosure/' },
+];
+---
+<TopicLayout
+  title="商业推广披露与客观研究隔离声明｜加速器指南"
+  description="说明加速器指南的佣金关系披露规则、34家推广资料组与45家非推广资料组的严格边界、未核验链接禁用机制及推广关闭测试承诺。"
+  h1="推广披露与客观研究隔离声明"
+  canonicalPath="/disclosure/"
+  categoryLabel="研究"
+  contentLevel="A 治理说明"
+  evidenceBadge="商业边界公开透明"
+  answerFirst="加速器指南（jiasuqiguide.blog）是一份独立中文网络加速消费指南与研究网站。部分标记为“商业推广”的区域包含或预留推广链接，通过相关链接注册或购买可能为本站带来佣金。但商业推广与客观工具、原创研究、数据排序及 45 家非推广品牌完全隔离。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '光速云（JC-001）独立评测与核验状态', href: '/brands/guangsuyun/' },
+    { title: '79 家品牌资料库（34 推广 / 45 非推广）', href: '/brands/' },
+    { title: '研究方法与证据规范', href: '/methodology/' },
+  ]}
+>
+  <h2>一、本站商业合作与展示原则</h2>
+  <ul>
+    <li><strong>明确标注佣金关系：</strong>所有获准展示的推广链接旁均清晰注明“{SITE_CONFIG.disclosureText}”，不隐藏、不弱化。</li>
+    <li><strong>固定商业展示位 ≠ 客观第一：</strong>光速云（<code>JC-001</code>）作为主推品牌位列推广资料组第 1 位，这仅表示固定商业展示顺序，<strong>不等于客观网络实测第一、不等于全网最低价、也不等于适合所有用户</strong>。</li>
+    <li><strong>人工核验与合规外链规范：</strong>34 家推广资料组（<code>JC-001</code> 至 <code>JC-034</code>）的原始推广链接与优惠码（如光速云 <code>AMM</code>）已由站长于 2026-12-27 人工核验有效；全部推广外链严格保留原始参数、附带佣金披露，并统一使用 <code>target="_blank" rel="nofollow sponsored noopener"</code>，绝不使用虚假倒计时或“立即抢购”话术。</li>
+    <li><strong>45 家非推广品牌零商业介入：</strong>编号 <code>JC-035</code> 至 <code>JC-079</code> 的 45 家品牌严格执行 <code>promotionEligible=false</code>、<code>affiliateEnabled=false</code>、<code>commercialPlacement=false</code>，绝不添加推广链接、邀请码、佣金追踪或购买引导按钮。</li>
+  </ul>
+
+  <h2>二、全局关闭推广开关验证</h2>
+  <p>
+    本站架构内置全局商业推广总开关（<code>AFFILIATE_ENABLED=false</code>）。关闭全部商业推广模块后，以下全部核心能力与计算结果保持 100% 完整且完全一致：网络加速需求自测（含“暂时不需要买”结论）、计费对比计算器、体验前后记录、33/79 计费方式研究、有效使用成本模型、79 家品牌与 560 条套餐客观数据、以及全站 24 个专题教程。
+  </p>
+</TopicLayout>

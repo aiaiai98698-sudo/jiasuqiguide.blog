@@ -1,0 +1,51 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '体验排查', href: '/quality/speed/' },
+  { name: '晚高峰', href: '/quality/peak/' },
+];
+---
+<TopicLayout
+  title="晚高峰网速慢、晚上游戏卡顿怎么排查？分时段对照记录法｜加速器指南"
+  description="建立按本地时区记录的工作日与周末分时段网络体验对照表，解释晚高峰跨网拥塞成因，明确在无同条件多时段数据时不制作晚高峰性能排名。"
+  h1="晚高峰网速慢、晚上游戏卡顿怎么查：分时段记录法"
+  canonicalPath="/quality/peak/"
+  categoryLabel="体验排查"
+  contentLevel="S 完整专题"
+  evidenceBadge="分时段对照规范·无虚构晚高峰排行"
+  answerFirst="白天测速正常、一到晚上 20:00–23:30 就延迟飙升或视频转圈，是典型的晚高峰拥塞现象——既可能发生在小区宽带共享上行出口，也可能发生在国际互联出口。验证任何加速器是否真正改善晚高峰，必须按本地时区在相同网络环境下留存“非高峰 vs 晚高峰”及“工作日 vs 周末”的多时段记录，切忌凭下午三点的试用表现直接签年付。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '使用前后体验记录工具', href: '/tools/experience/' },
+    { title: '延迟高原因判断树', href: '/quality/latency/' },
+    { title: '免费试用避坑清单', href: '/trial/' },
+    { title: '原创研究三：体验对照方法', href: '/research/experience-method/' },
+  ]}
+>
+  <h2>一、建议的分时段对照记录矩阵（按本地时区）</h2>
+  <p>在决定购买月付或年付前，建议利用免费试用或单月观察期，至少在以下四个窗口使用同一设备、同一有线网络与同一目标服务采集样本，并保存至 <a href="/tools/experience/">体验记录工具</a>：</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>观测窗口（本地时区）</th>
+          <th>时段特征</th>
+          <th>重点核对现象</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>工作日白天（10:00–16:00）</td><td>全网空闲基线</td><td>确定物理距离底噪与设备正常吞吐上限</td></tr>
+        <tr><td>工作日早晚高峰（20:00–23:00）</td><td>跨网与国际出口最拥挤窗口</td><td>观察延迟抬升幅度、抖动尖峰与是否出现持续丢包</td></tr>
+        <tr><td>周末晚高峰（周五/周六 20:30–23:30）</td><td>游戏联机与流媒体双峰值</td><td>重点检验游戏开黑稳定度与标称不降速是否名副其实</td></tr>
+        <tr><td>深夜低谷（01:00–03:00）</td><td>外部拥塞大幅下降</td><td>若深夜依然高抖动丢包，大概率需回查本地路由/光猫故障</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>二、为什么本站不发布“晚高峰最稳品牌排行榜”？</h2>
+  <p>
+    不同城市、不同运营商（电信/联通/移动/海外本地 ISP）在晚高峰的国际出口拥塞程度差异极大。在缺少相同测试条件、覆盖多日多时段且公开原始日志的受控实测数据前，任何“晚高峰综合排行榜”都不具备科学复验基础。本站坚持只提供可复用的分时段记录框架，由您在自己真实宽带环境下做出有据可查的判断。
+  </p>
+</TopicLayout>

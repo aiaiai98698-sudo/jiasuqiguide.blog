@@ -1,0 +1,42 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+import { SITE_CONFIG } from '../config/site';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '关于本站', href: '/about/' },
+];
+---
+<TopicLayout
+  title="关于加速器指南（AccelGuide）｜独立定位与跨站分工｜加速器指南"
+  description="了解加速器指南（jiasuqiguide.blog / AccelGuide）的独立站点定位、核心服务任务、技术架构与透明研究理念。"
+  h1="关于加速器指南（AccelGuide）"
+  canonicalPath="/about/"
+  categoryLabel="研究"
+  contentLevel="A 站点说明"
+  evidenceBadge="独立中文消费指南"
+  answerFirst="加速器指南（AccelGuide，简称 AG，唯一规范域名 https://jiasuqiguide.blog/）是一个独立的中文网络加速消费指南、计费研究与实用工具网站。我们的首要任务不是催促你购买任何产品，而是帮你先判断有没有必要买、怎么看懂收费规则、以及怎么用前后对照记录核实真实体验。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '研究方法与证据规范', href: '/methodology/' },
+    { title: '推广披露声明', href: '/disclosure/' },
+    { title: '联系站长与纠错', href: '/contact/' },
+    { title: 'HTML 网站地图', href: '/sitemap/' },
+  ]}
+>
+  <h2>一、我们重点解决哪些用户问题？</h2>
+  <ul>
+    <li>我的网络卡顿究竟是硬件/Wi-Fi 问题还是跨区线路问题？有没有必要买加速器？</li>
+    <li>游戏加速器、海外回国服务、VPN、代理客户端与机场分别是什么，能不能混比？</li>
+    <li>每周只用两三天，按小时暂停、包月、年付折算与一次性流量包到底怎么算真实单日支出？</li>
+    <li>买前如何核查试用转付费、流量倍率、刷新日历与退款条款？买后如何同条件核实是否真的改善？</li>
+  </ul>
+
+  <h2>二、站点技术与视觉身份</h2>
+  <p>
+    本站采用 Astro 静态输出、TypeScript 强类型计算引擎与 Pagefind 全站中文检索构建，以深海航行、风帆与指南针为原创视觉意象，追求清晰的数据表格、克制的留白与无障碍键盘/移动端体验，全部核心正文与答案均存在于静态 HTML 中。
+  </p>
+  <p>
+    官方域名：<code>{SITE_CONFIG.domain}</code>｜联系纠错 Telegram：<code>{SITE_CONFIG.adminTg}</code>
+  </p>
+</TopicLayout>

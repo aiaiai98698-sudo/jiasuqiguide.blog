@@ -1,0 +1,23 @@
+{
+  "studyId": "RESEARCH-03-EXPERIENCE-METHOD",
+  "observedAt": "2026-12-27",
+  "fieldsCount": 22,
+  "deltaFormulas": {
+    "lowerIsBetter": "baseline - after (keeps negative worsened values)",
+    "higherIsBetter": "after - baseline",
+    "packetLossUnit": "percentage_points (个百分点)",
+    "zeroBaselineRelativePct": "null (不可计算)"
+  },
+  "consistencyGates": [
+    "device",
+    "operatingSystem",
+    "networkType",
+    "target"
+  ],
+  "prohibitedActions": [
+    "未授权外部探测",
+    "伪造实时测速动画",
+    "将主观评分冒充本站实测",
+    "存储订阅链接/密码/凭据"
+  ]
+}

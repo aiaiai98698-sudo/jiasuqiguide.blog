@@ -1,0 +1,39 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '体验排查', href: '/quality/speed/' },
+  { name: '丢包', href: '/quality/loss/' },
+];
+---
+<TopicLayout
+  title="网络丢包率怎么看？样本量、连续丢包与百分点变化解读｜加速器指南"
+  description="解释网络丢包率的正确读法：区分小样本偶然失败与连续丢包、明确丢包变化优先用百分点表述、提供合法自有环境排查步骤，不对未授权外部目标探测。"
+  h1="网络丢包怎么看：样本量、连续失败与百分点解读"
+  canonicalPath="/quality/loss/"
+  categoryLabel="体验排查"
+  contentLevel="A 实用排查专题"
+  evidenceBadge="自有环境合法观测规范"
+  answerFirst="看懂丢包率必须同时看“总发送样本数”和“是否连续失败”：只发 4 个探测包丢了 1 个就报 25% 丢包，远不如连续 100 个样本丢 3 个有统计意义。在对比使用加速器前后的丢包改善时，应优先使用“个百分点”表达（例如从 3% 降至 1% 写作“下降 2 个百分点”），避免与相对百分比混淆。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '使用前后体验记录工具', href: '/tools/experience/' },
+    { title: '网络测速与条件记录', href: '/quality/speed/' },
+    { title: '网络抖动怎么看', href: '/quality/jitter/' },
+    { title: '延迟高排查树', href: '/quality/latency/' },
+  ]}
+>
+  <h2>一、正确解读丢包率的四个关键细节</h2>
+  <ul>
+    <li><strong>样本数量决定可信度：</strong>仅观测 4–10 个包极易受偶发调度影响；在合法自有网络环境或游戏内统计面板中，建议观察至少 100 个样本或持续 2–5 分钟以上窗口。</li>
+    <li><strong>孤立单次丢包 vs 连续丢包（Burst Loss）：</strong>偶尔 1% 的零散单包丢失往往可由应用层纠错吸收；但连续 5–10 个包同时丢失会直接造成游戏画面瞬移、语音卡死或会议掉线。</li>
+    <li><strong>不要把中间节点限速误判为终点丢包：</strong>运营商骨干路由器常对 ICMP 诊断包做低优先级限速，如果中间某一跳显示丢包但最终目标零丢包、延迟平稳，那通常只是中间设备限速，并非真正线路故障。</li>
+    <li><strong>合法观测边界：</strong>仅针对您自己的家庭网关、经授权的测速平台或正在合法运行的游戏/会议内建统计面板读取丢包，禁止对未经授权的第三方服务器发起高频探测或压测。</li>
+  </ul>
+
+  <h2>二、丢包率变化的规范表达方式</h2>
+  <p>
+    假设使用前裸连基线丢包率为 <code>3%</code>，开启试用后在同一时段、同一设备上降至 <code>1%</code>：本站工具与研究统一报告为<strong>“下降 2 个百分点”</strong>，而不是模糊地写“降低 66.7%”。若使用后丢包率反而从 1% 升至 4%，工具将如实标红“上升 3 个百分点”，绝不隐藏变差样本。
+  </p>
+</TopicLayout>

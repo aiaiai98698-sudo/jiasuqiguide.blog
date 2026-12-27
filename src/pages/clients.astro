@@ -1,0 +1,68 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+import ClientCostTable from '../components/charts/ClientCostTable.astro';
+import clients from '../data/approved/clients.json';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '体验排查', href: '/quality/speed/' },
+  { name: '客户端选择', href: '/clients/' },
+];
+
+const faqs = [
+  {
+    question: 'Mihomo、sing-box、Clash Verge Rev 和机场分别是什么关系？',
+    answer: 'Mihomo（Clash.Meta）与 sing-box 是底层代理内核；Clash Verge Rev、FlClash、Hiddify 等是封装了界面的第三方代理客户端软件；机场则是提供节点与流量的网络服务商。购买客户端软件不含节点，购买机场也不必然赠送付费客户端。',
+  },
+  {
+    question: '为什么苹果 iOS 端经常需要额外花钱买客户端？',
+    answer: 'iOS 生态的主流代理客户端（如 Shadowrocket、Stash、Quantumult X、Surge 5）多为 App Store 商业付费软件，采用一次性买断或独立订阅收费，具体价格与上架区域以对应商店实时页面为准，应计入首期总预算。',
+  },
+];
+---
+<TopicLayout
+  title="加速器与代理客户端选择指南｜12款主流客户端费用、平台与内核对照｜加速器指南"
+  description="基于 28 份代理客户端知识库，对比 Clash Verge Rev、Mihomo、FlClash、Clash Mi、v2rayN、v2rayNG、Shadowrocket、Stash、sing-box、Hiddify、Karing 与 OpenClash 的平台、授权费用与官方来源。"
+  h1="加速器客户端怎么选：平台条件、软件授权费用与官方来源"
+  canonicalPath="/clients/"
+  categoryLabel="客户端"
+  contentLevel="S 完整专题"
+  evidenceBadge="28份客户端知识库核对（2026-12-09）"
+  answerFirst="选择客户端前必须厘清四层概念：底层内核（Mihomo / sing-box / Xray）、图形客户端（Clash Verge Rev / FlClash / v2rayN / Shadowrocket 等）、机场订阅服务与游戏专线加速器属于完全不同的实体。Windows、Android 与 Linux 多数主流客户端为开源免费，而 iOS/macOS 生态存在显著的商业软件额外费用，核算购置预算时不可遗漏。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '加速器和 VPN、代理软件区别', href: '/vpn-vs-accelerator/' },
+    { title: '计费对比工具（可计入软件额外费用）', href: '/tools/billing/' },
+    { title: '主机联机与路由器部署成本', href: '/scenes/console/' },
+    { title: '家庭多设备共享边界', href: '/scenes/family/' },
+  ]}
+>
+  <h2>一、12 款核心关注客户端与内核速查表</h2>
+  <p>
+    优先围绕 Windows、macOS、Android、iOS/iPadOS、Linux 与 OpenWrt 六大平台，聚焦购买与使用门槛、软件额外费用及官方发行来源（完整协议级配置教程属代理软件专项站职责，本站不机械复制下载站镜像，亦绝不提供任何未授权安装包或破解软件）：
+  </p>
+  <ClientCostTable featuredOnly={true} />
+
+  <h2>二、按操作系统划分的购买与使用门槛要点（进入六大平台三级专题）</h2>
+  <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+    <a href="/clients/windows/" class="btn btn-outline" style="padding:6px 12px; font-size:0.86rem;">Windows 客户端专题 →</a>
+    <a href="/clients/macos/" class="btn btn-outline" style="padding:6px 12px; font-size:0.86rem;">macOS 客户端专题 →</a>
+    <a href="/clients/android/" class="btn btn-outline" style="padding:6px 12px; font-size:0.86rem;">Android 客户端专题 →</a>
+    <a href="/clients/ios/" class="btn btn-outline" style="padding:6px 12px; font-size:0.86rem;">iOS/iPadOS 付费软件专题 →</a>
+    <a href="/clients/linux/" class="btn btn-outline" style="padding:6px 12px; font-size:0.86rem;">Linux 客户端专题 →</a>
+    <a href="/clients/openwrt/" class="btn btn-outline" style="padding:6px 12px; font-size:0.86rem;">OpenWrt 软路由专题 →</a>
+  </div>
+  <ul>
+    <li><strong>Windows / macOS / Linux 桌面端：</strong>Clash Verge Rev、FlClash、v2rayN、Clash Mi、Hiddify、Karing 均为活跃跨平台或桌面客户端，软件本身以开源免费为主；需注意 macOS 区分 Apple Silicon（arm64）与 Intel（x86_64）架构，且商业级 Surge Mac 属独立高价软件授权。</li>
+    <li><strong>Android 安卓端：</strong>v2rayNG、FlClash、Clash Mi、Hiddify、Karing、sing-box for Android 等覆盖完善；选型重点是核对 APK 架构（arm64-v8a 等）、Android 系统 VPN 权限以及厂商后台省电白名单设置。</li>
+    <li><strong>iOS / iPadOS 苹果移动端：</strong>Shadowrocket、Stash、Quantumult X、Surge 5 需核对 App Store 地区账号与独立软件费用（买断或订阅）；另需核对服务商是否提供兼容的订阅格式。</li>
+    <li><strong>OpenWrt 软路由与游戏主机协同：</strong>OpenClash 等路由插件依赖具体路由器固件架构、CPU 性能、内存空间与 firewall4 兼容性，部署前务必核查硬件规格与维护成本。</li>
+  </ul>
+
+  <h2>三、完整 28 份客户端知识库索引总表</h2>
+  <p>
+    以下完整列出由《通用机场代理客户端大全与 SEO/GEO/AEO 知识库 V2.0》结构化导入的全部 <strong>{clients.length}</strong> 份客户端档案（资料核对日期 2026-12-09，安装前请一律在官方仓库或商店核验最新发行版本与签名）：
+  </p>
+  <ClientCostTable featuredOnly={false} />
+</TopicLayout>

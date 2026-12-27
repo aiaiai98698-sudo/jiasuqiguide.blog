@@ -1,0 +1,41 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '体验排查', href: '/quality/speed/' },
+  { name: '网络抖动', href: '/quality/jitter/' },
+];
+---
+<TopicLayout
+  title="网络抖动（Jitter）是什么意思？延迟波动口径与游戏会议影响｜加速器指南"
+  description="解释网络抖动（延迟波动）与平均延迟的本质差异，公开常见工具的抖动计算口径区别，并串联视频会议、直播推流与联机游戏的稳定性核查。"
+  h1="网络抖动怎么看：延迟波动、计算口径与实时体验影响"
+  canonicalPath="/quality/jitter/"
+  categoryLabel="体验排查"
+  contentLevel="S 完整专题"
+  evidenceBadge="指标定义透明公开"
+  answerFirst="平均延迟只反映快慢的均值，而网络抖动（Jitter）衡量的是数据包往返延迟的离散波动程度。一条平均 70 ms 但抖动仅 2 ms 的线路，在游戏和视频会议中的实际体验往往远胜于平均 45 ms 但抖动高达 40 ms 的线路。对比抖动数据时，必须注意不同测速工具的计算口径并不完全一致。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '视频会议卡顿排查', href: '/scenes/meeting/' },
+    { title: '直播推流上行稳定预算', href: '/scenes/live/' },
+    { title: '电脑游戏延迟与卡顿排查', href: '/scenes/pc/' },
+    { title: '使用前后体验记录工具', href: '/tools/experience/' },
+  ]}
+>
+  <h2>一、为什么不同测速工具报出的“抖动值”不能直接混比？</h2>
+  <p>不同软件与协议文档对 Jitter 的统计定义存在差异，用户在记录使用前后对照时，必须保持前后使用<strong>同一款测速工具</strong>：</p>
+  <ul>
+    <li><strong>相邻差值均值法（常见于网页测速与 VoIP）：</strong>计算连续相邻两次 RTT 测量的绝对差值之平均值（或按 RFC 3550 指数平滑估计），直观反映连续包之间的节拍晃动。</li>
+    <li><strong>标准差口径（常见于命令行 ping 汇总中的 mdev/stddev）：</strong>衡量所有样本相对平均延迟的离散程度，对偶发极端毛刺（Spike）更为敏感。</li>
+    <li><strong>极差或百分位差（如 P95 − P50）：</strong>工程上常用来捕捉晚高峰长尾尖峰延迟，比单一均值更能暴露“每隔十秒卡一下”的体感问题。</li>
+  </ul>
+
+  <h2>二、高抖动对三大实时场景的直接破坏</h2>
+  <ul>
+    <li><strong>视频会议：</strong>接收端抖动缓冲区（Jitter Buffer）被迫动态拉长，引发语音延迟、回声与机械音断续。</li>
+    <li><strong>联机游戏：</strong>服务端预测与客户端位置同步失调，表现为人物瞬移、技能判定吞指令。</li>
+    <li><strong>直播推流：</strong>RTMP/SRT 发送队列来回积压，触发推流软件动态降码率或直接网络丢帧。</li>
+  </ul>
+</TopicLayout>

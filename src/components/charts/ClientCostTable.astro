@@ -1,0 +1,65 @@
+---
+import clients from '../../data/approved/clients.json';
+
+export interface Props {
+  featuredOnly?: boolean;
+}
+const { featuredOnly = false } = Astro.props;
+const priorityIds = new Set([
+  'clash-verge-rev',
+  'flclash',
+  'clash-mi',
+  'v2rayn',
+  'v2rayng',
+  'shadowrocket',
+  'stash',
+  'sing-box-android',
+  'sing-box-ios',
+  'hiddify',
+  'karing',
+  'openclash',
+]);
+const list = featuredOnly ? clients.filter((c) => priorityIds.has(c.clientId)) : clients;
+---
+<figure class="chart-card">
+  <h3 class="chart-title">客户端平台、内核与软件额外授权费用对照（共 {list.length} 款）</h3>
+  <p class="chart-sub">来源：通用代理客户端知识库 V2.0（资料核对日期 2026-12-09）｜区分软件授权费用与机场服务费用</p>
+  <div class="table-wrap" style="margin-bottom:8px;">
+    <table>
+      <thead>
+        <tr>
+          <th>客户端名称</th>
+          <th>支持平台</th>
+          <th>主要内核</th>
+          <th>软件费用与授权说明</th>
+          <th>官方项目/商店入口</th>
+        </tr>
+      </thead>
+      <tbody>
+        {list.map((c) => (
+          <tr>
+            <td><strong>{c.name}</strong></td>
+            <td>{c.platforms.join('、')}</td>
+            <td>{c.core}</td>
+            <td>{c.licenseOrPrice}</td>
+            <td>
+              {c.officialUrl.startsWith('http') ? (
+                <a href={c.officialUrl} target="_blank" rel="noopener noreferrer">官方入口</a>
+              ) : (
+                <span>以官方商店为准</span>
+              )}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <figcaption class="chart-foot">说明：购买付费客户端（如 Shadowrocket、Stash、Surge）不包含任何节点或流量；购买机场套餐亦不必然赠送付费客户端授权。Mihomo、sing-box 与 Xray 属于底层代理内核，需与图形客户端区分。</figcaption>
+</figure>
+
+<style>
+  .chart-card { margin: 24px 0; padding: 20px; background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+  .chart-title { margin: 0 0 4px; font-size: 1.06rem; }
+  .chart-sub { margin: 0 0 12px; font-size: 0.82rem; color: var(--color-ink-muted); }
+  .chart-foot { font-size: 0.82rem; color: var(--color-ink-muted); }
+</style>

@@ -1,0 +1,614 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '../../config/site';
+import plansDb from '../../data/approved/plans.json';
+
+const compactPlans = plansDb
+  .filter((p) => p.initialPayment !== null)
+  .map((p) => ({
+    planId: p.planId,
+    brandId: p.brandId,
+    brandName: p.brandName,
+    planName: p.originalPlanName,
+    billingModel: p.billingModel,
+    initialPayment: p.initialPayment,
+    trafficGB: p.trafficUnit === 'TB' && p.trafficAllowance !== null ? p.trafficAllowance * 1000 : p.trafficAllowance,
+    sourcePriceText: p.sourcePriceText,
+    sourceTrafficText: p.sourceTrafficText,
+    promo: p.promotionEligible,
+  }));
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '独立工具', href: '/tools/billing/' },
+  { name: '计费对比', href: '/tools/billing/' },
+];
+---
+<BaseLayout
+  title="加速器计费对比工具｜首付、有效使用日与小时成本试算｜加速器指南"
+  description="支持2至4套加速或机场方案同屏对比，区分实际首次付款与折算月均，按每周使用天数与流量倍率核算有效日成本、有效小时成本与流量缺口。"
+  canonicalPath="/tools/billing/"
+  ogImagePath="/brand/og/og-tools-billing.png"
+  pageType="WebApplication"
+  breadcrumbs={breadcrumbs}
+  currentPath="/tools/billing/"
+>
+  <div class="container tool-page" data-pagefind-filter="分类:工具">
+    <nav class="breadcrumb" aria-label="面包屑导航" data-pagefind-ignore="all">
+      <a href="/">首页</a><span>/</span><span>独立工具</span><span>/</span><span aria-current="page">计费对比</span>
+    </nav>
+
+    <header class="tool-hero">
+      <h1>加速器与套餐计费对比计算器</h1>
+      <p class="tool-lead">
+        同时比较 2–4 套方案的<strong>实际首次付款</strong>、<strong>折算月均</strong>、<strong>有效使用日成本</strong>与<strong>流量适配度</strong>。年付方案绝不混入单月可购榜；若使用天数为 0，成本严格显示“不可计算”；关闭商业推广后所有运算结果完全不变。
+      </p>
+      <div class="badge-row">
+        <span class="badge badge-sea">首付优先透明展示</span>
+        <span class="badge badge-aqua">支持资料预设与自定义输入</span>
+        <span class="badge badge-unknown">复核日期：{SITE_CONFIG.researchBaselineDate}</span>
+      </div>
+    </header>
+
+    <section class="card usage-card" aria-label="个人使用频率与预算输入">
+      <h2 style="margin-top:0; font-size:1.15rem;">一、设置你的个人使用模拟参数（模拟场景）</h2>
+      <div class="usage-grid">
+        <label>
+          <span>首次付款预算上限（元）</span>
+          <input type="number" id="u-budget" value="100" min="0" step="10" />
+        </label>
+        <label>
+          <span>每周使用天数（0–7 天）</span>
+          <input type="number" id="u-days" value="2" min="0" max="7" step="1" />
+        </label>
+        <label>
+          <span>每个使用日时长（小时）</span>
+          <input type="number" id="u-hours" value="3" min="0" max="24" step="0.5" />
+        </label>
+        <label>
+          <span>预期使用月数（按 4 周/期模拟）</span>
+          <input type="number" id="u-months" value="1" min="1" max="24" step="1" />
+        </label>
+        <label>
+          <span>预计每月实际流量（GB）</span>
+          <input type="number" id="u-traffic" value="60" min="0" step="10" />
+        </label>
+      </div>
+      <div class="preset-bar">
+        <span style="font-size:0.84rem; font-weight:700; color:var(--color-deep-sea);">快速载入预设组合：</span>
+        <button type="button" class="btn btn-outline btn-sm" id="preset-default">默认 3 档对照（月付 / 年付 / 一次性）</button>
+        <button type="button" class="btn btn-outline btn-sm" id="preset-gaming">周末游戏（可暂停计时 vs 包月）</button>
+        <button type="button" class="btn btn-outline btn-sm" id="add-plan-btn">+ 增加自定义方案（最多 4 套）</button>
+      </div>
+
+      <div class="db-picker-box">
+        <span style="font-size:0.84rem; font-weight:700; color:var(--color-deep-sea);">或直接从 79 家品牌 560 条资料库导入任意真实套餐（推广与非推广平等检索）：</span>
+        <div class="db-picker-row">
+          <input type="search" id="db-plan-search" placeholder="搜索品牌或套餐名，如：魔戒、光速云、JustMySocks、年付..." />
+          <select id="db-plan-select" aria-label="选择资料库套餐">
+            <option value="">请先选择或输入筛选（已加载 {compactPlans.length} 档含标价套餐）</option>
+          </select>
+          <button type="button" class="btn btn-teal btn-sm" id="db-plan-add-btn">导入为对比方案</button>
+        </div>
+      </div>
+    </section>
+
+    <script id="approved-plans-json" type="application/json" set:html={JSON.stringify(compactPlans)} />
+
+    <section id="plans-editor" class="plans-editor" aria-label="对比方案参数编辑"></section>
+
+    <div style="margin-block: 16px; display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+      <button type="button" class="btn btn-volt" id="run-compare-btn">立即重算对比表</button>
+      <button type="button" class="btn btn-teal" id="share-compare-btn">复制可分享对比链接</button>
+      <button type="button" class="btn btn-outline" id="export-compare-csv-btn">导出对比结果 CSV</button>
+      <a href="/billing/" class="btn btn-outline">阅读《收费方式》万字详解</a>
+      <a href="/tools/experience/" class="btn btn-outline">去记录实际体验前后对照</a>
+      <span id="share-feedback" style="font-size:0.84rem; color:var(--color-teal-dark); font-weight:700;"></span>
+    </div>
+
+    <section class="card" id="compare-output" aria-live="polite"></section>
+
+    <noscript>
+      <div class="callout" style="margin-top:20px;">
+        <strong>无 JavaScript 核心公式：</strong>
+        折算月均 = 购买周期实际支付金额 ÷ 包含月数；
+        有效使用日成本 = 期间实际总支出（含额外软件授权费）÷ 实际使用天数（使用 0 天为不可计算）；
+        有效小时成本 = 期间实际总支出 ÷ 有效使用小时；
+        一次性流量包总量不可视为每月刷新额度。
+      </div>
+    </noscript>
+  </div>
+</BaseLayout>
+
+<script>
+  import { evaluatePlan, type BillingModel, type PauseEligibility, type PlanCandidate } from '../../utils/billing';
+
+  let currentPlans: PlanCandidate[] = [];
+
+  const DEFAULT_PRESET: PlanCandidate[] = [
+    {
+      planId: 'GSY-A',
+      brandName: '光速云（2026-12 已核验）',
+      planName: '极速A版 · 月付',
+      serviceCategory: 'AIRPORT_PROXY',
+      billingModel: 'MONTHLY',
+      initialPayment: 25,
+      billingPeriodMonths: 1,
+      monthlyPurchaseAvailable: true,
+      monthlyPurchasePrice: 25,
+      totalDurationHours: null,
+      pauseEligibility: 'NO',
+      minChargeUnitMinutes: null,
+      validityDays: 30,
+      trafficAllowanceGB: 168,
+      trafficIsPeriodic: true,
+      trafficMultiplier: 1,
+      extraSoftwareCost: 0,
+      verifiedAt: '2026-12-27（资料摘录）',
+      sourceLabel: '79家资料汇编 JC-001',
+    },
+    {
+      planId: 'GSY-B',
+      brandName: '光速云（2026-12 已核验）',
+      planName: '轻量B版 · 年付',
+      serviceCategory: 'AIRPORT_PROXY',
+      billingModel: 'YEARLY',
+      initialPayment: 99,
+      billingPeriodMonths: 12,
+      monthlyPurchaseAvailable: false,
+      monthlyPurchasePrice: null,
+      totalDurationHours: null,
+      pauseEligibility: 'NO',
+      minChargeUnitMinutes: null,
+      validityDays: 365,
+      trafficAllowanceGB: 69,
+      trafficIsPeriodic: true,
+      trafficMultiplier: 1,
+      extraSoftwareCost: 0,
+      verifiedAt: '2026-12-27（资料摘录）',
+      sourceLabel: '79家资料汇编 JC-001',
+    },
+    {
+      planId: 'GSY-C',
+      brandName: '光速云（2026-12 已核验）',
+      planName: '永久C套餐 · 一次性',
+      serviceCategory: 'AIRPORT_PROXY',
+      billingModel: 'ONE_TIME_TRAFFIC',
+      initialPayment: 147,
+      billingPeriodMonths: null,
+      monthlyPurchaseAvailable: false,
+      monthlyPurchasePrice: null,
+      totalDurationHours: null,
+      pauseEligibility: 'NO',
+      minChargeUnitMinutes: null,
+      validityDays: null,
+      trafficAllowanceGB: 247,
+      trafficIsPeriodic: false,
+      trafficMultiplier: 1,
+      extraSoftwareCost: 0,
+      verifiedAt: '2026-12-27（资料摘录）',
+      sourceLabel: '79家资料汇编 JC-001',
+    },
+  ];
+
+  const GAMING_PRESET: PlanCandidate[] = [
+    {
+      planId: 'SIM-DUR',
+      brandName: '模拟示例 · 计时型',
+      planName: '可暂停计时包（500小时示例）',
+      serviceCategory: 'GAME_ACCELERATOR',
+      billingModel: 'DURATION',
+      initialPayment: 45,
+      billingPeriodMonths: null,
+      monthlyPurchaseAvailable: false,
+      monthlyPurchasePrice: null,
+      totalDurationHours: 500,
+      pauseEligibility: 'CONDITIONAL',
+      minChargeUnitMinutes: 1,
+      validityDays: null,
+      trafficAllowanceGB: null,
+      trafficIsPeriodic: false,
+      trafficMultiplier: null,
+      extraSoftwareCost: 0,
+      verifiedAt: '模拟输入示例',
+      sourceLabel: '自定义计时模型示例',
+    },
+    {
+      planId: 'SIM-MON',
+      brandName: '模拟示例 · 包月型',
+      planName: '游戏加速包月（30天示例）',
+      serviceCategory: 'GAME_ACCELERATOR',
+      billingModel: 'MONTHLY',
+      initialPayment: 30,
+      billingPeriodMonths: 1,
+      monthlyPurchaseAvailable: true,
+      monthlyPurchasePrice: 30,
+      totalDurationHours: null,
+      pauseEligibility: 'NO',
+      minChargeUnitMinutes: null,
+      validityDays: 30,
+      trafficAllowanceGB: null,
+      trafficIsPeriodic: false,
+      trafficMultiplier: null,
+      extraSoftwareCost: 0,
+      verifiedAt: '模拟输入示例',
+      sourceLabel: '自定义包月模型示例',
+    },
+  ];
+
+  const editorEl = document.getElementById('plans-editor')!;
+  const outEl = document.getElementById('compare-output')!;
+
+  function renderEditor() {
+    editorEl.innerHTML = currentPlans
+      .map(
+        (p, idx) => `
+      <div class="card plan-edit-card" data-idx="${idx}">
+        <div class="plan-edit-head">
+          <strong>方案 ${idx + 1}</strong>
+          ${currentPlans.length > 2 ? `<button type="button" class="remove-plan-btn" data-idx="${idx}">移除</button>` : ''}
+        </div>
+        <div class="plan-fields">
+          <label><span>方案名称</span><input type="text" data-k="planName" value="${p.planName}" /></label>
+          <label><span>计费类型</span>
+            <select data-k="billingModel">
+              <option value="MONTHLY" ${p.billingModel === 'MONTHLY' ? 'selected' : ''}>包月（可单月买）</option>
+              <option value="YEARLY" ${p.billingModel === 'YEARLY' ? 'selected' : ''}>包年（一次性年付）</option>
+              <option value="QUARTERLY" ${p.billingModel === 'QUARTERLY' ? 'selected' : ''}>包季（3个月）</option>
+              <option value="ONE_TIME_TRAFFIC" ${p.billingModel === 'ONE_TIME_TRAFFIC' ? 'selected' : ''}>一次性流量包（不按月刷新）</option>
+              <option value="DURATION" ${p.billingModel === 'DURATION' ? 'selected' : ''}>按时长计时包</option>
+            </select>
+          </label>
+          <label><span>实际首次付款（元）</span><input type="number" data-k="initialPayment" value="${p.initialPayment}" min="0" step="1" /></label>
+          <label><span>流量额度（GB，留空表示不限/未知）</span><input type="number" data-k="trafficAllowanceGB" value="${p.trafficAllowanceGB ?? ''}" min="0" step="1" /></label>
+          <label><span>节点流量倍率（×）</span><input type="number" data-k="trafficMultiplier" value="${p.trafficMultiplier ?? 1}" min="0.1" step="0.1" /></label>
+          <label><span>总时长（小时，仅计时填）</span><input type="number" data-k="totalDurationHours" value="${p.totalDurationHours ?? ''}" min="0" step="10" /></label>
+          <label><span>暂停资格</span>
+            <select data-k="pauseEligibility">
+              <option value="UNKNOWN" ${p.pauseEligibility === 'UNKNOWN' ? 'selected' : ''}>未知（不可假定允许）</option>
+              <option value="YES" ${p.pauseEligibility === 'YES' ? 'selected' : ''}>官方说明支持暂停</option>
+              <option value="CONDITIONAL" ${p.pauseEligibility === 'CONDITIONAL' ? 'selected' : ''}>有条件支持暂停</option>
+              <option value="NO" ${p.pauseEligibility === 'NO' ? 'selected' : ''}>不支持暂停</option>
+            </select>
+          </label>
+          <label><span>额外软件/客户端费用（元）</span><input type="number" data-k="extraSoftwareCost" value="${p.extraSoftwareCost}" min="0" step="1" /></label>
+        </div>
+      </div>`
+      )
+      .join('');
+
+    editorEl.querySelectorAll('.remove-plan-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const i = Number(btn.getAttribute('data-idx'));
+        currentPlans.splice(i, 1);
+        renderEditor();
+        renderComparison();
+      });
+    });
+
+    editorEl.querySelectorAll('input, select').forEach((el) => {
+      el.addEventListener('change', () => {
+        syncFromDOM();
+        renderComparison();
+      });
+    });
+  }
+
+  function syncFromDOM() {
+    editorEl.querySelectorAll('.plan-edit-card').forEach((card) => {
+      const idx = Number(card.getAttribute('data-idx'));
+      const p = currentPlans[idx];
+      if (!p) return;
+      p.planName = (card.querySelector('[data-k="planName"]') as HTMLInputElement).value.trim() || `方案 ${idx + 1}`;
+      const bm = (card.querySelector('[data-k="billingModel"]') as HTMLSelectElement).value as BillingModel;
+      p.billingModel = bm;
+      p.billingPeriodMonths = bm === 'MONTHLY' ? 1 : bm === 'QUARTERLY' ? 3 : bm === 'YEARLY' ? 12 : null;
+      p.monthlyPurchaseAvailable = bm === 'MONTHLY';
+      p.trafficIsPeriodic = bm !== 'ONE_TIME_TRAFFIC' && bm !== 'DURATION';
+      p.initialPayment = Math.max(0, Number((card.querySelector('[data-k="initialPayment"]') as HTMLInputElement).value) || 0);
+      const tVal = (card.querySelector('[data-k="trafficAllowanceGB"]') as HTMLInputElement).value.trim();
+      p.trafficAllowanceGB = tVal === '' ? null : Math.max(0, Number(tVal));
+      const mVal = (card.querySelector('[data-k="trafficMultiplier"]') as HTMLInputElement).value.trim();
+      p.trafficMultiplier = mVal === '' ? null : Math.max(0.1, Number(mVal));
+      const dVal = (card.querySelector('[data-k="totalDurationHours"]') as HTMLInputElement).value.trim();
+      p.totalDurationHours = dVal === '' ? null : Math.max(0, Number(dVal));
+      p.pauseEligibility = (card.querySelector('[data-k="pauseEligibility"]') as HTMLSelectElement).value as PauseEligibility;
+      p.extraSoftwareCost = Math.max(0, Number((card.querySelector('[data-k="extraSoftwareCost"]') as HTMLInputElement).value) || 0);
+    });
+  }
+
+  function renderComparison() {
+    syncFromDOM();
+    const budgetRaw = (document.getElementById('u-budget') as HTMLInputElement).value.trim();
+    const usage = {
+      budget: budgetRaw === '' ? null : Number(budgetRaw),
+      weeklyDays: Math.max(0, Number((document.getElementById('u-days') as HTMLInputElement).value) || 0),
+      hoursPerDay: Math.max(0, Number((document.getElementById('u-hours') as HTMLInputElement).value) || 0),
+      expectedMonths: Math.max(1, Number((document.getElementById('u-months') as HTMLInputElement).value) || 1),
+      expectedMonthlyTrafficGB: Math.max(0, Number((document.getElementById('u-traffic') as HTMLInputElement).value) || 0),
+    };
+
+    const evals = currentPlans.map((p) => evaluatePlan(p, usage));
+
+    outEl.innerHTML = `
+      <h2 style="margin-top:0; font-size:1.18rem;">二、方案对比结果（实际首付优先展示）</h2>
+      <p style="font-size:0.86rem; color:var(--color-ink-muted);">
+        模拟参数：每周 ${usage.weeklyDays} 天 × 每次 ${usage.hoursPerDay} 小时 × ${usage.expectedMonths} 个周期（每期按 4 周 28 天模拟），预算上限 ${usage.budget === null ? '未设' : `${usage.budget} 元`}。本计算结果属于模拟场景，无法确认规则时不做强行排名。
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>方案名称</th>
+              <th>实际首付（含软件费）</th>
+              <th>折算月均</th>
+              <th>预算适配</th>
+              <th>有效使用日成本</th>
+              <th>有效小时成本</th>
+              <th>流量 / 时长结余提示</th>
+              <th>暂停与未知条件</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${evals
+              .map(
+                (e) => `
+              <tr>
+                <td>
+                  <strong>${e.planName}</strong><br/>
+                  <span style="font-size:0.78rem; color:var(--color-ink-muted);">${e.sourceLabel} · ${e.verifiedAt}</span>
+                </td>
+                <td class="num">
+                  <strong>${e.totalUpfrontOutlay.toFixed(2)} 元</strong>
+                  ${e.extraSoftwareCost > 0 ? `<br/><span style="font-size:0.78rem;">含软件费 ${e.extraSoftwareCost} 元</span>` : ''}
+                </td>
+                <td class="num">${e.amortizedMonthlyCost !== null ? `${e.amortizedMonthlyCost.toFixed(2)} 元/月` : '不适用'}${!e.monthlyPurchaseAvailable && e.billingModel === 'YEARLY' ? '<br/><span class="badge badge-warn">不可单月买</span>' : ''}</td>
+                <td>${e.withinBudget === null ? '未设预算' : e.withinBudget ? '<span class="badge badge-pass">首付在预算内</span>' : '<span class="badge badge-danger">首付超预算</span>'}</td>
+                <td class="num"><strong>${e.effectiveDailyLabel}</strong></td>
+                <td class="num">${e.effectiveHourlyLabel}</td>
+                <td>
+                  ${e.trafficNote}
+                  ${e.remainingDurationHours !== null ? `<br/>预计剩余时长：<strong>${e.remainingDurationHours} 小时</strong>` : ''}
+                </td>
+                <td>
+                  ${e.pauseStatusLabel}
+                  ${e.unknownConditions.length > 0 ? `<br/><span style="font-size:0.78rem; color:var(--color-warn);">${e.unknownConditions.join('；')}</span>` : ''}
+                </td>
+              </tr>`
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+      ${evals
+        .filter((e) => e.monthlyPurchaseWarning)
+        .map((e) => `<p style="font-size:0.86rem; color:var(--color-deep-sea); margin-bottom:6px;">• <strong>${e.planName}</strong>：${e.monthlyPurchaseWarning}</p>`)
+        .join('')}
+    `;
+  }
+
+  function loadPreset(preset: PlanCandidate[]) {
+    currentPlans = preset.map((x) => ({ ...x }));
+    renderEditor();
+    renderComparison();
+  }
+
+  document.getElementById('preset-default')?.addEventListener('click', () => loadPreset(DEFAULT_PRESET));
+  document.getElementById('preset-gaming')?.addEventListener('click', () => loadPreset(GAMING_PRESET));
+  document.getElementById('add-plan-btn')?.addEventListener('click', () => {
+    if (currentPlans.length >= 4) return;
+    currentPlans.push({
+      planId: `CUSTOM-${currentPlans.length + 1}`,
+      brandName: '用户自定义方案',
+      planName: `自定义方案 ${currentPlans.length + 1}`,
+      serviceCategory: 'AIRPORT_PROXY',
+      billingModel: 'MONTHLY',
+      initialPayment: 20,
+      billingPeriodMonths: 1,
+      monthlyPurchaseAvailable: true,
+      monthlyPurchasePrice: 20,
+      totalDurationHours: null,
+      pauseEligibility: 'UNKNOWN',
+      minChargeUnitMinutes: null,
+      validityDays: 30,
+      trafficAllowanceGB: 100,
+      trafficIsPeriodic: true,
+      trafficMultiplier: 1,
+      extraSoftwareCost: 0,
+      verifiedAt: '用户手动输入',
+      sourceLabel: '用户自定义报价',
+    });
+    renderEditor();
+    renderComparison();
+  });
+
+  document.getElementById('run-compare-btn')?.addEventListener('click', renderComparison);
+  ['u-budget', 'u-days', 'u-hours', 'u-months', 'u-traffic'].forEach((id) => {
+    document.getElementById(id)?.addEventListener('change', renderComparison);
+  });
+
+  // 79-brand / 560-plan database live picker
+  const dbRawEl = document.getElementById('approved-plans-json');
+  const dbSearchEl = document.getElementById('db-plan-search') as HTMLInputElement | null;
+  const dbSelectEl = document.getElementById('db-plan-select') as HTMLSelectElement | null;
+  const dbAddBtn = document.getElementById('db-plan-add-btn');
+  const dbPlans: Array<any> = dbRawEl ? JSON.parse(dbRawEl.textContent || '[]') : [];
+
+  function populateDbSelect(filterText: string) {
+    if (!dbSelectEl) return;
+    const q = filterText.trim().toLowerCase();
+    const matched = q
+      ? dbPlans.filter((p) => `${p.brandId} ${p.brandName} ${p.planName} ${p.sourcePriceText}`.toLowerCase().includes(q)).slice(0, 60)
+      : dbPlans.slice(0, 40);
+    dbSelectEl.innerHTML =
+      `<option value="">匹配 ${matched.length} 档（共 ${dbPlans.length} 档含标价记录）— 请选择</option>` +
+      matched
+        .map(
+          (p) =>
+            `<option value="${p.planId}">[${p.brandId} ${p.brandName}] ${p.planName} ｜ ${p.sourcePriceText} ｜ ${p.sourceTrafficText}</option>`
+        )
+        .join('');
+  }
+
+  populateDbSelect('');
+  dbSearchEl?.addEventListener('input', () => populateDbSelect(dbSearchEl.value));
+  dbAddBtn?.addEventListener('click', () => {
+    const pid = dbSelectEl?.value;
+    if (!pid) return;
+    const found = dbPlans.find((p) => p.planId === pid);
+    if (!found) return;
+    const bm: BillingModel =
+      found.billingModel === 'MONTHLY' || found.billingModel === 'YEARLY' || found.billingModel === 'QUARTERLY' || found.billingModel === 'ONE_TIME_TRAFFIC'
+        ? found.billingModel
+        : 'MONTHLY';
+    const candidate: PlanCandidate = {
+      planId: found.planId,
+      brandName: `${found.brandName}（${found.promo ? '推广组·已核验' : '非推广收录'}）`,
+      planName: `${found.brandName} · ${found.planName}`,
+      serviceCategory: 'AIRPORT_PROXY',
+      billingModel: bm,
+      initialPayment: Number(found.initialPayment) || 0,
+      billingPeriodMonths: bm === 'MONTHLY' ? 1 : bm === 'QUARTERLY' ? 3 : bm === 'YEARLY' ? 12 : null,
+      monthlyPurchaseAvailable: bm === 'MONTHLY',
+      monthlyPurchasePrice: bm === 'MONTHLY' ? Number(found.initialPayment) : null,
+      totalDurationHours: null,
+      pauseEligibility: 'NO',
+      minChargeUnitMinutes: null,
+      validityDays: bm === 'YEARLY' ? 365 : bm === 'QUARTERLY' ? 90 : bm === 'MONTHLY' ? 30 : null,
+      trafficAllowanceGB: typeof found.trafficGB === 'number' ? found.trafficGB : null,
+      trafficIsPeriodic: bm !== 'ONE_TIME_TRAFFIC',
+      trafficMultiplier: 1,
+      extraSoftwareCost: 0,
+      verifiedAt: '2026-12-27（资料摘录）',
+      sourceLabel: `79家资料库 ${found.brandId}`,
+    };
+    if (currentPlans.length >= 4) {
+      currentPlans[currentPlans.length - 1] = candidate;
+    } else {
+      currentPlans.push(candidate);
+    }
+    renderEditor();
+    renderComparison();
+  });
+
+  // Shareable URL state encode/decode + CSV export
+  document.getElementById('share-compare-btn')?.addEventListener('click', async () => {
+    syncFromDOM();
+    const params = new URLSearchParams();
+    params.set('b', (document.getElementById('u-budget') as HTMLInputElement).value);
+    params.set('d', (document.getElementById('u-days') as HTMLInputElement).value);
+    params.set('h', (document.getElementById('u-hours') as HTMLInputElement).value);
+    params.set('m', (document.getElementById('u-months') as HTMLInputElement).value);
+    params.set('t', (document.getElementById('u-traffic') as HTMLInputElement).value);
+    params.set(
+      'p',
+      encodeURIComponent(
+        JSON.stringify(
+          currentPlans.map((x) => [x.planName, x.billingModel, x.initialPayment, x.trafficAllowanceGB, x.trafficMultiplier, x.extraSoftwareCost])
+        )
+      )
+    );
+    const shareUrl = `${window.location.origin}${window.location.pathname}?${params.toString()}`;
+    window.history.replaceState(null, '', `?${params.toString()}`);
+    const fb = document.getElementById('share-feedback');
+    try {
+      await navigator.clipboard.writeText(shareUrl);
+      if (fb) fb.textContent = '已复制分享链接到剪贴板（所有参数仅在 URL 中，不上传服务器）';
+    } catch {
+      if (fb) fb.textContent = '已更新地址栏链接，直接复制浏览器 URL 即可分享';
+    }
+  });
+
+  document.getElementById('export-compare-csv-btn')?.addEventListener('click', () => {
+    syncFromDOM();
+    const budgetRaw = (document.getElementById('u-budget') as HTMLInputElement).value.trim();
+    const usage = {
+      budget: budgetRaw === '' ? null : Number(budgetRaw),
+      weeklyDays: Math.max(0, Number((document.getElementById('u-days') as HTMLInputElement).value) || 0),
+      hoursPerDay: Math.max(0, Number((document.getElementById('u-hours') as HTMLInputElement).value) || 0),
+      expectedMonths: Math.max(1, Number((document.getElementById('u-months') as HTMLInputElement).value) || 1),
+      expectedMonthlyTrafficGB: Math.max(0, Number((document.getElementById('u-traffic') as HTMLInputElement).value) || 0),
+    };
+    const evals = currentPlans.map((p) => evaluatePlan(p, usage));
+    const header = '方案名称,计费类型,实际首付含软件费,折算月均,有效使用日成本,有效小时成本,流量提示,来源与核验';
+    const esc = (v: unknown) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+    const body = evals.map((e) =>
+      [e.planName, e.billingModel, e.totalUpfrontOutlay, e.amortizedMonthlyCost ?? '不适用', e.effectiveDailyLabel, e.effectiveHourlyLabel, e.trafficNote, `${e.sourceLabel} ${e.verifiedAt}`].map(esc).join(',')
+    );
+    const blob = new Blob([[header, ...body].join('\n')], { type: 'text/csv;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'accelguide-billing-comparison.csv';
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+
+  // Restore shared URL state if present
+  const sp = new URLSearchParams(window.location.search);
+  if (sp.has('d')) (document.getElementById('u-days') as HTMLInputElement).value = sp.get('d') || '2';
+  if (sp.has('b')) (document.getElementById('u-budget') as HTMLInputElement).value = sp.get('b') || '100';
+  if (sp.has('h')) (document.getElementById('u-hours') as HTMLInputElement).value = sp.get('h') || '3';
+  if (sp.has('m')) (document.getElementById('u-months') as HTMLInputElement).value = sp.get('m') || '1';
+  if (sp.has('t')) (document.getElementById('u-traffic') as HTMLInputElement).value = sp.get('t') || '60';
+  if (sp.has('p')) {
+    try {
+      const parsed = JSON.parse(decodeURIComponent(sp.get('p') || '[]'));
+      if (Array.isArray(parsed) && parsed.length >= 2) {
+        loadPreset(
+          parsed.slice(0, 4).map((arr: any[], idx: number) => {
+            const bm = arr[1] as BillingModel;
+            return {
+              planId: `SHARED-${idx + 1}`,
+              brandName: '分享链接载入',
+              planName: String(arr[0] || `方案 ${idx + 1}`),
+              serviceCategory: 'AIRPORT_PROXY',
+              billingModel: bm,
+              initialPayment: Number(arr[2]) || 0,
+              billingPeriodMonths: bm === 'MONTHLY' ? 1 : bm === 'QUARTERLY' ? 3 : bm === 'YEARLY' ? 12 : null,
+              monthlyPurchaseAvailable: bm === 'MONTHLY',
+              monthlyPurchasePrice: bm === 'MONTHLY' ? Number(arr[2]) || 0 : null,
+              totalDurationHours: null,
+              pauseEligibility: 'UNKNOWN',
+              minChargeUnitMinutes: null,
+              validityDays: null,
+              trafficAllowanceGB: arr[3] === null ? null : Number(arr[3]),
+              trafficIsPeriodic: bm !== 'ONE_TIME_TRAFFIC' && bm !== 'DURATION',
+              trafficMultiplier: Number(arr[4]) || 1,
+              extraSoftwareCost: Number(arr[5]) || 0,
+              verifiedAt: '分享参数恢复',
+              sourceLabel: '用户分享链接',
+            };
+          })
+        );
+      } else {
+        loadPreset(DEFAULT_PRESET);
+      }
+    } catch {
+      loadPreset(DEFAULT_PRESET);
+    }
+  } else {
+    loadPreset(DEFAULT_PRESET);
+  }
+</script>
+
+<style>
+  .tool-page { padding-block: var(--space-8) var(--space-16); }
+  .tool-hero { margin-bottom: var(--space-6); }
+  .tool-lead { max-width: 74ch; color: var(--color-ink-secondary); }
+  .badge-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .usage-card { margin-bottom: var(--space-5); }
+  .usage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; }
+  .usage-grid label, .plan-fields label { display: flex; flex-direction: column; gap: 5px; font-size: 0.84rem; font-weight: 600; color: var(--color-deep-sea); }
+  .usage-grid input, .plan-fields input, .plan-fields select { padding: 8px 10px; border: 1px solid var(--color-border-strong); border-radius: 4px; font-size: 0.92rem; background: var(--color-warm-white); font-family: inherit; }
+  .preset-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--color-border); }
+  .db-picker-box { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--color-border-strong); display: flex; flex-direction: column; gap: 8px; }
+  .db-picker-row { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(240px, 1.5fr) auto; gap: 10px; align-items: center; }
+  .db-picker-row input, .db-picker-row select { padding: 8px 10px; border: 1px solid var(--color-border-strong); border-radius: 4px; font-size: 0.9rem; background: var(--color-warm-white); font-family: inherit; }
+  @media (max-width: 760px) { .db-picker-row { grid-template-columns: 1fr; } }
+  .btn-sm { padding: 6px 12px; font-size: 0.84rem; }
+  .plans-editor { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .plan-edit-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--color-border); }
+  .remove-plan-btn { background: none; border: 1px solid var(--color-danger); color: var(--color-danger); border-radius: 4px; padding: 3px 8px; font-size: 0.78rem; cursor: pointer; }
+  .plan-fields { display: grid; gap: 10px; }
+</style>

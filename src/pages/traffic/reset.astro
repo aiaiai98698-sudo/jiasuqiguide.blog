@@ -1,0 +1,76 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import TrafficResetCalendar from '../../components/charts/TrafficResetCalendar.astro';
+import { RESET_DEEP_SECTIONS } from '../../content/traffic/reset-deep';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '体验排查', href: '/quality/speed/' },
+  { name: '流量重置', href: '/traffic/reset/' },
+];
+
+const faqs = [
+  {
+    question: '自然月刷新、购买日刷新和固定 30 天刷新有什么区别？',
+    answer: '自然月统一在每月 1 日刷新；购买日按每月相同日期刷新（如 15 日买则每月 15 日刷，月末需留意 2 月与小月边界）；固定 30 天则严格每间隔 30 天刷新一次，逢 31 天大月会提前一天。',
+  },
+  {
+    question: '如果服务商页面没写清刷新日期，可以默认按购买日算吗？',
+    answer: '不可以。未明确披露刷新机制的服务商应标记为“未知规则”，禁止自行推定，必须在后台账单页核实刷新时间、到期时间与自动扣款时间三者是否一致。',
+  },
+  {
+    question: '导出的 .ics 日历提醒文件会上传我的购买日期到服务器吗？',
+    answer: '不会。本页流量重置日历与 .ics 生成完全在您本地浏览器内存中完成，不发送任何网络请求，导出后可直接导入 Apple 日历、Google Calendar 或 Outlook。',
+  },
+];
+---
+<TopicLayout
+  title="机场流量什么时候重置？六类刷新规则详解与可导出 .ics 流量重置日历｜加速器指南"
+  description="深度拆解自然月、购买日、固定30天、每日重置、一次性不刷新与未知规则六种机制，内置支持月末闰年边界与一键导出 .ics 日历提醒的交互式流量重置日历。"
+  h1="机场流量哪天重置：六类刷新机制与可导出重置日历"
+  canonicalPath="/traffic/reset/"
+  categoryLabel="体验排查"
+  contentLevel="A 专业深度专题"
+  evidenceBadge="日历边界规则 + .ics 导出工具"
+  answerFirst="确认流量重置日期必须把三件事彻底分开：“流量刷新日”“套餐到期日”与“自动扣款日”。常见规则涵盖自然月 1 日、购买日按月、固定每 30 天、每日重置、一次性不刷新以及未知规则；凡服务商未说明规则的，绝不可自行猜测刷新日。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '流量倍率计算器', href: '/traffic/multiplier/' },
+    { title: '收费方式超级旗舰指南', href: '/billing/' },
+    { title: '退款与自动续费提醒导出', href: '/renewal/' },
+    { title: '560 条套餐价格与重置库', href: '/plans/' },
+  ]}
+>
+  <TrafficResetCalendar />
+
+  {RESET_DEEP_SECTIONS.map((sec) => (
+    <section id={sec.id}>
+      <h2>{sec.heading}</h2>
+      {sec.paragraphs.map((p) => (
+        <p>{p}</p>
+      ))}
+      {sec.id === 'reset-six-models' && (
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>刷新类型</th>
+                <th>核心逻辑</th>
+                <th>典型容易踩坑的边界</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>自然月刷新</strong></td><td>固定每月 1 日 00:00 清零补满</td><td>月中购买若不按天折算，首期可能不足 15 天</td></tr>
+              <tr><td><strong>购买日按月刷新</strong></td><td>按首购当月几号每月对应日刷新</td><td>1 月 31 日开通遇平年 2 月（28 天）或闰年（29 天）需核实是否顺延</td></tr>
+              <tr><td><strong>固定 30 天刷新</strong></td><td>每加 30 × 24 小时循环重置</td><td>逢 31 天大月逐月前移 1 天，跨年后与购买日错开</td></tr>
+              <tr><td><strong>每日重置</strong></td><td>每 24 小时按日额度清零</td><td>无法应对单日大文件峰值，且易受 UTC/北京时间差影响</td></tr>
+              <tr><td><strong>一次性不刷新</strong></td><td>买断总流量池，用完为止</td><td>严禁把“共 247 GB”误读为每月刷新，须核对总有效期</td></tr>
+              <tr><td><strong>未知规则</strong></td><td>官方页面未明确披露锚点</td><td>禁止擅自推定，须在控制台或客服确认</td></tr>
+            </tbody>
+          </table>
+        </div>
+      )}
+    </section>
+  ))}
+</TopicLayout>

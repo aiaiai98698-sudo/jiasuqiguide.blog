@@ -1,0 +1,33 @@
+{
+  "updatedAt": "2026-12-27",
+  "studies": [
+    {
+      "id": "RESEARCH-01",
+      "route": "/research/billing-models/",
+      "status": "PASS_RECALCULATED",
+      "sample": "79 brands / 560 plans",
+      "headline": "33/79 (41.77%)"
+    },
+    {
+      "id": "RESEARCH-02",
+      "route": "/research/active-day-cost/",
+      "status": "PASS_MODEL",
+      "sample": "7 simulation scenarios",
+      "headline": "28-day window; 0-day = 不可计算"
+    },
+    {
+      "id": "RESEARCH-03",
+      "route": "/research/experience-method/",
+      "status": "PASS_METHODOLOGY",
+      "sample": "22 standardized fields",
+      "headline": "Retains negative deltas & percentage points"
+    }
+  ],
+  "plannedLongTermStudies": [
+    {
+      "horizon": "28/90/365天价格与条款追踪",
+      "status": "PLANNED_NOT_EXECUTED",
+      "note": "仅作长期观察规划，绝不冒充已有实测结果"
+    }
+  ]
+}

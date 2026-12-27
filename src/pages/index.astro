@@ -1,0 +1,814 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '../config/site';
+import researchBilling from '../data/approved/research-billing.json';
+import brandsData from '../data/approved/brands.json';
+import plansData from '../data/approved/plans.json';
+
+const gsyBrand = brandsData.find((b) => b.brandId === 'JC-001');
+const gsyPlans = plansData.filter((p) => p.brandId === 'JC-001');
+
+// Pick the exact 3 featured homepage plans for 光速云
+const featuredPlans = [
+  {
+    name: '极速A版',
+    price: '25元/月',
+    traffic: '168GB/月',
+    note: '按月付 · 每30天刷新',
+    status: '已核验 · 资料价',
+  },
+  {
+    name: '轻量B版',
+    price: '99元/年',
+    traffic: '每月69GB',
+    note: '折合8.25元/月 · 不可单月买',
+    status: '已核验 · 年付档',
+  },
+  {
+    name: '永久C套餐',
+    price: '147元/次',
+    traffic: '共247GB',
+    note: '一次性总量 · 不按月刷新',
+    status: '已核验 · 一次性',
+  },
+];
+
+const showCommercial = SITE_CONFIG.affiliateEnabled;
+const headline = researchBilling.headlineMetric;
+---
+<BaseLayout
+  title={SITE_CONFIG.homeSeo.title}
+  description={SITE_CONFIG.homeSeo.description}
+  canonicalPath="/"
+  pageType="WebSite"
+  currentPath="/"
+  preloadHero={true}
+>
+  <!-- Section 03 & 04: Deep-Sea Racing Sailboat Full-Width Hero + Needs Self-Test Selector -->
+  <section class="hero-band" aria-label="首屏需求自测入口">
+    <picture class="hero-media" aria-hidden="true">
+      <source media="(max-width: 767px)" srcset="/images/hero-sailboat-mobile.webp" width="780" height="1040" />
+      <img
+        src="/images/hero-sailboat-desktop.webp"
+        alt="深海竞速帆船航拍主视觉"
+        width="1600"
+        height="900"
+        class="hero-img"
+        fetchpriority="high"
+      />
+    </picture>
+
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker">独立消费指南 · 计费研究 · 体验验证</p>
+        <h1>{SITE_CONFIG.homeSeo.h1}</h1>
+        <p class="hero-subtitle">{SITE_CONFIG.homeSeo.subtitle}</p>
+
+        <form class="hero-selector" id="home-needs-form" action="/tools/needs/" method="get">
+          <div class="selector-field">
+            <label for="hero-scenario">使用场景</label>
+            <select id="hero-scenario" name="scenario">
+              <option value="pc_game" selected>游戏联机</option>
+              <option value="mobile_game">手机游戏</option>
+              <option value="console_game">主机联机</option>
+              <option value="return_cn">海外回国</option>
+              <option value="meeting">视频会议</option>
+              <option value="hd_video">高清视频</option>
+              <option value="live_stream">直播推流</option>
+              <option value="file_transfer">大文件传输</option>
+              <option value="family_share">家庭共享</option>
+            </select>
+          </div>
+
+          <div class="selector-field">
+            <label for="hero-freq">每周使用频率</label>
+            <select id="hero-freq" name="weeklyDays">
+              <option value="1">每周1天</option>
+              <option value="2" selected>每周2天</option>
+              <option value="3">每周3天</option>
+              <option value="5">每周5天</option>
+              <option value="7">几乎每天（7天）</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-volt hero-cta">开始自测</button>
+        </form>
+
+        <p class="hero-example-note" id="hero-example-note">
+          当前默认项（游戏联机 · 每周2天）为交互示例，不代表真实用户统计；自测结果允许得出“暂时不需要购买”或“优先排查本地网络”。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 05 & 06: Three Billing Modes Explainer + 33/79 Original Research Card -->
+  <section class="billing-research-section container" aria-label="计费方式说明与33/79原创计费研究">
+    <div class="billing-split">
+      <div class="billing-explainer">
+        <h2>计费方式怎么选</h2>
+        <p class="section-lead">不同收费结构决定了闲置日是否扣费、首付门槛高低以及流量是否清零。先看清规则，再比较单价。</p>
+
+        <div class="billing-rows">
+          <a href="/billing/#billing-duration" class="billing-row">
+            <span class="billing-mode-tag">按时长</span>
+            <span class="billing-rule-text">看暂停条件。重点核对能否随时暂停、赠送时长是否不可暂停及有效期。</span>
+            <span class="billing-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="/billing/#billing-periodic" class="billing-row">
+            <span class="billing-mode-tag">按周期</span>
+            <span class="billing-rule-text">看刷新日期。区分自然月、购买日与固定 30 天，核对年付首付与折算月均。</span>
+            <span class="billing-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="/billing/#billing-traffic" class="billing-row">
+            <span class="billing-mode-tag">按流量</span>
+            <span class="billing-rule-text">看有效期限。一次性总量用完即止、不按月刷新，须一并核对节点倍率。</span>
+            <span class="billing-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="billing-quick-links">
+          <a href="/billing/" class="btn btn-primary">阅读万字《收费方式》全指南</a>
+          <a href="/tools/billing/" class="btn btn-outline">打开计费对比工具</a>
+        </div>
+      </div>
+
+      <!-- 33 / 79 Original Research Card -->
+      <aside class="research-card" aria-label="79家品牌计费方式研究核心指标">
+        <svg class="research-contours" viewBox="0 0 420 340" width="420" height="340" aria-hidden="true">
+          <g fill="none" stroke="#BCEDEA" stroke-opacity="0.16" stroke-width="1.2">
+            <path d="M-20 55 C90 25, 210 95, 340 45 C390 28, 420 42, 440 35" />
+            <path d="M-20 125 C100 95, 230 165, 360 115 C400 100, 425 115, 440 108" />
+            <path d="M-20 205 C110 175, 220 250, 355 198 C400 182, 425 196, 440 190" />
+            <path d="M-20 285 C100 260, 240 320, 375 274 C408 262, 428 272, 440 268" />
+          </g>
+        </svg>
+
+        <div class="research-card-inner">
+          <span class="research-kicker">计费研究 · 可复算样本</span>
+          <div class="research-big-num num" data-metric="33/79">{headline.displayFraction}</div>
+          <p class="research-caption">
+            <strong>{headline.caption}</strong>（约 <span class="num">{headline.percentage}%</span>）
+          </p>
+          <p class="research-caveat">
+            统计口径：{researchBilling.sample.totalBrands} 家资料汇编、{researchBilling.sample.totalPlanRows} 行原始价格表（观察日期 {researchBilling.observedAt}）。此为价格栏文字命中统计，不等同于已核实全部在售品牌数量。
+          </p>
+          <a href="/research/billing-models/" class="btn btn-volt">查看研究</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Section 07 & 08: Commercial Band (光速云 + 3 Tier Cards; hidden cleanly when affiliate mode disabled) -->
+  {showCommercial && (
+    <section class="commercial-section container" id="commercial-guangsuyun" data-commercial-block="true" aria-label="商业推广与资料价展示">
+      <div class="commercial-band">
+        <div class="commercial-intro">
+          <div class="commercial-badges">
+            <span class="badge badge-sea">商业推广</span>
+            <span class="badge badge-pass">已核验 · 2026-12-27</span>
+          </div>
+          <h2>{gsyBrand?.originalName || '光速云'}</h2>
+          <p class="commercial-disclosure">
+            {SITE_CONFIG.disclosureText} 本区域为固定商业展示位，不代表客观网络排名第一或适合所有用户。
+          </p>
+          <p class="commercial-facts">
+            资料载运营年份：{gsyBrand?.operationYear || '2020年'} · 收录 {gsyPlans.length} 档套餐 · 优惠码：<code>{gsyBrand?.couponRaw || 'AMM'}</code>
+          </p>
+          <div class="commercial-actions">
+            {gsyBrand?.affiliateURLRaw && (
+              <a
+                href={gsyBrand.affiliateURLRaw}
+                target="_blank"
+                rel="nofollow sponsored noopener"
+                class="btn btn-primary"
+              >
+                前往官网注册 →
+              </a>
+            )}
+            <a href="/brands/guangsuyun/" class="btn btn-outline">查看评测</a>
+          </div>
+        </div>
+
+        <div class="tier-cards-grid">
+          {featuredPlans.map((plan) => (
+            <article class="tier-card">
+              <div class="tier-card-top">
+                <h3>{plan.name}</h3>
+                <span class="tier-status-tag">{plan.status}</span>
+              </div>
+              <div class="tier-price num">{plan.price}</div>
+              <div class="tier-traffic num">{plan.traffic}</div>
+              <p class="tier-note">{plan.note}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- Section 09: Practical Guides Photo Cards -->
+  <section class="guides-section container" aria-label="实用指南文章入口">
+    <div class="section-header-row">
+      <div>
+        <h2>实用排查与周期指南</h2>
+        <p class="section-lead">先用可验证的方法定位问题，再决定是否需要付费工具。</p>
+      </div>
+      <a href="/research/" class="btn btn-outline">进入原创研究中心 →</a>
+    </div>
+
+    <div class="guides-grid">
+      <a href="/quality/latency/" class="guide-photo-card">
+        <div class="guide-img-wrap">
+          <img
+            src="/images/guide-latency.webp"
+            alt="游戏手柄桌面摄影，对应延迟高排查指南"
+            width="800"
+            height="500"
+            loading="eager"
+          />
+        </div>
+        <div class="guide-card-body">
+          <span class="badge badge-aqua">体验排查 · 延迟高</span>
+          <h3>延迟高怎么办</h3>
+          <p>区分帧率掉帧、本地无线、目标区服与跨网路径，先走购买前原因判断树。</p>
+        </div>
+      </a>
+
+      <a href="/scenes/meeting/" class="guide-photo-card">
+        <div class="guide-img-wrap">
+          <img
+            src="/images/guide-meeting.webp"
+            alt="视频会议笔记本电脑摄影，对应会议卡顿排查指南"
+            width="800"
+            height="500"
+            loading="eager"
+          />
+        </div>
+        <div class="guide-card-body">
+          <span class="badge badge-aqua">使用场景 · 视频会议</span>
+          <h3>会议卡顿怎么查</h3>
+          <p>核对 Zoom 等官方上行/下行带宽需求，区分网络抖动、共享屏幕与本地设备瓶颈。</p>
+        </div>
+      </a>
+
+      <a href="/traffic/reset/" class="guide-photo-card">
+        <div class="guide-img-wrap">
+          <img
+            src="/images/guide-reset.webp"
+            alt="桌面日历摄影，对应流量重置周期与日历工具"
+            width="800"
+            height="500"
+            loading="eager"
+          />
+        </div>
+        <div class="guide-card-body">
+          <span class="badge badge-aqua">体验排查 · 流量重置</span>
+          <h3>流量哪天重置</h3>
+          <p>拆解自然月、购买日与固定 30 天刷新日历，内置月末与闰年边界推演工具。</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Objective Data & Research Quick Index Band -->
+  <section class="data-strip container" aria-label="公开数据与独立研究入口">
+    <div class="data-strip-grid">
+      <a href="/brands/" class="data-strip-card">
+        <span class="data-strip-num num">79 家</span>
+        <strong>机场品牌资料数据库</strong>
+        <span>34 家推广资料组 + 45 家非推广收录组严格隔离</span>
+      </a>
+      <a href="/plans/" class="data-strip-card">
+        <span class="data-strip-num num">560 行</span>
+        <strong>原始套餐价格与周期库</strong>
+        <span>区分实际首付、折算月均与一次性流量边界</span>
+      </a>
+      <a href="/research/active-day-cost/" class="data-strip-card">
+        <span class="data-strip-num num">7 场景</span>
+        <strong>有效使用成本模型研究</strong>
+        <span>核算每周 2 天与高频日常的真实日/小时支出</span>
+      </a>
+      <a href="/tools/experience/" class="data-strip-card">
+        <span class="data-strip-num num">本地对照</span>
+        <strong>个人使用前后体验记录</strong>
+        <span>支持 CSV/JSON 导出，保留变差负值不粉饰</span>
+      </a>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const heroImg = document.querySelector('.hero-img');
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (heroImg && !prefersReduced) {
+      let ticking = false;
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(() => {
+            const offset = Math.min(window.scrollY * 0.14, 48);
+            heroImg.style.transform = `translate3d(0, ${offset}px, 0) scale(1.04)`;
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }, { passive: true });
+    }
+  })();
+</script>
+
+<style>
+  /* Hero */
+  .hero-band {
+    position: relative;
+    overflow: hidden;
+    background: var(--color-deep-sea);
+    color: var(--color-warm-white);
+    min-height: 460px;
+    display: flex;
+    align-items: center;
+  }
+
+  .hero-media {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
+    transform: scale(1.02);
+    will-change: transform;
+  }
+
+  .hero-inner {
+    position: relative;
+    z-index: 1;
+    padding-block: var(--space-12);
+  }
+
+  .hero-copy {
+    max-width: 680px;
+  }
+
+  .hero-kicker {
+    display: inline-block;
+    margin-bottom: var(--space-3);
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: rgba(8, 124, 131, 0.85);
+    color: var(--color-warm-white);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+
+  .hero-copy h1 {
+    color: #FFFFFF;
+    font-size: clamp(2rem, 4.2vw, 3.1rem);
+    margin-bottom: var(--space-3);
+    text-shadow: 0 2px 14px rgba(3, 22, 34, 0.55);
+  }
+
+  .hero-subtitle {
+    font-size: clamp(1.05rem, 1.8vw, 1.24rem);
+    color: #E5F5F7;
+    margin-bottom: var(--space-6);
+    max-width: 48ch;
+  }
+
+  .hero-selector {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+    gap: 12px;
+    align-items: end;
+    background: rgba(6, 47, 70, 0.88);
+    border: 1px solid rgba(188, 237, 234, 0.35);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    box-shadow: 0 12px 32px rgba(2, 18, 29, 0.36);
+  }
+
+  .selector-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .selector-field label {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--color-aqua);
+  }
+
+  .selector-field select {
+    height: 44px;
+    padding: 0 12px;
+    border-radius: 4px;
+    border: 1px solid rgba(188, 237, 234, 0.5);
+    background: #FFFFFF;
+    color: var(--color-ink);
+    font-size: 0.96rem;
+    font-weight: 600;
+    font-family: inherit;
+  }
+
+  .hero-cta {
+    height: 44px;
+    padding-inline: 24px;
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  .hero-example-note {
+    margin-top: 12px;
+    margin-bottom: 0;
+    font-size: 0.82rem;
+    color: #E2F4F7;
+    background: rgba(4, 33, 50, 0.74);
+    padding: 8px 12px;
+    border-radius: 4px;
+    display: inline-block;
+  }
+
+  /* Billing + 33/79 Research Split */
+  .billing-research-section {
+    padding-block: var(--space-12) var(--space-8);
+  }
+
+  .billing-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+    gap: var(--space-8);
+    align-items: stretch;
+  }
+
+  .billing-explainer h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+  }
+
+  .section-lead {
+    color: var(--color-ink-secondary);
+    font-size: 0.95rem;
+    margin-bottom: var(--space-5);
+  }
+
+  .billing-rows {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--color-border-strong);
+  }
+
+  .billing-row {
+    display: grid;
+    grid-template-columns: 82px minmax(0, 1fr) 24px;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 10px;
+    border-bottom: 1px solid var(--color-border);
+    text-decoration: none;
+    color: var(--color-ink);
+    transition: background-color 0.14s ease;
+  }
+
+  .billing-row:hover {
+    background: var(--color-aqua-soft);
+  }
+
+  .billing-mode-tag {
+    display: inline-flex;
+    justify-content: center;
+    padding: 4px 10px;
+    border-radius: 4px;
+    background: var(--color-deep-sea);
+    color: #FFFFFF;
+    font-size: 0.86rem;
+    font-weight: 700;
+  }
+
+  .billing-rule-text {
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+
+  .billing-arrow {
+    color: var(--color-teal);
+    font-weight: 800;
+    text-align: right;
+  }
+
+  .billing-quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: var(--space-5);
+  }
+
+  /* 33/79 Deep Sea Research Card */
+  .research-card {
+    position: relative;
+    overflow: hidden;
+    background: var(--color-deep-sea);
+    color: var(--color-warm-white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-8);
+    display: flex;
+    align-items: center;
+  }
+
+  .research-contours {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+  }
+
+  .research-card-inner {
+    position: relative;
+    z-index: 1;
+  }
+
+  .research-kicker {
+    display: inline-block;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--color-aqua);
+    letter-spacing: 0.04em;
+    margin-bottom: 8px;
+  }
+
+  .research-big-num {
+    font-size: clamp(2.6rem, 4.8vw, 3.8rem);
+    font-weight: 900;
+    line-height: 1.05;
+    color: var(--color-volt);
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+  }
+
+  .research-caption {
+    font-size: 1.05rem;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+  }
+
+  .research-caveat {
+    font-size: 0.82rem;
+    color: #C7E4EA;
+    line-height: 1.55;
+    margin-bottom: 18px;
+  }
+
+  /* Commercial Band (Pale Aqua #BCEDEA) */
+  .commercial-section {
+    padding-block: var(--space-4) var(--space-10);
+  }
+
+  .commercial-band {
+    background: var(--color-aqua);
+    border: 1px solid #8FD5D1;
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
+    gap: var(--space-6);
+    align-items: center;
+  }
+
+  .commercial-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .commercial-intro h2 {
+    margin: 0 0 8px;
+    font-size: 1.55rem;
+  }
+
+  .commercial-disclosure {
+    font-size: 0.86rem;
+    color: var(--color-deep-sea);
+    margin-bottom: 8px;
+  }
+
+  .commercial-facts {
+    font-size: 0.82rem;
+    color: var(--color-ink-secondary);
+    margin-bottom: 14px;
+  }
+
+  .commercial-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .tier-status-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--color-teal-dark);
+    background: var(--color-aqua-soft);
+    border: 1px solid #C2E8E5;
+    white-space: nowrap;
+  }
+
+  .tier-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .tier-card {
+    background: #FFFFFF;
+    border: 1px solid #A2D7D4;
+    border-radius: var(--radius-md);
+    padding: 18px 16px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .tier-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .tier-card h3 {
+    margin: 0;
+    font-size: 1.04rem;
+  }
+
+  .tier-price {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-deep-sea);
+    margin-top: 4px;
+  }
+
+  .tier-traffic {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--color-teal-dark);
+  }
+
+  .tier-note {
+    font-size: 0.82rem;
+    color: var(--color-ink-muted);
+    margin: 4px 0 0;
+  }
+
+  /* Practical Guides Photo Cards */
+  .guides-section {
+    padding-block: var(--space-6) var(--space-10);
+  }
+
+  .section-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: var(--space-5);
+  }
+
+  .section-header-row h2 {
+    margin: 0 0 4px;
+  }
+
+  .guides-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+  }
+
+  .guide-photo-card {
+    background: #FFFFFF;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--color-ink);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+  }
+
+  .guide-photo-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-teal);
+  }
+
+  .guide-img-wrap {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: var(--color-surface-muted);
+  }
+
+  .guide-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .guide-card-body {
+    padding: 18px;
+  }
+
+  .guide-card-body h3 {
+    margin: 10px 0 6px;
+    font-size: 1.18rem;
+  }
+
+  .guide-card-body p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--color-ink-secondary);
+  }
+
+  /* Data Strip */
+  .data-strip {
+    padding-bottom: var(--space-6);
+  }
+
+  .data-strip-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .data-strip-card {
+    background: #FFFFFF;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 18px;
+    text-decoration: none;
+    color: var(--color-ink);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .data-strip-card:hover {
+    border-color: var(--color-deep-sea);
+    background: var(--color-surface-muted);
+  }
+
+  .data-strip-num {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--color-teal-dark);
+  }
+
+  .data-strip-card span:last-child {
+    font-size: 0.82rem;
+    color: var(--color-ink-muted);
+  }
+
+  @media (max-width: 1024px) {
+    .billing-split,
+    .commercial-band {
+      grid-template-columns: 1fr;
+    }
+    .data-strip-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 767px) {
+    .hero-band {
+      min-height: 520px;
+      align-items: flex-start;
+    }
+    .hero-img {
+      object-position: center bottom;
+    }
+    .hero-selector {
+      grid-template-columns: 1fr;
+    }
+    .tier-cards-grid,
+    .guides-grid,
+    .data-strip-grid {
+      grid-template-columns: 1fr;
+    }
+    .billing-row {
+      grid-template-columns: 74px minmax(0, 1fr) 18px;
+      gap: 10px;
+    }
+  }
+</style>

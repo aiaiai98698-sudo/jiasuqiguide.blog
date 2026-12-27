@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "snapshots": [
+    {
+      "snapshotId": "SNAP-2026-12-27-BASELINE",
+      "capturedAt": "2026-12-27",
+      "sourceFile": "data-private/raw/机场信息汇总_79家_推广34家_非推广45家.txt",
+      "brandCount": 79,
+      "planCount": 560,
+      "added": 560,
+      "changed": 0,
+      "removed": 0,
+      "unknown": 0,
+      "note": "首期基线快照；因尚无多期真实复查记录，禁止绘制虚构价格趋势曲线。"
+    }
+  ]
+}

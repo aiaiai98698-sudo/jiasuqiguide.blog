@@ -1,0 +1,198 @@
+---
+// Embedded Auxiliary Tool #2 & Reusable Chart Component: TrafficResetCalendar
+const widgetId = 'traffic-reset-calendar-widget';
+---
+<section class="tool-widget" id={widgetId} aria-label="流量重置日历工具">
+  <div class="tool-widget-head">
+    <h3>流量重置日历推演工具</h3>
+    <span class="badge badge-aqua">支持自然月 / 购买日 / 30天 / 一次性 / 未知</span>
+  </div>
+  <p class="tool-widget-desc">
+    输入起始购买或开通日期、时区与明确规则，推演未来 6 个周期的理论刷新日。若服务商规则未知，本工具拒绝擅自推断刷新日。
+  </p>
+
+  <form class="tool-form" id="reset-cal-form" novalidate>
+    <div class="tool-grid">
+      <label>
+        <span>起始日期（YYYY-MM-DD）</span>
+        <input type="date" id="rc-start" value="2026-12-27" required />
+      </label>
+      <label>
+        <span>重置规则类型</span>
+        <select id="rc-rule">
+          <option value="FIXED_30_DAYS">固定每 30 天循环刷新</option>
+          <option value="PURCHASE_DAY">购买日按月刷新（处理月末/闰年边界）</option>
+          <option value="NATURAL_MONTH">自然月每月 1 日刷新</option>
+          <option value="DAILY">每日 00:00 重置</option>
+          <option value="ONE_TIME">一次性总量（不周期刷新）</option>
+          <option value="UNKNOWN">未知规则（商家未说明）</option>
+        </select>
+      </label>
+      <label>
+        <span>参考时区</span>
+        <select id="rc-tz">
+          <option value="Asia/Shanghai">北京时间 (UTC+8)</option>
+          <option value="UTC">协调世界时 (UTC+0)</option>
+          <option value="Asia/Kuala_Lumpur">马来西亚时间 (UTC+8)</option>
+          <option value="America/Los_Angeles">美西时间 (UTC-8/-7)</option>
+        </select>
+      </label>
+    </div>
+    <div class="tool-actions">
+      <button type="submit" class="btn btn-primary">推演刷新日历</button>
+      <button type="button" class="btn btn-teal" id="rc-export-ics">导出 .ics 日历提醒（Apple/Google）</button>
+      <button type="button" class="btn btn-outline" id="rc-reset">重置示例</button>
+    </div>
+  </form>
+
+  <div class="tool-output" id="rc-output" aria-live="polite">
+    <p><strong>默认规则示例（固定每 30 天，2026-12-27 起，UTC+8）：</strong></p>
+    <ol class="num">
+      <li>2027-01-26</li>
+      <li>2027-02-25</li>
+      <li>2027-03-27</li>
+      <li>2027-04-26</li>
+      <li>2027-05-26</li>
+      <li>2027-06-25</li>
+    </ol>
+    <p class="tool-note">提醒：请将“流量刷新日”“套餐到期日”与“自动扣款日”分开核对；未知规则不可凭习惯推定。</p>
+  </div>
+
+  <noscript>
+    <div class="callout" style="margin-top:12px;">
+      <strong>无 JavaScript 推算规则：</strong>自然月固定为次月 1 日；固定 30 天为起始日加 30×N 天；购买日按月遇 2 月（28/29 天）或 30 天小月须查看商家是否顺延；未知规则不得推定。
+    </div>
+  </noscript>
+</section>
+
+<script is:inline>
+  (() => {
+    const form = document.getElementById('reset-cal-form');
+    const out = document.getElementById('rc-output');
+    const resetBtn = document.getElementById('rc-reset');
+    const icsBtn = document.getElementById('rc-export-ics');
+    if (!form || !out) return;
+    let lastDates = ['2027-01-26', '2027-02-25', '2027-03-27', '2027-04-26', '2027-05-26', '2027-06-25'];
+    let lastLabel = '固定每 30 天循环刷新';
+
+    function fmt(d) {
+      return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`;
+    }
+
+    function run() {
+      const startVal = document.getElementById('rc-start').value.trim();
+      const rule = document.getElementById('rc-rule').value;
+      const tz = document.getElementById('rc-tz').value;
+      const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(startVal);
+      if (!m) {
+        out.innerHTML = '<p class="badge badge-danger">请输入有效的 YYYY-MM-DD 起始日期。</p>';
+        return;
+      }
+      const y = Number(m[1]), mo = Number(m[2]) - 1, d = Number(m[3]);
+      const base = new Date(Date.UTC(y, mo, d));
+      if (base.getUTCFullYear() !== y || base.getUTCMonth() !== mo || base.getUTCDate() !== d) {
+        out.innerHTML = '<p class="badge badge-danger">日期不存在（如非闰年 2 月 29 日），请重新输入。</p>';
+        return;
+      }
+
+      if (rule === 'UNKNOWN') {
+        lastDates = [];
+        lastLabel = '未知规则';
+        out.innerHTML = `<p><strong>未知规则（禁止擅自推断刷新日）</strong></p><p class="tool-note">服务商未披露明确重置机制时，不得推定为自然月 1 日或购买日。请核查控制台账单页的刷新时间、到期时间与扣款时间。</p>`;
+        return;
+      }
+      if (rule === 'ONE_TIME') {
+        lastDates = [];
+        lastLabel = '一次性总量';
+        out.innerHTML = `<p><strong>一次性总量（不按周期刷新）</strong></p><p class="tool-note">起始日 ${startVal}（${tz}）。此类套餐不会按月重新补满额度，请仅核对剩余总量与总有效期。</p>`;
+        return;
+      }
+
+      const dates = [];
+      let label = '';
+      let extra = '';
+      if (rule === 'NATURAL_MONTH') {
+        label = '自然月每月 1 日刷新';
+        for (let i = 1; i <= 6; i++) dates.push(fmt(new Date(Date.UTC(y, mo + i, 1))));
+        extra = '月中购买首月可能不足 30 天，请确认首期是否按全月流量发放。';
+      } else if (rule === 'PURCHASE_DAY') {
+        label = `购买日每月 ${d} 日刷新`;
+        for (let i = 1; i <= 6; i++) {
+          const ty = y + Math.floor((mo + i) / 12);
+          const tm = (mo + i) % 12;
+          const maxD = new Date(Date.UTC(ty, tm + 1, 0)).getUTCDate();
+          dates.push(fmt(new Date(Date.UTC(ty, tm, Math.min(d, maxD)))));
+        }
+        if (d >= 29) extra = '月末边界提示：遇到 2 月（平年 28 天 / 闰年 29 天）或小月已按月末展示，实际是否顺延至次月 1 日以商家面板为准。';
+      } else if (rule === 'FIXED_30_DAYS') {
+        label = '固定每 30 天循环刷新';
+        for (let i = 1; i <= 6; i++) dates.push(fmt(new Date(base.getTime() + i * 30 * 86400000)));
+        extra = '逢 31 天大月会提前 1 天刷新，逢 2 月会延后 1–2 天。';
+      } else if (rule === 'DAILY') {
+        label = '每日重置（未来 6 日）';
+        for (let i = 1; i <= 6; i++) dates.push(fmt(new Date(base.getTime() + i * 86400000)));
+        extra = '需核对具体时区的 00:00 跨日基准，避免时区差导致误判。';
+      }
+
+      lastDates = dates;
+      lastLabel = label;
+      out.innerHTML = `<p><strong>${label}（基准时区：${tz}）</strong></p><ol class="num">${dates.map((dt) => `<li>${dt}</li>`).join('')}</ol><p class="tool-note">${extra || '请区分流量刷新日、到期日与自动扣款日。'}</p>`;
+    }
+
+    icsBtn?.addEventListener('click', () => {
+      if (!lastDates || lastDates.length === 0) {
+        out.innerHTML += '<p class="badge badge-warn" style="margin-top:8px;">当前规则无周期刷新日期，未生成 .ics 文件。</p>';
+        return;
+      }
+      const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
+      const events = lastDates.map((d, i) => {
+        const ymd = d.replace(/-/g, '');
+        return [
+          'BEGIN:VEVENT',
+          `UID:accelguide-reset-${ymd}-${i}@jiasuqiguide.blog`,
+          `DTSTAMP:${stamp}`,
+          `DTSTART;VALUE=DATE:${ymd}`,
+          `SUMMARY:加速器流量刷新提醒（第 ${i + 1} 期 · ${lastLabel}）`,
+          'DESCRIPTION:由加速器指南 (https://jiasuqiguide.blog/traffic/reset/) 本地生成，请同时核对套餐到期日与自动续费状态。',
+          'END:VEVENT',
+        ].join('\r\n');
+      });
+      const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//AccelGuide//Traffic Reset Calendar//ZH', ...events, 'END:VCALENDAR', ''].join('\r\n');
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'accelguide-traffic-reset.ics';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+    resetBtn?.addEventListener('click', () => {
+      document.getElementById('rc-start').value = '2026-12-27';
+      document.getElementById('rc-rule').value = 'FIXED_30_DAYS';
+      document.getElementById('rc-tz').value = 'Asia/Shanghai';
+      run();
+    });
+  })();
+</script>
+
+<style>
+  .tool-widget {
+    margin: 24px 0;
+    padding: 22px;
+    background: #FFFFFF;
+    border: 1px solid var(--color-border-strong);
+    border-top: 4px solid var(--color-teal);
+    border-radius: var(--radius-md);
+  }
+  .tool-widget-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  .tool-widget-head h3 { margin: 0; font-size: 1.12rem; }
+  .tool-widget-desc { font-size: 0.9rem; color: var(--color-ink-secondary); margin-bottom: 14px; }
+  .tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .tool-form label { display: flex; flex-direction: column; gap: 5px; font-size: 0.85rem; font-weight: 600; color: var(--color-deep-sea); }
+  .tool-form input, .tool-form select { padding: 9px 10px; border: 1px solid var(--color-border-strong); border-radius: 4px; font-size: 0.94rem; font-family: inherit; background: var(--color-warm-white); }
+  .tool-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+  .tool-output { padding: 14px 16px; background: var(--color-surface-muted); border-radius: 6px; border: 1px solid var(--color-border); font-size: 0.92rem; }
+  .tool-note { font-size: 0.84rem; color: var(--color-ink-muted); margin: 8px 0 0; }
+</style>

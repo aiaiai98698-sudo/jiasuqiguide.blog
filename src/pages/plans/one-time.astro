@@ -1,0 +1,75 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import plans from '../../data/approved/plans.json';
+import brands from '../../data/approved/brands.json';
+
+const slugByBrand = new Map(brands.map((b) => [b.brandId, b.slug]));
+
+const oneTimePlans = plans
+  .filter((p) => p.billingModel === 'ONE_TIME_TRAFFIC' || p.sourcePriceText.includes('/次'))
+  .sort((a, b) => (a.initialPayment ?? 999999) - (b.initialPayment ?? 999999));
+
+const uniqueBrands = new Set(oneTimePlans.map((p) => p.brandId)).size;
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '560条套餐价格库', href: '/plans/' },
+  { name: '一次性流量包汇总', href: '/plans/one-time/' },
+];
+---
+<TopicLayout
+  title="一次性不限时流量包套餐数据库｜按次计费总流量与有效期核对｜加速器指南"
+  description="汇总 79 家机场品牌 560 行记录中所有按次一次性与不限时流量包，明确区分总流量池与每月刷新额度，提供单价参考、有效期提醒与推广/非推广透明标注。"
+  h1="一次性与不限时流量包数据库（按次计费汇总）"
+  canonicalPath="/plans/one-time/"
+  categoryLabel="套餐"
+  contentLevel="T 程序化真实数据页"
+  evidenceBadge={`收录 ${oneTimePlans.length} 档 · 覆盖 ${uniqueBrands} 家品牌`}
+  answerFirst={`本页汇总 79 家品牌资料库中全部 ${oneTimePlans.length} 档按次一次性/不限时流量套餐（覆盖 ${uniqueBrands} 家品牌）。购买前必须谨记一条底线：此类套餐的流量额度为“买断的一次性总量”，用完即止、不按月刷新（例如 147 元/次 共 247 GB 严禁理解为每月 247 GB），且标称“不限时/永久”均受服务商长期运营边界制约。`}
+  breadcrumbs={breadcrumbs}
+  pageType="Dataset"
+  relatedLinks={[
+    { title: '查看真实可单月购买套餐库', href: '/plans/monthly/' },
+    { title: '79 家品牌计费方式研究（33/79）', href: '/research/billing-models/' },
+    { title: '流量倍率计算器', href: '/traffic/multiplier/' },
+    { title: '计费对比计算器', href: '/tools/billing/' },
+  ]}
+>
+  <h2>一、一次性流量包的适用边界与三大核查点</h2>
+  <ul>
+    <li><strong>核查点一（总池子不刷新）：</strong>适合偶尔出差、临时查资料或作为主力线路故障时的低频备用；若单月稳定消耗超 100 GB，一次性包通常不如大流量月付经济。</li>
+    <li><strong>核查点二（节点倍率折损）：</strong>若常用 2 倍率专线节点，标称 200 GB 一次性包实际仅够承载 100 GB 物理双向传输。</li>
+    <li><strong>核查点三（有效期与运营边界）：</strong>部分按次包附带 180 天或 365 天有效期，未写明期限的“不限时”亦非永续法律担保，不宜一次性囤积超过一至两年消耗量的超大包。</li>
+  </ul>
+
+  <h2>二、全部 {oneTimePlans.length} 档一次性/按次套餐资料表（待结算页核验）</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>品牌（分组）</th>
+          <th>套餐名称</th>
+          <th>原始价格栏</th>
+          <th>币种</th>
+          <th>实际首付</th>
+          <th>原始流量与有效期摘要</th>
+        </tr>
+      </thead>
+      <tbody>
+        {oneTimePlans.map((p) => (
+          <tr>
+            <td style="white-space:nowrap;">
+              <a href={`/brands/${slugByBrand.get(p.brandId) || ''}/`}><strong>{p.brandName}</strong></a>
+              <span class="badge badge-unknown" style="margin-left:4px;">{p.promotionEligible ? '推广组' : '非推广'}</span>
+            </td>
+            <td>{p.originalPlanName}</td>
+            <td class="num">{p.sourcePriceText}</td>
+            <td class="num">{p.currency}</td>
+            <td class="num"><strong>{p.initialPayment ?? '未知'}</strong></td>
+            <td>{p.sourceTrafficText}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</TopicLayout>

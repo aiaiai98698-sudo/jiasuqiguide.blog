@@ -1,0 +1,163 @@
+---
+import '../styles/global.css';
+import { SITE_CONFIG } from '../config/site';
+import SiteHeader from '../components/navigation/SiteHeader.astro';
+import SiteFooter from '../components/navigation/SiteFooter.astro';
+
+export interface BreadcrumbItem {
+  name: string;
+  href: string;
+}
+
+export interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  noindex?: boolean;
+  pagefindIgnore?: boolean;
+  pageType?: 'WebSite' | 'WebPage' | 'Article' | 'TechArticle' | 'CollectionPage' | 'WebApplication' | 'Dataset';
+  breadcrumbs?: BreadcrumbItem[];
+  datePublished?: string;
+  dateModified?: string;
+  extraSchemas?: Array<Record<string, unknown>>;
+  currentPath?: string;
+  bodyClass?: string;
+  ogImagePath?: string;
+  preloadHero?: boolean;
+}
+
+const {
+  title,
+  description,
+  canonicalPath = Astro.url.pathname,
+  noindex = false,
+  pagefindIgnore = false,
+  pageType = 'WebPage',
+  breadcrumbs = [],
+  datePublished = SITE_CONFIG.researchBaselineDate,
+  dateModified = SITE_CONFIG.researchBaselineDate,
+  extraSchemas = [],
+  currentPath = Astro.url.pathname,
+  bodyClass = '',
+  ogImagePath = '/brand/og-cover.png',
+  preloadHero = false,
+} = Astro.props;
+
+const normalizedPath = canonicalPath.endsWith('/') || canonicalPath.endsWith('.html')
+  ? canonicalPath
+  : `${canonicalPath}/`;
+const canonicalUrl = `${SITE_CONFIG.canonicalBase}${normalizedPath}`;
+const allowIndex = SITE_CONFIG.indexable && !noindex;
+const robotsContent = allowIndex ? 'index, follow' : 'noindex, nofollow';
+
+const orgSchema = {
+  '@type': 'Organization',
+  '@id': `${SITE_CONFIG.canonicalBase}/#organization`,
+  name: `${SITE_CONFIG.brandZh} (${SITE_CONFIG.brandEn})`,
+  url: `${SITE_CONFIG.canonicalBase}/`,
+  logo: {
+    '@type': 'ImageObject',
+    url: `${SITE_CONFIG.canonicalBase}/brand/logo-mark.svg`,
+    width: 64,
+    height: 64,
+  },
+};
+
+const websiteSchema = {
+  '@type': 'WebSite',
+  '@id': `${SITE_CONFIG.canonicalBase}/#website`,
+  url: `${SITE_CONFIG.canonicalBase}/`,
+  name: SITE_CONFIG.brandZh,
+  alternateName: SITE_CONFIG.brandEn,
+  inLanguage: 'zh-CN',
+  publisher: { '@id': `${SITE_CONFIG.canonicalBase}/#organization` },
+};
+
+const pageSchema: Record<string, unknown> = {
+  '@type': pageType === 'WebSite' ? 'WebPage' : pageType,
+  '@id': `${canonicalUrl}#webpage`,
+  url: canonicalUrl,
+  name: title,
+  description,
+  inLanguage: 'zh-CN',
+  isPartOf: { '@id': `${SITE_CONFIG.canonicalBase}/#website` },
+  datePublished,
+  dateModified,
+};
+
+if (pageType === 'Article' || pageType === 'TechArticle') {
+  pageSchema.headline = title;
+  pageSchema.publisher = { '@id': `${SITE_CONFIG.canonicalBase}/#organization` };
+  pageSchema.author = { '@id': `${SITE_CONFIG.canonicalBase}/#organization` };
+}
+
+const graph: Array<Record<string, unknown>> = [orgSchema, websiteSchema, pageSchema];
+
+if (breadcrumbs.length > 0) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbs.map((b, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: b.name,
+      item: `${SITE_CONFIG.canonicalBase}${b.href}`,
+    })),
+  });
+}
+
+for (const s of extraSchemas) {
+  graph.push(s);
+}
+
+const jsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': graph,
+});
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robotsContent} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE_CONFIG.brandZh} RSS`} href="/rss.xml" />
+    {preloadHero && (
+      <>
+        <link rel="preload" as="image" href="/images/hero-sailboat-desktop.webp" media="(min-width: 768px)" type="image/webp" />
+        <link rel="preload" as="image" href="/images/hero-sailboat-mobile.webp" media="(max-width: 767px)" type="image/webp" />
+      </>
+    )}
+
+    {SITE_CONFIG.verifyTokens.google && <meta name="google-site-verification" content={SITE_CONFIG.verifyTokens.google} />}
+    {SITE_CONFIG.verifyTokens.bing && <meta name="msvalidate.01" content={SITE_CONFIG.verifyTokens.bing} />}
+    {SITE_CONFIG.verifyTokens.baidu && <meta name="baidu-site-verification" content={SITE_CONFIG.verifyTokens.baidu} />}
+    {SITE_CONFIG.verifyTokens.shenma && <meta name="shenma-site-verification" content={SITE_CONFIG.verifyTokens.shenma} />}
+
+    <meta property="og:type" content={pageType === 'Article' || pageType === 'TechArticle' ? 'article' : 'website'} />
+    <meta property="og:site_name" content={SITE_CONFIG.brandZh} />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={`${SITE_CONFIG.canonicalBase}${ogImagePath}`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+
+    <script type="application/ld+json" set:html={jsonLd} />
+  </head>
+  <body class={bodyClass}>
+    <a class="skip-link" href="#main-content">跳至正文内容</a>
+    <SiteHeader currentPath={currentPath} />
+    <main id="main-content" {...(pagefindIgnore ? { 'data-pagefind-ignore': 'all' } : { 'data-pagefind-body': '' })}>
+      <slot />
+    </main>
+    <SiteFooter />
+  </body>
+</html>

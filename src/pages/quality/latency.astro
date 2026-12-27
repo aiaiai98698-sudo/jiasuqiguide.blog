@@ -1,0 +1,95 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import { LATENCY_DEEP_SECTIONS } from '../../content/quality/latency-deep';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '体验排查', href: '/quality/speed/' },
+  { name: '延迟高', href: '/quality/latency/' },
+];
+
+const faqs = [
+  {
+    question: '游戏 Ping 高，买最贵的加速器一定能降到 30ms 以下吗？',
+    answer: '不能保证。光纤物理传播速度存在上限（例如华东直连美西纯物理往返底噪即超过 110 ms），且如果高延迟源自本地 Wi-Fi 干扰、电脑过热或上行打满，任何品牌都无法解决全部问题。',
+  },
+  {
+    question: '购买前怎么判断延迟高是不是自家路由器的问题？',
+    answer: '最直接的方法是用网线直连主路由并在同一晚间时段对比测试。如果插上网线后延迟波动立刻消失，说明根因在本地无线环境，暂不需要购买加速器。',
+  },
+  {
+    question: '马来西亚（Unifi / TIME）用户玩中国大陆国服游戏正常延迟大概多少？',
+    answer: '受跨海物理距离约束，马来西亚半岛直连中国华南/华东国服的物理往返底噪通常在 55–85 ms 以上，晚高峰若路由绕路可能升至 150 ms+；先做有线裸连基线测试再核对试用前后改善幅度。',
+  },
+];
+---
+<TopicLayout
+  title="游戏延迟高、Ping高怎么办？四段链路拆解、五步判断树与物理光速底噪｜加速器指南"
+  description="深度拆解游戏与网络延迟高的四段链路成因，提供购买加速器前五步免费排查判断树、华东与马来西亚/海外光速物理底噪参考表及单一变量前后对照法。"
+  h1="延迟高怎么办：购买加速器前原因判断树与物理底噪"
+  canonicalPath="/quality/latency/"
+  categoryLabel="体验排查"
+  contentLevel="A 专业深度专题"
+  evidenceBadge="结构化排查树·含海内外物理底噪"
+  answerFirst="遇到延迟高或 Ping 飘红，切忌第一时间直接付费买年卡。按照“本机帧率 → 局域网有线/无线第一跳 → 家庭上行缓冲膨胀 → 光猫双层 NAT → 晚高峰跨网路径”走完五步判断树，通常能免费排除一半以上本地故障；确认属跨网路径瓶颈后，再申请试用并做同条件前后记录。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '网络加速需求自测工具', href: '/tools/needs/' },
+    { title: '电脑游戏帧率与网络区分', href: '/scenes/pc/' },
+    { title: '网络丢包率排查', href: '/quality/loss/' },
+    { title: '晚高峰延迟升高排查', href: '/quality/peak/' },
+    { title: '使用前后体验记录工具', href: '/tools/experience/' },
+  ]}
+>
+  {LATENCY_DEEP_SECTIONS.map((sec) => (
+    <section id={sec.id}>
+      <h2>{sec.heading}</h2>
+      {sec.paragraphs.map((p) => (
+        <p>{p}</p>
+      ))}
+      {sec.id === 'latency-decision-tree-prose' && (
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>排查步骤</th>
+                <th>具体验证动作</th>
+                <th>若出现此预期现象</th>
+                <th>明确下一步结论</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>步骤 1：硬件掉帧</strong></td><td>同步打开 FPS 与 Ping 监控</td><td>Ping 平稳，仅 FPS 骤降或卡死</td><td><span class="badge badge-pass">不需要买加速器</span>：查散热与驱动</td></tr>
+              <tr><td><strong>步骤 2：无线第一跳</strong></td><td>改插网线直连主路由测试</td><td>延迟骤降且不再剧烈跳动</td><td><span class="badge badge-pass">优先修本地网络</span>：换网线或 5GHz</td></tr>
+              <tr><td><strong>步骤 3：上行占满</strong></td><td>暂停家中云盘同步与下载</td><td>高延迟立刻恢复平稳</td><td><span class="badge badge-pass">配路由 SQM/QoS</span>，暂缓付费</td></tr>
+              <tr><td><strong>步骤 4：物理底噪</strong></td><td>核对服务器位置与光速表</td><td>跨洲际已接近物理底噪上限</td><td>调整预期，不轻信违背物理的广告</td></tr>
+              <tr><td><strong>步骤 5：晚高峰跨网</strong></td><td>对比 10:00 与 21:00 有线直连</td><td>白天流畅、晚高峰飙升丢包</td><td><span class="badge badge-aqua">可申请官方试用</span>并做前后对照</td></tr>
+            </tbody>
+          </table>
+        </div>
+      )}
+      {sec.id === 'latency-physics-and-my' && (
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>典型参考路径</th>
+                <th>大致海缆/地理单程距离</th>
+                <th>纯物理往返理论下限</th>
+                <th>常规消费认知边界</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>华东 / 华南 → 香港 / 台湾</td><td class="num">约 800–1,400 km</td><td class="num">≥ 10–18 ms</td><td>优质专线可接近低延迟，仍受本地第一跳制约</td></tr>
+              <tr><td>华东 → 日本东京 / 韩国首尔</td><td class="num">约 1,000–1,900 km</td><td class="num">≥ 18–28 ms</td><td>是否绕美决定晚高峰是否飙升至 180 ms+</td></tr>
+              <tr><td>马来西亚（Unifi/TIME）→ 新加坡 / 香港</td><td class="num">约 350–2,500 km</td><td class="num">≥ 8–48 ms</td><td>新马直连极低，重点核对回国华南/华东跨海段</td></tr>
+              <tr><td>马来西亚 → 中国大陆华东/华北国服</td><td class="num">约 3,800–4,600 km</td><td class="num">≥ 55–85 ms</td><td>受跨海物理距离限制，不可能压至 20 ms</td></tr>
+              <tr><td>华东 → 美国西海岸 / 欧洲法兰克福</td><td class="num">约 9,000–10,500 km</td><td class="num">≥ 110–150 ms</td><td>宣称“美西/欧洲 30 ms”均违背物理常识</td></tr>
+            </tbody>
+          </table>
+        </div>
+      )}
+    </section>
+  ))}
+</TopicLayout>

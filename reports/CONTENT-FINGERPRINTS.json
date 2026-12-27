@@ -1,0 +1,657 @@
+[
+  {
+    "route": "/404.html",
+    "fingerprint": "6e2461b7e5af4a25",
+    "effectiveHan": 40
+  },
+  {
+    "route": "/about/",
+    "fingerprint": "4e3b1624dea60d4a",
+    "effectiveHan": 351
+  },
+  {
+    "route": "/billing/",
+    "fingerprint": "6ee42fe9355796a5",
+    "effectiveHan": 12493
+  },
+  {
+    "route": "/brands/breezenet/",
+    "fingerprint": "2ba506b86869ad8d",
+    "effectiveHan": 854
+  },
+  {
+    "route": "/brands/civetnet/",
+    "fingerprint": "418ca8926789136f",
+    "effectiveHan": 740
+  },
+  {
+    "route": "/brands/dalaoyun/",
+    "fingerprint": "b3aa75a4e856902e",
+    "effectiveHan": 843
+  },
+  {
+    "route": "/brands/edgenova/",
+    "fingerprint": "591787ae803ec5a3",
+    "effectiveHan": 864
+  },
+  {
+    "route": "/brands/ermaoyun/",
+    "fingerprint": "cc59d53d88ca9ad8",
+    "effectiveHan": 774
+  },
+  {
+    "route": "/brands/firefly/",
+    "fingerprint": "536ec354f121e8fc",
+    "effectiveHan": 722
+  },
+  {
+    "route": "/brands/flashleap/",
+    "fingerprint": "bb7d9dff75792f43",
+    "effectiveHan": 766
+  },
+  {
+    "route": "/brands/flycat/",
+    "fingerprint": "d89478dc3f2e2df8",
+    "effectiveHan": 794
+  },
+  {
+    "route": "/brands/globalcloud/",
+    "fingerprint": "a03fd9dde8ca4d01",
+    "effectiveHan": 729
+  },
+  {
+    "route": "/brands/guangnianti/",
+    "fingerprint": "b1f58555733b18cf",
+    "effectiveHan": 741
+  },
+  {
+    "route": "/brands/guangsuyun/",
+    "fingerprint": "07721f010bd23870",
+    "effectiveHan": 5388
+  },
+  {
+    "route": "/brands/huanqiuti/",
+    "fingerprint": "46c03bc1bcd2b3a0",
+    "effectiveHan": 776
+  },
+  {
+    "route": "/brands/",
+    "fingerprint": "8e36ba755113fb67",
+    "effectiveHan": 2666
+  },
+  {
+    "route": "/brands/invisible/",
+    "fingerprint": "0bf988e67df0848a",
+    "effectiveHan": 809
+  },
+  {
+    "route": "/brands/jc-035/",
+    "fingerprint": "6175219f11b3a76c",
+    "effectiveHan": 763
+  },
+  {
+    "route": "/brands/jc-036/",
+    "fingerprint": "ee2f62c92fedc399",
+    "effectiveHan": 751
+  },
+  {
+    "route": "/brands/jc-037-sakuracat/",
+    "fingerprint": "b454747773d11a40",
+    "effectiveHan": 725
+  },
+  {
+    "route": "/brands/jc-038-ikuuu/",
+    "fingerprint": "379e553b174b1971",
+    "effectiveHan": 721
+  },
+  {
+    "route": "/brands/jc-039-glados/",
+    "fingerprint": "235532daabb1aa9b",
+    "effectiveHan": 730
+  },
+  {
+    "route": "/brands/jc-040/",
+    "fingerprint": "b1ada744164c0078",
+    "effectiveHan": 747
+  },
+  {
+    "route": "/brands/jc-041-cocoduck/",
+    "fingerprint": "f4a0b5e1cc0d6db4",
+    "effectiveHan": 730
+  },
+  {
+    "route": "/brands/jc-042/",
+    "fingerprint": "d0e51f15e33249af",
+    "effectiveHan": 740
+  },
+  {
+    "route": "/brands/jc-043-mitce/",
+    "fingerprint": "b5ca12015b50f298",
+    "effectiveHan": 733
+  },
+  {
+    "route": "/brands/jc-044-night-furyx/",
+    "fingerprint": "c9881a94695875cb",
+    "effectiveHan": 620
+  },
+  {
+    "route": "/brands/jc-045-riolu/",
+    "fingerprint": "0e5810d51f4aa370",
+    "effectiveHan": 738
+  },
+  {
+    "route": "/brands/jc-046/",
+    "fingerprint": "f9845e7c33c6eea3",
+    "effectiveHan": 734
+  },
+  {
+    "route": "/brands/jc-047-fscloud/",
+    "fingerprint": "59ab9f4d0f785375",
+    "effectiveHan": 604
+  },
+  {
+    "route": "/brands/jc-048/",
+    "fingerprint": "7acdbad091e9e213",
+    "effectiveHan": 746
+  },
+  {
+    "route": "/brands/jc-049-mesl-cloud/",
+    "fingerprint": "f469cb37a48052af",
+    "effectiveHan": 741
+  },
+  {
+    "route": "/brands/jc-050-xfltd/",
+    "fingerprint": "5afeca5156700976",
+    "effectiveHan": 746
+  },
+  {
+    "route": "/brands/jc-051/",
+    "fingerprint": "bc461b102bbab6eb",
+    "effectiveHan": 745
+  },
+  {
+    "route": "/brands/jc-052-bitz-net/",
+    "fingerprint": "282239c01f17ce3c",
+    "effectiveHan": 720
+  },
+  {
+    "route": "/brands/jc-053-cokecloud/",
+    "fingerprint": "0afc94f8b0ebfa79",
+    "effectiveHan": 621
+  },
+  {
+    "route": "/brands/jc-054-liltpupu/",
+    "fingerprint": "c9c17e19603eb6e8",
+    "effectiveHan": 742
+  },
+  {
+    "route": "/brands/jc-055-ykkcloud/",
+    "fingerprint": "0b29327dd28e5134",
+    "effectiveHan": 723
+  },
+  {
+    "route": "/brands/jc-056-catnet/",
+    "fingerprint": "7b464579a13e1a04",
+    "effectiveHan": 758
+  },
+  {
+    "route": "/brands/jc-057/",
+    "fingerprint": "4ce5911c8d1cf7dd",
+    "effectiveHan": 751
+  },
+  {
+    "route": "/brands/jc-058/",
+    "fingerprint": "79cb0bdb523e59fc",
+    "effectiveHan": 612
+  },
+  {
+    "route": "/brands/jc-059-bigme/",
+    "fingerprint": "5de74b6c82cf78f4",
+    "effectiveHan": 744
+  },
+  {
+    "route": "/brands/jc-060-justmysocks/",
+    "fingerprint": "c05724350789623f",
+    "effectiveHan": 739
+  },
+  {
+    "route": "/brands/jc-061-taishan-net/",
+    "fingerprint": "2b2215387dd2c811",
+    "effectiveHan": 760
+  },
+  {
+    "route": "/brands/jc-062-wgetcloud/",
+    "fingerprint": "e2c55ce1afede606",
+    "effectiveHan": 746
+  },
+  {
+    "route": "/brands/jc-063/",
+    "fingerprint": "754d8166bd9436a4",
+    "effectiveHan": 619
+  },
+  {
+    "route": "/brands/jc-064-cyberguard-cg/",
+    "fingerprint": "c4b42b3fda149f71",
+    "effectiveHan": 736
+  },
+  {
+    "route": "/brands/jc-065/",
+    "fingerprint": "1c18d0761fd3f006",
+    "effectiveHan": 621
+  },
+  {
+    "route": "/brands/jc-066-nexitally/",
+    "fingerprint": "b4b4d29a2cb110b4",
+    "effectiveHan": 727
+  },
+  {
+    "route": "/brands/jc-067-tag/",
+    "fingerprint": "0355a04eb56c9e2f",
+    "effectiveHan": 731
+  },
+  {
+    "route": "/brands/jc-068-cylink/",
+    "fingerprint": "669b51dc43bcaa78",
+    "effectiveHan": 767
+  },
+  {
+    "route": "/brands/jc-069/",
+    "fingerprint": "c713db9399efa047",
+    "effectiveHan": 776
+  },
+  {
+    "route": "/brands/jc-070-fastlink/",
+    "fingerprint": "a568ef512dd83453",
+    "effectiveHan": 737
+  },
+  {
+    "route": "/brands/jc-071-amytelecom/",
+    "fingerprint": "b8e5708f4fc9bff0",
+    "effectiveHan": 718
+  },
+  {
+    "route": "/brands/jc-072/",
+    "fingerprint": "b9d0fea724018107",
+    "effectiveHan": 782
+  },
+  {
+    "route": "/brands/jc-073-flowercloud/",
+    "fingerprint": "8498483fdcd6f656",
+    "effectiveHan": 714
+  },
+  {
+    "route": "/brands/jc-074-ssrdog/",
+    "fingerprint": "613b294c314f7ba3",
+    "effectiveHan": 732
+  },
+  {
+    "route": "/brands/jc-075/",
+    "fingerprint": "e3e5e22b526ec04c",
+    "effectiveHan": 763
+  },
+  {
+    "route": "/brands/jc-076-infiniport/",
+    "fingerprint": "839d04fc5c843673",
+    "effectiveHan": 715
+  },
+  {
+    "route": "/brands/jc-077/",
+    "fingerprint": "9bf35b0db93a01f5",
+    "effectiveHan": 779
+  },
+  {
+    "route": "/brands/jc-078-fatcat/",
+    "fingerprint": "7e8123903e3dca7f",
+    "effectiveHan": 752
+  },
+  {
+    "route": "/brands/jc-079/",
+    "fingerprint": "1f9c1de4a3a783b6",
+    "effectiveHan": 760
+  },
+  {
+    "route": "/brands/jilianyun/",
+    "fingerprint": "53f39c5377aa5ee9",
+    "effectiveHan": 747
+  },
+  {
+    "route": "/brands/kexinyun/",
+    "fingerprint": "270ed9b7e62ec6c9",
+    "effectiveHan": 794
+  },
+  {
+    "route": "/brands/kuaili/",
+    "fingerprint": "fa395e14787834ad",
+    "effectiveHan": 800
+  },
+  {
+    "route": "/brands/lingdongcloud/",
+    "fingerprint": "47af41576fd4c166",
+    "effectiveHan": 789
+  },
+  {
+    "route": "/brands/liulianyun/",
+    "fingerprint": "0ebd63d3008d8a18",
+    "effectiveHan": 798
+  },
+  {
+    "route": "/brands/roxi/",
+    "fingerprint": "eb7d94943685b1c1",
+    "effectiveHan": 767
+  },
+  {
+    "route": "/brands/shandianshu/",
+    "fingerprint": "10aab3c7fb4c3978",
+    "effectiveHan": 835
+  },
+  {
+    "route": "/brands/shenxing/",
+    "fingerprint": "66518a5778298d8c",
+    "effectiveHan": 779
+  },
+  {
+    "route": "/brands/sogoyun/",
+    "fingerprint": "46ec2d02afa81cd8",
+    "effectiveHan": 774
+  },
+  {
+    "route": "/brands/speedworld/",
+    "fingerprint": "f14cace406fdcaa6",
+    "effectiveHan": 793
+  },
+  {
+    "route": "/brands/tiziyun/",
+    "fingerprint": "725e0ebfd6a99779",
+    "effectiveHan": 762
+  },
+  {
+    "route": "/brands/twilight/",
+    "fingerprint": "d78d9dafa2d21485",
+    "effectiveHan": 842
+  },
+  {
+    "route": "/brands/u1s1/",
+    "fingerprint": "211b8b818b41e978",
+    "effectiveHan": 719
+  },
+  {
+    "route": "/brands/wavenet/",
+    "fingerprint": "f127f01a0e1dfaf5",
+    "effectiveHan": 733
+  },
+  {
+    "route": "/brands/weitu/",
+    "fingerprint": "f0ecf8e307c77f68",
+    "effectiveHan": 756
+  },
+  {
+    "route": "/brands/worryfree/",
+    "fingerprint": "a2e5d32a52bd5965",
+    "effectiveHan": 769
+  },
+  {
+    "route": "/brands/xiaoming-cloud/",
+    "fingerprint": "a6cb97e395a11783",
+    "effectiveHan": 770
+  },
+  {
+    "route": "/brands/xingdaomeng/",
+    "fingerprint": "7870915c08359ef7",
+    "effectiveHan": 766
+  },
+  {
+    "route": "/brands/yifanyun/",
+    "fingerprint": "6e05fd88e1757567",
+    "effectiveHan": 771
+  },
+  {
+    "route": "/brands/yunjiexian/",
+    "fingerprint": "9c83e82e04ae3c21",
+    "effectiveHan": 807
+  },
+  {
+    "route": "/brands/yuzoucloud/",
+    "fingerprint": "d09628fcc8621d8a",
+    "effectiveHan": 779
+  },
+  {
+    "route": "/clients/android/",
+    "fingerprint": "0e1a4b6c940532a7",
+    "effectiveHan": 1491
+  },
+  {
+    "route": "/clients/",
+    "fingerprint": "702f4abd7153b9af",
+    "effectiveHan": 565
+  },
+  {
+    "route": "/clients/ios/",
+    "fingerprint": "aa1ddb2c4210f533",
+    "effectiveHan": 1540
+  },
+  {
+    "route": "/clients/linux/",
+    "fingerprint": "4bde7eb2e2956a79",
+    "effectiveHan": 1516
+  },
+  {
+    "route": "/clients/macos/",
+    "fingerprint": "e921e9ac77ef80ef",
+    "effectiveHan": 1537
+  },
+  {
+    "route": "/clients/openwrt/",
+    "fingerprint": "bc1bbca906297703",
+    "effectiveHan": 1075
+  },
+  {
+    "route": "/clients/windows/",
+    "fingerprint": "88fe5a935289c436",
+    "effectiveHan": 1557
+  },
+  {
+    "route": "/contact/",
+    "fingerprint": "d244d94c1cd34baf",
+    "effectiveHan": 160
+  },
+  {
+    "route": "/disclosure/",
+    "fingerprint": "5bdcba9c9e86d54d",
+    "effectiveHan": 496
+  },
+  {
+    "route": "/gaming/",
+    "fingerprint": "c0e4735aeee462ab",
+    "effectiveHan": 1880
+  },
+  {
+    "route": "/",
+    "fingerprint": "36f56e2e516f1dd3",
+    "effectiveHan": 384
+  },
+  {
+    "route": "/methodology/",
+    "fingerprint": "0bc281baddceea16",
+    "effectiveHan": 1127
+  },
+  {
+    "route": "/plans/",
+    "fingerprint": "c578c8c086409a5c",
+    "effectiveHan": 81
+  },
+  {
+    "route": "/plans/monthly/",
+    "fingerprint": "1c0d91f9df18dec1",
+    "effectiveHan": 394
+  },
+  {
+    "route": "/plans/one-time/",
+    "fingerprint": "ef4187429554bdf3",
+    "effectiveHan": 317
+  },
+  {
+    "route": "/privacy/",
+    "fingerprint": "96079ff37c7fa272",
+    "effectiveHan": 407
+  },
+  {
+    "route": "/quality/jitter/",
+    "fingerprint": "102175654929e649",
+    "effectiveHan": 449
+  },
+  {
+    "route": "/quality/latency/",
+    "fingerprint": "5f44d6587b9effa2",
+    "effectiveHan": 1591
+  },
+  {
+    "route": "/quality/loss/",
+    "fingerprint": "cb6b85e44419dda6",
+    "effectiveHan": 505
+  },
+  {
+    "route": "/quality/peak/",
+    "fingerprint": "483eafde03af3a52",
+    "effectiveHan": 378
+  },
+  {
+    "route": "/quality/speed/",
+    "fingerprint": "e9e7aecc4991f444",
+    "effectiveHan": 467
+  },
+  {
+    "route": "/recommend/",
+    "fingerprint": "0c87ae883188f76a",
+    "effectiveHan": 5436
+  },
+  {
+    "route": "/renewal/",
+    "fingerprint": "00acd10ff8d09866",
+    "effectiveHan": 529
+  },
+  {
+    "route": "/research/active-day-cost/",
+    "fingerprint": "36e0c226a6bf33d5",
+    "effectiveHan": 634
+  },
+  {
+    "route": "/research/billing-models/",
+    "fingerprint": "aca877caeb7e5f50",
+    "effectiveHan": 2214
+  },
+  {
+    "route": "/research/experience-method/",
+    "fingerprint": "cd591a1ff806bb9b",
+    "effectiveHan": 773
+  },
+  {
+    "route": "/research/",
+    "fingerprint": "bfeb53b7992d35ea",
+    "effectiveHan": 470
+  },
+  {
+    "route": "/return/",
+    "fingerprint": "a545dfd591f620a1",
+    "effectiveHan": 1095
+  },
+  {
+    "route": "/reviews/",
+    "fingerprint": "6493f13177cab811",
+    "effectiveHan": 496
+  },
+  {
+    "route": "/scenes/console/",
+    "fingerprint": "edbbc73e8a5d5426",
+    "effectiveHan": 316
+  },
+  {
+    "route": "/scenes/family/",
+    "fingerprint": "2dc2e19e31ecc026",
+    "effectiveHan": 411
+  },
+  {
+    "route": "/scenes/live/",
+    "fingerprint": "c773e1c509f6c6e0",
+    "effectiveHan": 492
+  },
+  {
+    "route": "/scenes/meeting/",
+    "fingerprint": "baebd8032ed1ed5e",
+    "effectiveHan": 1510
+  },
+  {
+    "route": "/scenes/mobile/",
+    "fingerprint": "5e150e0ded07db74",
+    "effectiveHan": 537
+  },
+  {
+    "route": "/scenes/pc/",
+    "fingerprint": "dd549060e9ac3744",
+    "effectiveHan": 317
+  },
+  {
+    "route": "/scenes/transfer/",
+    "fingerprint": "75b0945873fc82be",
+    "effectiveHan": 486
+  },
+  {
+    "route": "/scenes/video/",
+    "fingerprint": "ee2a0bd107a992bb",
+    "effectiveHan": 415
+  },
+  {
+    "route": "/search/",
+    "fingerprint": "86546b06b0c9198e",
+    "effectiveHan": 65
+  },
+  {
+    "route": "/sitemap/",
+    "fingerprint": "01f549039a63113c",
+    "effectiveHan": 599
+  },
+  {
+    "route": "/sources/",
+    "fingerprint": "c5476bb66b4921c9",
+    "effectiveHan": 335
+  },
+  {
+    "route": "/tools/billing/",
+    "fingerprint": "012601bcf4ebd4e9",
+    "effectiveHan": 107
+  },
+  {
+    "route": "/tools/experience/",
+    "fingerprint": "19b0efd4509301e9",
+    "effectiveHan": 122
+  },
+  {
+    "route": "/tools/needs/",
+    "fingerprint": "62c4e9bf4b58fab8",
+    "effectiveHan": 159
+  },
+  {
+    "route": "/traffic/multiplier/",
+    "fingerprint": "032a7ee3b02a2e8f",
+    "effectiveHan": 392
+  },
+  {
+    "route": "/traffic/reset/",
+    "fingerprint": "2ff9e75d3149b184",
+    "effectiveHan": 1650
+  },
+  {
+    "route": "/trial/",
+    "fingerprint": "c8469353a7b27c2d",
+    "effectiveHan": 639
+  },
+  {
+    "route": "/updates/",
+    "fingerprint": "811eb78de943e8b6",
+    "effectiveHan": 320
+  },
+  {
+    "route": "/vpn-vs-accelerator/",
+    "fingerprint": "293429b6cdf445e2",
+    "effectiveHan": 470
+  }
+]

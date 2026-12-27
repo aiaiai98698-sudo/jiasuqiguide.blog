@@ -1,0 +1,1312 @@
+[
+  {
+    "route": "/404.html",
+    "effectiveHan": 40,
+    "rawMainHan": 62,
+    "uniqueParagraphs": 2,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "6e2461b7e5af4a25"
+  },
+  {
+    "route": "/about/",
+    "effectiveHan": 351,
+    "rawMainHan": 373,
+    "uniqueParagraphs": 10,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "4e3b1624dea60d4a"
+  },
+  {
+    "route": "/billing/",
+    "effectiveHan": 12493,
+    "rawMainHan": 12863,
+    "uniqueParagraphs": 99,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "6ee42fe9355796a5"
+  },
+  {
+    "route": "/brands/breezenet/",
+    "effectiveHan": 854,
+    "rawMainHan": 952,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "2ba506b86869ad8d"
+  },
+  {
+    "route": "/brands/civetnet/",
+    "effectiveHan": 740,
+    "rawMainHan": 848,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "418ca8926789136f"
+  },
+  {
+    "route": "/brands/dalaoyun/",
+    "effectiveHan": 843,
+    "rawMainHan": 940,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "b3aa75a4e856902e"
+  },
+  {
+    "route": "/brands/edgenova/",
+    "effectiveHan": 864,
+    "rawMainHan": 959,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "591787ae803ec5a3"
+  },
+  {
+    "route": "/brands/ermaoyun/",
+    "effectiveHan": 774,
+    "rawMainHan": 871,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "cc59d53d88ca9ad8"
+  },
+  {
+    "route": "/brands/firefly/",
+    "effectiveHan": 722,
+    "rawMainHan": 826,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "536ec354f121e8fc"
+  },
+  {
+    "route": "/brands/flashleap/",
+    "effectiveHan": 766,
+    "rawMainHan": 872,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "bb7d9dff75792f43"
+  },
+  {
+    "route": "/brands/flycat/",
+    "effectiveHan": 794,
+    "rawMainHan": 891,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "d89478dc3f2e2df8"
+  },
+  {
+    "route": "/brands/globalcloud/",
+    "effectiveHan": 729,
+    "rawMainHan": 830,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "a03fd9dde8ca4d01"
+  },
+  {
+    "route": "/brands/guangnianti/",
+    "effectiveHan": 741,
+    "rawMainHan": 838,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "b1f58555733b18cf"
+  },
+  {
+    "route": "/brands/guangsuyun/",
+    "effectiveHan": 5388,
+    "rawMainHan": 5491,
+    "uniqueParagraphs": 52,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "07721f010bd23870"
+  },
+  {
+    "route": "/brands/huanqiuti/",
+    "effectiveHan": 776,
+    "rawMainHan": 877,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "46c03bc1bcd2b3a0"
+  },
+  {
+    "route": "/brands/",
+    "effectiveHan": 2666,
+    "rawMainHan": 6140,
+    "uniqueParagraphs": 164,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "8e36ba755113fb67"
+  },
+  {
+    "route": "/brands/invisible/",
+    "effectiveHan": 809,
+    "rawMainHan": 906,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "0bf988e67df0848a"
+  },
+  {
+    "route": "/brands/jc-035/",
+    "effectiveHan": 763,
+    "rawMainHan": 902,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "6175219f11b3a76c"
+  },
+  {
+    "route": "/brands/jc-036/",
+    "effectiveHan": 751,
+    "rawMainHan": 890,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "ee2f62c92fedc399"
+  },
+  {
+    "route": "/brands/jc-037-sakuracat/",
+    "effectiveHan": 725,
+    "rawMainHan": 864,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "b454747773d11a40"
+  },
+  {
+    "route": "/brands/jc-038-ikuuu/",
+    "effectiveHan": 721,
+    "rawMainHan": 860,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "379e553b174b1971"
+  },
+  {
+    "route": "/brands/jc-039-glados/",
+    "effectiveHan": 730,
+    "rawMainHan": 869,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "235532daabb1aa9b"
+  },
+  {
+    "route": "/brands/jc-040/",
+    "effectiveHan": 747,
+    "rawMainHan": 886,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "b1ada744164c0078"
+  },
+  {
+    "route": "/brands/jc-041-cocoduck/",
+    "effectiveHan": 730,
+    "rawMainHan": 869,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "f4a0b5e1cc0d6db4"
+  },
+  {
+    "route": "/brands/jc-042/",
+    "effectiveHan": 740,
+    "rawMainHan": 879,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "d0e51f15e33249af"
+  },
+  {
+    "route": "/brands/jc-043-mitce/",
+    "effectiveHan": 733,
+    "rawMainHan": 872,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "b5ca12015b50f298"
+  },
+  {
+    "route": "/brands/jc-044-night-furyx/",
+    "effectiveHan": 620,
+    "rawMainHan": 759,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "c9881a94695875cb"
+  },
+  {
+    "route": "/brands/jc-045-riolu/",
+    "effectiveHan": 738,
+    "rawMainHan": 877,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "0e5810d51f4aa370"
+  },
+  {
+    "route": "/brands/jc-046/",
+    "effectiveHan": 734,
+    "rawMainHan": 873,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "f9845e7c33c6eea3"
+  },
+  {
+    "route": "/brands/jc-047-fscloud/",
+    "effectiveHan": 604,
+    "rawMainHan": 743,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "59ab9f4d0f785375"
+  },
+  {
+    "route": "/brands/jc-048/",
+    "effectiveHan": 746,
+    "rawMainHan": 885,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "7acdbad091e9e213"
+  },
+  {
+    "route": "/brands/jc-049-mesl-cloud/",
+    "effectiveHan": 741,
+    "rawMainHan": 880,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "f469cb37a48052af"
+  },
+  {
+    "route": "/brands/jc-050-xfltd/",
+    "effectiveHan": 746,
+    "rawMainHan": 885,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "5afeca5156700976"
+  },
+  {
+    "route": "/brands/jc-051/",
+    "effectiveHan": 745,
+    "rawMainHan": 884,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "bc461b102bbab6eb"
+  },
+  {
+    "route": "/brands/jc-052-bitz-net/",
+    "effectiveHan": 720,
+    "rawMainHan": 859,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "282239c01f17ce3c"
+  },
+  {
+    "route": "/brands/jc-053-cokecloud/",
+    "effectiveHan": 621,
+    "rawMainHan": 760,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "0afc94f8b0ebfa79"
+  },
+  {
+    "route": "/brands/jc-054-liltpupu/",
+    "effectiveHan": 742,
+    "rawMainHan": 881,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "c9c17e19603eb6e8"
+  },
+  {
+    "route": "/brands/jc-055-ykkcloud/",
+    "effectiveHan": 723,
+    "rawMainHan": 862,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "0b29327dd28e5134"
+  },
+  {
+    "route": "/brands/jc-056-catnet/",
+    "effectiveHan": 758,
+    "rawMainHan": 897,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "7b464579a13e1a04"
+  },
+  {
+    "route": "/brands/jc-057/",
+    "effectiveHan": 751,
+    "rawMainHan": 890,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "4ce5911c8d1cf7dd"
+  },
+  {
+    "route": "/brands/jc-058/",
+    "effectiveHan": 612,
+    "rawMainHan": 751,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "79cb0bdb523e59fc"
+  },
+  {
+    "route": "/brands/jc-059-bigme/",
+    "effectiveHan": 744,
+    "rawMainHan": 883,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "5de74b6c82cf78f4"
+  },
+  {
+    "route": "/brands/jc-060-justmysocks/",
+    "effectiveHan": 739,
+    "rawMainHan": 878,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "c05724350789623f"
+  },
+  {
+    "route": "/brands/jc-061-taishan-net/",
+    "effectiveHan": 760,
+    "rawMainHan": 899,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "2b2215387dd2c811"
+  },
+  {
+    "route": "/brands/jc-062-wgetcloud/",
+    "effectiveHan": 746,
+    "rawMainHan": 885,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "e2c55ce1afede606"
+  },
+  {
+    "route": "/brands/jc-063/",
+    "effectiveHan": 619,
+    "rawMainHan": 758,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "754d8166bd9436a4"
+  },
+  {
+    "route": "/brands/jc-064-cyberguard-cg/",
+    "effectiveHan": 736,
+    "rawMainHan": 875,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "c4b42b3fda149f71"
+  },
+  {
+    "route": "/brands/jc-065/",
+    "effectiveHan": 621,
+    "rawMainHan": 760,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "1c18d0761fd3f006"
+  },
+  {
+    "route": "/brands/jc-066-nexitally/",
+    "effectiveHan": 727,
+    "rawMainHan": 866,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "b4b4d29a2cb110b4"
+  },
+  {
+    "route": "/brands/jc-067-tag/",
+    "effectiveHan": 731,
+    "rawMainHan": 870,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "0355a04eb56c9e2f"
+  },
+  {
+    "route": "/brands/jc-068-cylink/",
+    "effectiveHan": 767,
+    "rawMainHan": 906,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "669b51dc43bcaa78"
+  },
+  {
+    "route": "/brands/jc-069/",
+    "effectiveHan": 776,
+    "rawMainHan": 915,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "c713db9399efa047"
+  },
+  {
+    "route": "/brands/jc-070-fastlink/",
+    "effectiveHan": 737,
+    "rawMainHan": 876,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "a568ef512dd83453"
+  },
+  {
+    "route": "/brands/jc-071-amytelecom/",
+    "effectiveHan": 718,
+    "rawMainHan": 857,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "b8e5708f4fc9bff0"
+  },
+  {
+    "route": "/brands/jc-072/",
+    "effectiveHan": 782,
+    "rawMainHan": 921,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "b9d0fea724018107"
+  },
+  {
+    "route": "/brands/jc-073-flowercloud/",
+    "effectiveHan": 714,
+    "rawMainHan": 853,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "8498483fdcd6f656"
+  },
+  {
+    "route": "/brands/jc-074-ssrdog/",
+    "effectiveHan": 732,
+    "rawMainHan": 871,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "613b294c314f7ba3"
+  },
+  {
+    "route": "/brands/jc-075/",
+    "effectiveHan": 763,
+    "rawMainHan": 902,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "e3e5e22b526ec04c"
+  },
+  {
+    "route": "/brands/jc-076-infiniport/",
+    "effectiveHan": 715,
+    "rawMainHan": 854,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "839d04fc5c843673"
+  },
+  {
+    "route": "/brands/jc-077/",
+    "effectiveHan": 779,
+    "rawMainHan": 918,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "9bf35b0db93a01f5"
+  },
+  {
+    "route": "/brands/jc-078-fatcat/",
+    "effectiveHan": 752,
+    "rawMainHan": 891,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "7e8123903e3dca7f"
+  },
+  {
+    "route": "/brands/jc-079/",
+    "effectiveHan": 760,
+    "rawMainHan": 899,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "1f9c1de4a3a783b6"
+  },
+  {
+    "route": "/brands/jilianyun/",
+    "effectiveHan": 747,
+    "rawMainHan": 844,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "53f39c5377aa5ee9"
+  },
+  {
+    "route": "/brands/kexinyun/",
+    "effectiveHan": 794,
+    "rawMainHan": 891,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "270ed9b7e62ec6c9"
+  },
+  {
+    "route": "/brands/kuaili/",
+    "effectiveHan": 800,
+    "rawMainHan": 903,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "fa395e14787834ad"
+  },
+  {
+    "route": "/brands/lingdongcloud/",
+    "effectiveHan": 789,
+    "rawMainHan": 883,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "47af41576fd4c166"
+  },
+  {
+    "route": "/brands/liulianyun/",
+    "effectiveHan": 798,
+    "rawMainHan": 895,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "0ebd63d3008d8a18"
+  },
+  {
+    "route": "/brands/roxi/",
+    "effectiveHan": 767,
+    "rawMainHan": 864,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "eb7d94943685b1c1"
+  },
+  {
+    "route": "/brands/shandianshu/",
+    "effectiveHan": 835,
+    "rawMainHan": 932,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "10aab3c7fb4c3978"
+  },
+  {
+    "route": "/brands/shenxing/",
+    "effectiveHan": 779,
+    "rawMainHan": 877,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "66518a5778298d8c"
+  },
+  {
+    "route": "/brands/sogoyun/",
+    "effectiveHan": 774,
+    "rawMainHan": 873,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "46ec2d02afa81cd8"
+  },
+  {
+    "route": "/brands/speedworld/",
+    "effectiveHan": 793,
+    "rawMainHan": 889,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "f14cace406fdcaa6"
+  },
+  {
+    "route": "/brands/tiziyun/",
+    "effectiveHan": 762,
+    "rawMainHan": 859,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "725e0ebfd6a99779"
+  },
+  {
+    "route": "/brands/twilight/",
+    "effectiveHan": 842,
+    "rawMainHan": 940,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "d78d9dafa2d21485"
+  },
+  {
+    "route": "/brands/u1s1/",
+    "effectiveHan": 719,
+    "rawMainHan": 813,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "211b8b818b41e978"
+  },
+  {
+    "route": "/brands/wavenet/",
+    "effectiveHan": 733,
+    "rawMainHan": 826,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "f127f01a0e1dfaf5"
+  },
+  {
+    "route": "/brands/weitu/",
+    "effectiveHan": 756,
+    "rawMainHan": 853,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "f0ecf8e307c77f68"
+  },
+  {
+    "route": "/brands/worryfree/",
+    "effectiveHan": 769,
+    "rawMainHan": 867,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "a2e5d32a52bd5965"
+  },
+  {
+    "route": "/brands/xiaoming-cloud/",
+    "effectiveHan": 770,
+    "rawMainHan": 866,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "a6cb97e395a11783"
+  },
+  {
+    "route": "/brands/xingdaomeng/",
+    "effectiveHan": 766,
+    "rawMainHan": 863,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "7870915c08359ef7"
+  },
+  {
+    "route": "/brands/yifanyun/",
+    "effectiveHan": 771,
+    "rawMainHan": 870,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "6e05fd88e1757567"
+  },
+  {
+    "route": "/brands/yunjiexian/",
+    "effectiveHan": 807,
+    "rawMainHan": 905,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "9c83e82e04ae3c21"
+  },
+  {
+    "route": "/brands/yuzoucloud/",
+    "effectiveHan": 779,
+    "rawMainHan": 881,
+    "uniqueParagraphs": 25,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "d09628fcc8621d8a"
+  },
+  {
+    "route": "/clients/android/",
+    "effectiveHan": 1491,
+    "rawMainHan": 1521,
+    "uniqueParagraphs": 34,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "0e1a4b6c940532a7"
+  },
+  {
+    "route": "/clients/",
+    "effectiveHan": 565,
+    "rawMainHan": 767,
+    "uniqueParagraphs": 14,
+    "duplicateParagraphs": 1,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "702f4abd7153b9af"
+  },
+  {
+    "route": "/clients/ios/",
+    "effectiveHan": 1540,
+    "rawMainHan": 1570,
+    "uniqueParagraphs": 34,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "aa1ddb2c4210f533"
+  },
+  {
+    "route": "/clients/linux/",
+    "effectiveHan": 1516,
+    "rawMainHan": 1546,
+    "uniqueParagraphs": 34,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "4bde7eb2e2956a79"
+  },
+  {
+    "route": "/clients/macos/",
+    "effectiveHan": 1537,
+    "rawMainHan": 1567,
+    "uniqueParagraphs": 34,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "e921e9ac77ef80ef"
+  },
+  {
+    "route": "/clients/openwrt/",
+    "effectiveHan": 1075,
+    "rawMainHan": 1105,
+    "uniqueParagraphs": 26,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "bc1bbca906297703"
+  },
+  {
+    "route": "/clients/windows/",
+    "effectiveHan": 1557,
+    "rawMainHan": 1587,
+    "uniqueParagraphs": 34,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "88fe5a935289c436"
+  },
+  {
+    "route": "/contact/",
+    "effectiveHan": 160,
+    "rawMainHan": 272,
+    "uniqueParagraphs": 6,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "d244d94c1cd34baf"
+  },
+  {
+    "route": "/disclosure/",
+    "effectiveHan": 496,
+    "rawMainHan": 518,
+    "uniqueParagraphs": 9,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "5bdcba9c9e86d54d"
+  },
+  {
+    "route": "/gaming/",
+    "effectiveHan": 1880,
+    "rawMainHan": 1965,
+    "uniqueParagraphs": 17,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "c0e4735aeee462ab"
+  },
+  {
+    "route": "/",
+    "effectiveHan": 384,
+    "rawMainHan": 754,
+    "uniqueParagraphs": 23,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "36f56e2e516f1dd3"
+  },
+  {
+    "route": "/methodology/",
+    "effectiveHan": 1127,
+    "rawMainHan": 1147,
+    "uniqueParagraphs": 27,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "0bc281baddceea16"
+  },
+  {
+    "route": "/plans/",
+    "effectiveHan": 81,
+    "rawMainHan": 249,
+    "uniqueParagraphs": 2,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "c578c8c086409a5c"
+  },
+  {
+    "route": "/plans/monthly/",
+    "effectiveHan": 394,
+    "rawMainHan": 420,
+    "uniqueParagraphs": 7,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "1c0d91f9df18dec1"
+  },
+  {
+    "route": "/plans/one-time/",
+    "effectiveHan": 317,
+    "rawMainHan": 343,
+    "uniqueParagraphs": 7,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "ef4187429554bdf3"
+  },
+  {
+    "route": "/privacy/",
+    "effectiveHan": 407,
+    "rawMainHan": 431,
+    "uniqueParagraphs": 9,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "96079ff37c7fa272"
+  },
+  {
+    "route": "/quality/jitter/",
+    "effectiveHan": 449,
+    "rawMainHan": 473,
+    "uniqueParagraphs": 11,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "102175654929e649"
+  },
+  {
+    "route": "/quality/latency/",
+    "effectiveHan": 1591,
+    "rawMainHan": 1623,
+    "uniqueParagraphs": 16,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "5f44d6587b9effa2"
+  },
+  {
+    "route": "/quality/loss/",
+    "effectiveHan": 505,
+    "rawMainHan": 533,
+    "uniqueParagraphs": 9,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "cb6b85e44419dda6"
+  },
+  {
+    "route": "/quality/peak/",
+    "effectiveHan": 378,
+    "rawMainHan": 409,
+    "uniqueParagraphs": 6,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "483eafde03af3a52"
+  },
+  {
+    "route": "/quality/speed/",
+    "effectiveHan": 467,
+    "rawMainHan": 551,
+    "uniqueParagraphs": 12,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "e9e7aecc4991f444"
+  },
+  {
+    "route": "/recommend/",
+    "effectiveHan": 5436,
+    "rawMainHan": 5592,
+    "uniqueParagraphs": 46,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "0c87ae883188f76a"
+  },
+  {
+    "route": "/renewal/",
+    "effectiveHan": 529,
+    "rawMainHan": 579,
+    "uniqueParagraphs": 11,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "00acd10ff8d09866"
+  },
+  {
+    "route": "/research/active-day-cost/",
+    "effectiveHan": 634,
+    "rawMainHan": 723,
+    "uniqueParagraphs": 16,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "36e0c226a6bf33d5"
+  },
+  {
+    "route": "/research/billing-models/",
+    "effectiveHan": 2214,
+    "rawMainHan": 2417,
+    "uniqueParagraphs": 24,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "aca877caeb7e5f50"
+  },
+  {
+    "route": "/research/experience-method/",
+    "effectiveHan": 773,
+    "rawMainHan": 848,
+    "uniqueParagraphs": 19,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "cd591a1ff806bb9b"
+  },
+  {
+    "route": "/research/",
+    "effectiveHan": 470,
+    "rawMainHan": 548,
+    "uniqueParagraphs": 13,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "bfeb53b7992d35ea"
+  },
+  {
+    "route": "/return/",
+    "effectiveHan": 1095,
+    "rawMainHan": 1120,
+    "uniqueParagraphs": 21,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "a545dfd591f620a1"
+  },
+  {
+    "route": "/reviews/",
+    "effectiveHan": 496,
+    "rawMainHan": 628,
+    "uniqueParagraphs": 16,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "6493f13177cab811"
+  },
+  {
+    "route": "/scenes/console/",
+    "effectiveHan": 316,
+    "rawMainHan": 343,
+    "uniqueParagraphs": 7,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "edbbc73e8a5d5426"
+  },
+  {
+    "route": "/scenes/family/",
+    "effectiveHan": 411,
+    "rawMainHan": 436,
+    "uniqueParagraphs": 7,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "2dc2e19e31ecc026"
+  },
+  {
+    "route": "/scenes/live/",
+    "effectiveHan": 492,
+    "rawMainHan": 566,
+    "uniqueParagraphs": 11,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "c773e1c509f6c6e0"
+  },
+  {
+    "route": "/scenes/meeting/",
+    "effectiveHan": 1510,
+    "rawMainHan": 1536,
+    "uniqueParagraphs": 13,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "baebd8032ed1ed5e"
+  },
+  {
+    "route": "/scenes/mobile/",
+    "effectiveHan": 537,
+    "rawMainHan": 561,
+    "uniqueParagraphs": 11,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "5e150e0ded07db74"
+  },
+  {
+    "route": "/scenes/pc/",
+    "effectiveHan": 317,
+    "rawMainHan": 342,
+    "uniqueParagraphs": 8,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "dd549060e9ac3744"
+  },
+  {
+    "route": "/scenes/transfer/",
+    "effectiveHan": 486,
+    "rawMainHan": 577,
+    "uniqueParagraphs": 11,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "75b0945873fc82be"
+  },
+  {
+    "route": "/scenes/video/",
+    "effectiveHan": 415,
+    "rawMainHan": 512,
+    "uniqueParagraphs": 12,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "ee2a0bd107a992bb"
+  },
+  {
+    "route": "/search/",
+    "effectiveHan": 65,
+    "rawMainHan": 153,
+    "uniqueParagraphs": 2,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "86546b06b0c9198e"
+  },
+  {
+    "route": "/sitemap/",
+    "effectiveHan": 599,
+    "rawMainHan": 599,
+    "uniqueParagraphs": 139,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "01f549039a63113c"
+  },
+  {
+    "route": "/sources/",
+    "effectiveHan": 335,
+    "rawMainHan": 356,
+    "uniqueParagraphs": 11,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "c5476bb66b4921c9"
+  },
+  {
+    "route": "/tools/billing/",
+    "effectiveHan": 107,
+    "rawMainHan": 313,
+    "uniqueParagraphs": 3,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "012601bcf4ebd4e9"
+  },
+  {
+    "route": "/tools/experience/",
+    "effectiveHan": 122,
+    "rawMainHan": 369,
+    "uniqueParagraphs": 5,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "19b0efd4509301e9"
+  },
+  {
+    "route": "/tools/needs/",
+    "effectiveHan": 159,
+    "rawMainHan": 558,
+    "uniqueParagraphs": 4,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "62c4e9bf4b58fab8"
+  },
+  {
+    "route": "/traffic/multiplier/",
+    "effectiveHan": 392,
+    "rawMainHan": 477,
+    "uniqueParagraphs": 9,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "032a7ee3b02a2e8f"
+  },
+  {
+    "route": "/traffic/reset/",
+    "effectiveHan": 1650,
+    "rawMainHan": 1795,
+    "uniqueParagraphs": 26,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "2ff9e75d3149b184"
+  },
+  {
+    "route": "/trial/",
+    "effectiveHan": 639,
+    "rawMainHan": 664,
+    "uniqueParagraphs": 14,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "c8469353a7b27c2d"
+  },
+  {
+    "route": "/updates/",
+    "effectiveHan": 320,
+    "rawMainHan": 342,
+    "uniqueParagraphs": 10,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "811eb78de943e8b6"
+  },
+  {
+    "route": "/vpn-vs-accelerator/",
+    "effectiveHan": 470,
+    "rawMainHan": 495,
+    "uniqueParagraphs": 10,
+    "duplicateParagraphs": 0,
+    "unparsedBoldCount": 0,
+    "duplicateH2s": [],
+    "fingerprint": "293429b6cdf445e2"
+  }
+]

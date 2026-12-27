@@ -1,0 +1,21 @@
+{
+  "recalculatedAt": "2026-12-27",
+  "script": "scripts/research-recalculate.ts",
+  "verifiedBenchmarks": {
+    "totalBrands": 79,
+    "totalPlanRows": 560,
+    "monthlyBrands": 71,
+    "monthlyRows": 345,
+    "yearlyBrands": 55,
+    "yearlyRows": 126,
+    "oneTimeBrands": 42,
+    "oneTimeRows": 136,
+    "bothYearAndOnceBrands": 33,
+    "bothYearAndOncePct": 41.77,
+    "unlimitedTimeBrands": 33,
+    "unlimitedTimeRows": 103,
+    "oneTimeWordBrands": 16,
+    "oneTimeWordRows": 67
+  },
+  "allExactMatch": true
+}

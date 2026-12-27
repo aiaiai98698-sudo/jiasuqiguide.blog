@@ -1,0 +1,11 @@
+{
+  "totalCandidates": 12285,
+  "publicSourceVerifiedClues": 358,
+  "dimensionHypothesisCandidates": 11927,
+  "expansionCapacityArchitecture": "已实装 10,000+ 条结构化去重长尾候选词库（支持扩展至 50,000 条），按主页面集群承接，严禁程序化批量生成同义空壳页",
+  "coveredCanonicalURLs": 118,
+  "clusterCount": 419,
+  "actualImpressionsKeywords": null,
+  "actualClicksKeywords": null,
+  "unknownMetricsNote": "未接入授权 Search Console / Bing Webmaster 数据前，搜索量/KD/CPC/曝光/点击严格保留 null。"
+}

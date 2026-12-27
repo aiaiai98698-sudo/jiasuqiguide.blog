@@ -1,0 +1,230 @@
+[
+  {
+    "scenarioId": "SC-01",
+    "key": "pc_game",
+    "nameZh": "电脑游戏",
+    "route": "/scenes/pc/",
+    "keyMetrics": [
+      "往返延迟(ms)",
+      "抖动(ms)",
+      "丢包率(%)",
+      "本地FPS"
+    ],
+    "localChecksFirst": [
+      "区分显卡掉帧与网络延迟",
+      "网线直连排查Wi-Fi干扰",
+      "暂停后台上传"
+    ],
+    "billingMatch": [
+      "可暂停计时(低频)",
+      "包月(高频)"
+    ],
+    "tools": [
+      "/tools/needs/",
+      "/tools/billing/",
+      "/tools/experience/"
+    ]
+  },
+  {
+    "scenarioId": "SC-02",
+    "key": "mobile_game",
+    "nameZh": "手机游戏",
+    "route": "/scenes/mobile/",
+    "keyMetrics": [
+      "延迟(ms)",
+      "丢包(%)",
+      "切网重连"
+    ],
+    "localChecksFirst": [
+      "关闭Wi-Fi/5G自动切换",
+      "改连5GHz频段",
+      "放行后台电池优化"
+    ],
+    "billingMatch": [
+      "包月",
+      "官方试用对照"
+    ],
+    "tools": [
+      "/tools/needs/",
+      "/tools/experience/"
+    ]
+  },
+  {
+    "scenarioId": "SC-03",
+    "key": "console_game",
+    "nameZh": "主机联机",
+    "route": "/scenes/console/",
+    "keyMetrics": [
+      "NAT类型",
+      "UDP转发",
+      "延迟(ms)"
+    ],
+    "localChecksFirst": [
+      "核查光猫桥接/UPnP",
+      "有线直连主路由",
+      "计入路由器或加速盒硬件费"
+    ],
+    "billingMatch": [
+      "路由器插件/主机包月(计入硬件TCO)"
+    ],
+    "tools": [
+      "/tools/billing/",
+      "/scenes/console/"
+    ]
+  },
+  {
+    "scenarioId": "SC-04",
+    "key": "meeting",
+    "nameZh": "视频会议",
+    "route": "/scenes/meeting/",
+    "keyMetrics": [
+      "持续上传(Mbps)",
+      "抖动(ms)",
+      "丢包率(%)",
+      "负载延迟"
+    ],
+    "localChecksFirst": [
+      "有线直连",
+      "暂停云盘同步",
+      "核对CPU与虚拟背景要求"
+    ],
+    "billingMatch": [
+      "优先修本地上行/企业合规专线"
+    ],
+    "tools": [
+      "/tools/experience/",
+      "/quality/jitter/"
+    ]
+  },
+  {
+    "scenarioId": "SC-05",
+    "key": "hd_video",
+    "nameZh": "高清视频",
+    "route": "/scenes/video/",
+    "keyMetrics": [
+      "持续下行(Mbps)",
+      "平均码率",
+      "月度计费流量(GB)"
+    ],
+    "localChecksFirst": [
+      "区分平台推荐网速与实际平均码率",
+      "核对节点倍率"
+    ],
+    "billingMatch": [
+      "大流量月付(按峰值选档)"
+    ],
+    "tools": [
+      "/scenes/video/",
+      "/traffic/multiplier/"
+    ]
+  },
+  {
+    "scenarioId": "SC-06",
+    "key": "live_stream",
+    "nameZh": "直播推流",
+    "route": "/scenes/live/",
+    "keyMetrics": [
+      "持续上传(Mbps)",
+      "1.35x-1.5x余量",
+      "网络丢帧(%)"
+    ],
+    "localChecksFirst": [
+      "区分编码丢帧与网络丢帧",
+      "核对平台官方码率上限"
+    ],
+    "billingMatch": [
+      "优先保证本地宽带持续上行"
+    ],
+    "tools": [
+      "/scenes/live/",
+      "/quality/jitter/"
+    ]
+  },
+  {
+    "scenarioId": "SC-07",
+    "key": "file_transfer",
+    "nameZh": "大文件传输",
+    "route": "/scenes/transfer/",
+    "keyMetrics": [
+      "Mbps与MB/s换算",
+      "GB与GiB差值",
+      "协议开销"
+    ],
+    "localChecksFirst": [
+      "小文件先打包归档",
+      "确认单线程限速与断点续传"
+    ],
+    "billingMatch": [
+      "按量/低倍率大流量包或官方同步工具"
+    ],
+    "tools": [
+      "/scenes/transfer/",
+      "/traffic/multiplier/"
+    ]
+  },
+  {
+    "scenarioId": "SC-08",
+    "key": "return_cn",
+    "nameZh": "海外回国",
+    "route": "/return/",
+    "keyMetrics": [
+      "目标平台版权条款",
+      "账号风控",
+      "物理距离底噪"
+    ],
+    "localChecksFirst": [
+      "核对目标应用地区条款",
+      "核对商店自动续费取消入口"
+    ],
+    "billingMatch": [
+      "先官方试用再选月付/季付"
+    ],
+    "tools": [
+      "/tools/needs/",
+      "/trial/",
+      "/renewal/"
+    ]
+  },
+  {
+    "scenarioId": "SC-09",
+    "key": "family_share",
+    "nameZh": "家庭共享",
+    "route": "/scenes/family/",
+    "keyMetrics": [
+      "并发公网IP限制",
+      "账号共享条款",
+      "家庭SQM/QoS"
+    ],
+    "localChecksFirst": [
+      "区分不限设备与跨户共享",
+      "合并硬件与付费客户端首年支出"
+    ],
+    "billingMatch": [
+      "核清并发条款后按家庭峰值选档"
+    ],
+    "tools": [
+      "/tools/billing/",
+      "/clients/"
+    ]
+  },
+  {
+    "scenarioId": "SC-10",
+    "key": "other",
+    "nameZh": "其他未列场景",
+    "route": "/tools/needs/",
+    "keyMetrics": [
+      "目标服务官方文档",
+      "本地基线数据"
+    ],
+    "localChecksFirst": [
+      "补充具体应用与网络环境，资料不足时暂缓购买"
+    ],
+    "billingMatch": [
+      "资料不足，暂不推荐"
+    ],
+    "tools": [
+      "/tools/needs/",
+      "/tools/experience/"
+    ]
+  }
+]

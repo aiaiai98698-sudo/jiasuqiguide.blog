@@ -1,0 +1,164 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import PlanCostBreakdown from '../../components/charts/PlanCostBreakdown.astro';
+import HistoricalPriceChart from '../../components/charts/HistoricalPriceChart.astro';
+import { SITE_CONFIG } from '../../config/site';
+import { GUANGSUYUN_DEEP_SECTIONS } from '../../content/brands/guangsuyun-deep';
+import brands from '../../data/approved/brands.json';
+import plans from '../../data/approved/plans.json';
+
+const brand = brands.find((b) => b.brandId === 'JC-001')!;
+const brandPlans = plans.filter((p) => p.brandId === 'JC-001');
+const peerBrands = brands
+  .filter((b) => b.brandId !== 'JC-001' && b.billingModels.includes('YEARLY') && b.billingModels.includes('ONE_TIME_TRAFFIC'))
+  .slice(0, 4);
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '79家品牌资料库', href: '/brands/' },
+  { name: '光速云深度评测', href: '/brands/guangsuyun/' },
+];
+
+const faqs = [
+  {
+    question: '光速云轻量B版折合 8.25 元/月，可以只买一个月吗？',
+    answer: '不可以。根据 2026-12-27 原始资料，轻量B版标价为 99 元/年（每月 69 GB，从购买日起每 30 天刷新），8.25 元仅为年付总额除以 12 个月的折算月均参考，页面未提供按 8.25 元单月购买的选项，实际首次付款门槛为 99 元。',
+  },
+  {
+    question: '致敬斯诺克 147 永久C套餐的 247 GB 是每个月刷新吗？',
+    answer: '不是。该档位标价 147 元/次，共 247 GB 为一次性总流量额度，用完即止、不按周期刷新，严禁将其误读为每月 247 GB。',
+  },
+  {
+    question: '光速云的优惠码 AMM 现在一定可用吗？',
+    answer: '不确定。AMM 为原始资料记载的优惠码，当前处于未核验状态，且原始资料同时备注特殊套餐（如永久C套餐与轻量B版）不支持优惠打折。实际可用性与最终金额须以官方实时结算页为准。',
+  },
+  {
+    question: '光速云能保证降低所有地区游戏延迟或解锁全部流媒体平台吗？',
+    answer: '不能承诺。资料中关于 IEPL/IPLC 线路、单节点 2.5 Gbps 标称峰值、原生 IP 及平台列表均为商家页面描述，未经本站独立实测，亦不可推算您本地宽带的实际延迟与解锁表现。',
+  },
+];
+---
+<TopicLayout
+  title="光速云独立深度评测（JC-001）｜7档套餐首付、盈亏平衡、客户端成本与证据边界｜加速器指南"
+  description="光速云（JC-001）深度核查旗舰档案：逐档拆解 7 项原始套餐首付、折算月均与一次性 247GB 边界，复算 4 个月盈亏拐点、苹果客户端 TCO、79 家横向位置、证据缺口与推广披露。"
+  h1="光速云（JC-001）独立深度评测与套餐核查档案"
+  canonicalPath="/brands/guangsuyun/"
+  ogImagePath="/brand/og/og-guangsuyun.png"
+  categoryLabel="品牌资料"
+  contentLevel="S+ 三级重点品牌旗舰"
+  evidenceBadge="站长已核验资料·未独立测速"
+  reviewDate={brand.reviewDate}
+  answerFirst="光速云（JC-001）资料记载运营年份为 2020 年，在本站商业展示位列第一位，但商业顺序不等于客观网络评价第一。其 7 档套餐横跨常规月付（25–138 元/月）、轻量年付（99 元/年，每月 69 GB，不可单月买）、一次性总量（永久C套餐 147 元/次，共 247 GB，不按月刷新）及展示价 680 元/月定制档。推广链接、优惠码 AMM 与资料价已由站长人工确认有效（2026-12-27）；线路速率与解锁描述仍属商家资料自述，未经本站独立测速。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '计费对比计算器（已内置光速云 3 档预设）', href: '/tools/billing/' },
+    { title: '真实月付套餐横向筛选页', href: '/plans/monthly/' },
+    { title: '一次性不限时流量包汇总页', href: '/plans/one-time/' },
+    { title: '79 家品牌完整资料库', href: '/brands/' },
+    { title: '收费方式超级旗舰指南', href: '/billing/' },
+    { title: '流量重置日历工具', href: '/traffic/reset/' },
+    { title: 'iOS / Windows 客户端费用指南', href: '/clients/' },
+    { title: '推广披露与商业隔离说明', href: '/disclosure/' },
+  ]}
+>
+  {SITE_CONFIG.affiliateEnabled && brand.affiliateURLRaw && (
+    <section class="callout" data-commercial-block="true" aria-label="推广披露与官方注册入口">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+        <div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:6px;">
+            <span class="badge badge-sea">商业推广</span>
+            <span class="badge badge-pass">已核验 · 2026-12-27</span>
+            {brand.couponRaw && <span class="badge badge-aqua">优惠码：{brand.couponRaw}</span>}
+          </div>
+          <p style="margin:0; font-size:0.9rem; color:var(--color-deep-sea);">
+            {SITE_CONFIG.disclosureText}（注：资料记载轻量B版与永久C套餐等特殊档位不参与常规打折，最终以结算页为准。）
+          </p>
+        </div>
+        <a
+          href={brand.affiliateURLRaw}
+          target="_blank"
+          rel="nofollow sponsored noopener"
+          class="btn btn-primary"
+        >
+          前往光速云官网注册 →
+        </a>
+      </div>
+    </section>
+  )}
+
+  <nav class="toc-box" aria-label="光速云评测目录" data-pagefind-ignore="all">
+    <strong>本页深度评测目录</strong>
+    <ol>
+      {GUANGSUYUN_DEEP_SECTIONS.map((s) => (
+        <li><a href={`#${s.id}`}>{s.heading}</a></li>
+      ))}
+      <li><a href="#gsy-evidence-table">八、证据核验缺口、同类计费对照与价格历史基线</a></li>
+    </ol>
+  </nav>
+
+  {GUANGSUYUN_DEEP_SECTIONS.map((sec) => (
+    <section id={sec.id}>
+      <h2>{sec.heading}</h2>
+      {sec.paragraphs.map((p) => (
+        <p>{p}</p>
+      ))}
+      {sec.id === 'gsy-tier-modeling' && (
+        <PlanCostBreakdown
+          brandName="光速云（JC-001）"
+          plans={brandPlans.map((p) => ({
+            planName: p.originalPlanName,
+            priceText: p.sourcePriceText,
+            trafficText: p.sourceTrafficText,
+            initialPayment: p.initialPayment,
+            effectiveMonthlyCost: p.effectiveMonthlyCost,
+            billingPeriod: p.billingPeriod,
+            resetType: p.resetType,
+          }))}
+        />
+      )}
+    </section>
+  ))}
+
+  <section id="gsy-evidence-table">
+    <h2>八、证据核验缺口、同类计费对照与价格历史基线</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>核查维度</th>
+            <th>当前证据状态</th>
+            <th>缺口与实务核对说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>7 档套餐价格与流量文字</td><td><span class="badge badge-pass">已核验（2026-12-27）</span></td><td>站长已人工确认资料有效；实时结算请以官方页面为准</td></tr>
+          <tr><td>网络延迟、抖动与晚高峰表现</td><td><span class="badge badge-unknown">未独立实测</span></td><td>无多时段同条件实测数据，不可宣称低延迟或无丢包</td></tr>
+          <tr><td>流媒体与 AI 平台可用性</td><td><span class="badge badge-unknown">商家自述·未实测</span></td><td>未对具体平台执行跨地区验证，不可承诺稳定解锁</td></tr>
+          <tr><td>推广链接与优惠码 AMM</td><td><span class="badge badge-pass">已核验 · 合规启用</span></td><td>保留原始链接参数与大小写，标明佣金披露并使用 <code>nofollow sponsored noopener</code></td></tr>
+          <tr><td>退款与自动续费细则</td><td><span class="badge badge-unknown">未知</span></td><td>未查得公开标准退款政策原文，下单前须自查结算条款</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <HistoricalPriceChart brandName="光速云（JC-001）" snapshotDate={brand.reviewDate} planCount={brandPlans.length} />
+    <h3>同类双轨计费结构（同时含年付与按次）客观对照品牌</h3>
+    <ul>
+      {peerBrands.map((pb) => (
+        <li>
+          <a href={`/brands/${pb.slug}/`}><strong>{pb.originalName}（{pb.brandId}）</strong></a>：收录 {pb.planCount} 档（{pb.promotionEligible ? '推广资料组·待核验' : '非推广收录·无商业入口'}）— {pb.description}
+        </li>
+      ))}
+    </ul>
+    <p>
+      <strong>最近核验与推广声明：</strong>{SITE_CONFIG.disclosureText} 关闭全局商业推广开关后，本站需求自测、计费对比、体验记录与 33/79 原创研究结论完全不受影响。最近资料核对日期：<strong>{brand.reviewDate}</strong>。
+    </p>
+  </section>
+</TopicLayout>
+
+<style>
+  .toc-box { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 16px 20px; margin-bottom: 24px; font-size: 0.9rem; }
+  .toc-box ol { margin: 10px 0 0; padding-left: 1.3rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 18px; }
+  .toc-box a { text-decoration: none; color: var(--color-deep-sea); }
+  .toc-box a:hover { text-decoration: underline; color: var(--color-teal-dark); }
+  @media (max-width: 700px) { .toc-box ol { grid-template-columns: 1fr; } }
+</style>

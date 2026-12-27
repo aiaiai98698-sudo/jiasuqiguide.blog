@@ -1,0 +1,67 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+import TrialConditionChecklist from '../components/charts/TrialConditionChecklist.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '选购指南', href: '/recommend/' },
+  { name: '免费试用', href: '/trial/' },
+];
+
+const faqs = [
+  {
+    question: '看到“0元免费试用7天”可以直接开通吗？',
+    answer: '先看是否要求绑定银行卡、支付宝免密或 Apple 订阅。凡绑定支付授权的试用，本质上是延迟扣款的自动续费合约，必须立即记下取消截止时间。',
+  },
+  {
+    question: '免费试用速度不错，正式付费后就一定一样吗？',
+    answer: '不一定。部分服务商的试用节点与付费节点池分离，且白天空闲时段与晚高峰（20:00–23:30）表现差异很大，务必在个人常用时段做同条件前后对照。',
+  },
+];
+---
+<TopicLayout
+  title="免费加速器试用核查指南｜区分真免费、限时体验与自动转付费｜加速器指南"
+  description="系统区分永久免费、限时体验、免费开源软件、免费服务与优惠活动五大概念，提供免费试用前六项核查清单，防范隐性自动续费与虚假试用承诺。"
+  h1="免费加速器试用怎么看：核查清单与自动转付费避坑"
+  canonicalPath="/trial/"
+  categoryLabel="选购指南"
+  contentLevel="S 完整专题"
+  evidenceBadge="消费风险与条款核对"
+  answerFirst="“免费试用”在加速消费中至少包含五种截然不同的含义。高价值的安全试用应满足三个条件：无需提前绑定免密自动续费、能在你真实使用的目标设备与晚高峰时段验证、且试用前已留存裸连基线记录。本站严禁收录虚假试用与未经确认的促销承诺。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '退款与自动续费取消指南', href: '/renewal/' },
+    { title: '使用前后体验记录工具', href: '/tools/experience/' },
+    { title: '晚高峰分时段体验排查', href: '/quality/peak/' },
+    { title: '网络加速需求自测', href: '/tools/needs/' },
+  ]}
+>
+  <h2>一、五类“免费”概念严格区分表</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>类型名称</th>
+          <th>真实含义</th>
+          <th>主要局限与核查重点</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>无绑卡限时体验</strong></td><td>注册赠送数小时或小额流量（如 1–2 GB），到期自动停止</td><td>最适合低风险试错；需核对是否使用与正式档相同的线路池</td></tr>
+        <tr><td><strong>绑卡自动转付费试用</strong></td><td>首 3–7 天免费，到期未取消自动按月/季/年原价扣款</td><td>高风险！开通前先确认取消路径并设定提前 24 小时提醒</td></tr>
+        <tr><td><strong>永久免费基础档</strong></td><td>长期不收费，但往往限速、限地区、限流量或插播广告</td><td>不适合作为高强度联机/会议主力，需核查隐私与数据条款</td></tr>
+        <tr><td><strong>免费开源软件</strong></td><td>如 Clash Verge Rev、v2rayN 等合法开源客户端软件免费下载</td><td>仅软件免费，本身不包含任何可用网络节点或流量</td></tr>
+        <tr><td><strong>营销折扣/首月特惠</strong></td><td>标称“近乎免费”，实为首期低价促销</td><td>重点核对第二期恢复原价金额与是否开启自动续费</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>二、免费试用前六项必核清单</h2>
+  <TrialConditionChecklist />
+
+  <h2>三、试用期间的标准记录动作</h2>
+  <p>
+    为了不浪费短暂的试用额度，建议在开通前先进入 <a href="/tools/experience/">体验记录工具</a> 填好“使用前（裸连）”的设备、网络类型、测试目标及延迟/丢包基线；开启试用后，在同一时间段（建议至少包含一次晚间 20:00–23:00）测得“使用后”指标并录入对照。如果改善微弱或反而变差，直接放弃购买，绝不抱着“买了正式版也许会变好”的侥幸心理升级年付。
+  </p>
+</TopicLayout>

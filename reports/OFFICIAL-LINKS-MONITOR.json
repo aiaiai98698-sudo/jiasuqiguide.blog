@@ -1,0 +1,163 @@
+{
+  "checkedAt": "2026-12-27",
+  "mode": "DRY_RUN_OFFLINE_SAFE",
+  "totalTrackedOfficialLinks": 31,
+  "note": "默认离线安全模式不发起外部网络请求；获得网络巡检授权时运行 npx tsx scripts/check-official-links.ts --live 执行限速 HEAD 检查。",
+  "targets": [
+    {
+      "id": "REF-ZOOM",
+      "name": "Zoom KB0083105",
+      "url": "https://support.zoom.com/hc/zh/article?id=zm_kb&sysparm_article=KB0083105"
+    },
+    {
+      "id": "REF-NETFLIX",
+      "name": "Netflix Node 306",
+      "url": "https://help.netflix.com/zh-cn/node/306"
+    },
+    {
+      "id": "REF-LEIGOD",
+      "name": "Leigod Help 84488",
+      "url": "https://www.leigod.com/help-center/84488"
+    },
+    {
+      "id": "CLIENT-clash-verge-rev",
+      "name": "Clash Verge Rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev"
+    },
+    {
+      "id": "CLIENT-v2rayn",
+      "name": "v2rayN",
+      "url": "https://github.com/2dust/v2rayN"
+    },
+    {
+      "id": "CLIENT-flclash",
+      "name": "FlClash",
+      "url": "https://github.com/concord-net/FlClash"
+    },
+    {
+      "id": "CLIENT-clash-nyanpasu",
+      "name": "Clash Nyanpasu",
+      "url": "https://github.com/LibNyanpasu/clash-nyanpasu"
+    },
+    {
+      "id": "CLIENT-hiddify",
+      "name": "Hiddify",
+      "url": "https://github.com/hiddify/hiddify-app"
+    },
+    {
+      "id": "CLIENT-karing",
+      "name": "Karing",
+      "url": "https://github.com/KaringX/karing"
+    },
+    {
+      "id": "CLIENT-clash-mi",
+      "name": "Clash Mi",
+      "url": "https://github.com/KaringX/clashmi"
+    },
+    {
+      "id": "CLIENT-clash-party",
+      "name": "Mihomo Party",
+      "url": "https://github.com/mihomo-party-org/clash-party"
+    },
+    {
+      "id": "CLIENT-v2rayng",
+      "name": "v2rayNG",
+      "url": "https://github.com/2dust/v2rayNG"
+    },
+    {
+      "id": "CLIENT-clash-meta-for-android",
+      "name": "Clash Meta for Android",
+      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid"
+    },
+    {
+      "id": "CLIENT-nekobox-android",
+      "name": "NekoBox for Android",
+      "url": "https://github.com/MatsuriDayo/NekoBoxForAndroid"
+    },
+    {
+      "id": "CLIENT-sing-box-android",
+      "name": "SFA",
+      "url": "https://sing-box.sagernet.org/clients/"
+    },
+    {
+      "id": "CLIENT-shadowrocket",
+      "name": "Shadowrocket",
+      "url": "https://apps.apple.com/us/app/shadowrocket/id932747118"
+    },
+    {
+      "id": "CLIENT-stash",
+      "name": "Stash",
+      "url": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349"
+    },
+    {
+      "id": "CLIENT-quantumult-x",
+      "name": "Quantumult X",
+      "url": "https://apps.apple.com/us/app/quantumult-x/id1443988620"
+    },
+    {
+      "id": "CLIENT-surge-ios",
+      "name": "Surge 5",
+      "url": "https://apps.apple.com/us/app/surge-5/id1442620678"
+    },
+    {
+      "id": "CLIENT-sing-box-ios",
+      "name": "SFI",
+      "url": "https://sing-box.sagernet.org/clients/apple/"
+    },
+    {
+      "id": "CLIENT-streisand",
+      "name": "Streisand",
+      "url": "https://apps.apple.com/us/app/streisand/id6450534064"
+    },
+    {
+      "id": "CLIENT-potatso",
+      "name": "Potatso",
+      "url": "https://apps.apple.com/us/app/potatso/id1239860606"
+    },
+    {
+      "id": "CLIENT-oneclick",
+      "name": "OneClick",
+      "url": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197"
+    },
+    {
+      "id": "CLIENT-surge-mac",
+      "name": "Surge Mac",
+      "url": "https://nssurge.com/support/mac/release-notes/"
+    },
+    {
+      "id": "CLIENT-sing-box-macos",
+      "name": "SFM",
+      "url": "https://sing-box.sagernet.org/clients/apple/"
+    },
+    {
+      "id": "CLIENT-v2raya",
+      "name": "v2rayA",
+      "url": "https://github.com/v2rayA/v2rayA"
+    },
+    {
+      "id": "CLIENT-sing-box-desktop",
+      "name": "sing-box for Desktop",
+      "url": "https://sing-box.sagernet.org/clients/"
+    },
+    {
+      "id": "CLIENT-openclash",
+      "name": "OpenClash",
+      "url": "https://github.com/vernesong/OpenClash"
+    },
+    {
+      "id": "CLIENT-passwall2",
+      "name": "PassWall2",
+      "url": "https://github.com/Openwrt-Passwall/openwrt-passwall2"
+    },
+    {
+      "id": "CLIENT-nikki",
+      "name": "Nikki",
+      "url": "https://github.com/nikkinikki-org/OpenWrt-nikki"
+    },
+    {
+      "id": "CLIENT-homeproxy",
+      "name": "HomeProxy",
+      "url": "https://github.com/immortalwrt/homeproxy"
+    }
+  ]
+}

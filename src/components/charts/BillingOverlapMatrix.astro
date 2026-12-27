@@ -1,0 +1,61 @@
+---
+import research from '../../data/approved/research-billing.json';
+const u = research.unitCoverage;
+const o = research.overlapMatrix;
+---
+<figure class="chart-card">
+  <h3 class="chart-title">计费方式两两重合矩阵（按品牌数，N = {research.sample.totalBrands}）</h3>
+  <p class="chart-sub">观察日期：{research.observedAt}｜核心发现：同时出现 <code>/年</code> 与 <code>/次</code> 的品牌为 <strong>{research.headlineMetric.displayFraction}（{research.headlineMetric.percentage}%）</strong></p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>计费文字维度</th>
+          <th>含 /月</th>
+          <th>含 /年</th>
+          <th>含 /次</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>含 /月</strong></td>
+          <td class="num cell-diag">{u.monthly.brands} 家</td>
+          <td class="num">{o.monthAndYear} 家</td>
+          <td class="num">{o.monthAndOnce} 家</td>
+        </tr>
+        <tr>
+          <td><strong>含 /年</strong></td>
+          <td class="num">{o.monthAndYear} 家</td>
+          <td class="num cell-diag">{u.yearly.brands} 家</td>
+          <td class="num cell-highlight"><strong>{o.yearAndOnce} 家 ({research.headlineMetric.percentage}%)</strong></td>
+        </tr>
+        <tr>
+          <td><strong>含 /次</strong></td>
+          <td class="num">{o.monthAndOnce} 家</td>
+          <td class="num cell-highlight"><strong>{o.yearAndOnce} 家 ({research.headlineMetric.percentage}%)</strong></td>
+          <td class="num cell-diag">{u.oneTime.brands} 家</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <figcaption class="chart-foot">
+    三者同时出现的品牌数为 {o.allThree} 家。说明：矩阵仅反映 79 家资料价格栏文字重合，不得将 33 家解释为“已核实当前全部在售”。补充关键词“不限时”（{research.supplementKeywords.unlimitedTime.brands} 家 / {research.supplementKeywords.unlimitedTime.rows} 行）与“一次性”（{research.supplementKeywords.oneTimeWord.brands} 家 / {research.supplementKeywords.oneTimeWord.rows} 行）口径独立。
+  </figcaption>
+</figure>
+
+<style>
+  .chart-card {
+    margin: 24px 0;
+    padding: 20px;
+    background: #FFFFFF;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+  }
+  .chart-title { margin: 0 0 4px; font-size: 1.08rem; }
+  .chart-sub { margin: 0 0 12px; font-size: 0.84rem; color: var(--color-ink-muted); }
+  .cell-diag { background: #F1F6F8; font-weight: 700; }
+  .cell-highlight { background: #E9FBBE; color: var(--color-deep-sea); }
+  .chart-foot { font-size: 0.82rem; color: var(--color-ink-muted); }
+</style>

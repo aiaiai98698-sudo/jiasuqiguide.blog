@@ -1,0 +1,67 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import VideoTrafficTool from '../../components/tools/VideoTrafficTool.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '使用场景', href: '/scenes/pc/' },
+  { name: '高清视频', href: '/scenes/video/' },
+];
+
+const faqs = [
+  {
+    question: 'Netflix 建议 4K 需要 15 Mbps 网速，是不是代表看一小时就一定消耗 6.75 GB？',
+    answer: '不是。平台官方建议网速（如 Netflix 帮助中心 306 号文档）包含启动缓冲与抗波动安全余量，不能直接等同于整部影片的平均码率；实际流量受编码格式（AV1/HEVC/H.264）、画面复杂度与自适应码率影响。',
+  },
+  {
+    question: '按 8 Mbps 模拟码率观看 2 小时视频，十进制流量大约是多少？',
+    answer: '按十进制换算公式 8 × 3600 × 2 ÷ 8000 = 7.20 GB（模拟输入估算）。若通过 2 倍率代理节点观看，后台计费流量则会放大至约 14.40 GB。',
+  },
+];
+---
+<TopicLayout
+  title="高清视频需要多少网速与流量？码率换算与流量预算工具｜加速器指南"
+  description="参照流媒体官方网速建议，严格区分推荐网速、实际平均码率与真实计费流量，内置高清视频流量预算工具，并衔接节点倍率与套餐周期核算。"
+  h1="高清视频需要多少网速与流量：推荐速度、码率与预算估算"
+  canonicalPath="/scenes/video/"
+  categoryLabel="使用场景"
+  contentLevel="S 完整专题"
+  evidenceBadge="官方文档口径 + 模拟计算器"
+  answerFirst="高清视频流畅播放看“稳定下行速率与突发缓冲能力”，而月底是否爆流量看“实际平均码率 × 观看时长 × 节点倍率”。参照 Netflix 官方网速建议（节点 306），720p 建议 3 Mbps、1080p 建议 5 Mbps、4K/UHD 建议 15 Mbps，但推荐网速不等同于实际平均码率，切勿混算。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '流量倍率计算器与说明', href: '/traffic/multiplier/' },
+    { title: '收费方式与月度流量选档指南', href: '/billing/' },
+    { title: '计费对比计算器', href: '/tools/billing/' },
+    { title: '流量重置日历', href: '/traffic/reset/' },
+  ]}
+>
+  <h2>一、平台推荐网速与实际流量消耗的区别</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>清晰度档位</th>
+          <th>官方推荐网速参考（以 Netflix 文档 306 为例）</th>
+          <th>影响真实流量的关键变量</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>高清 HD（720p）</td><td class="num">至少 3 Mbps</td><td>编码器（AV1 通常显著低于老旧 H.264 码率）</td></tr>
+        <tr><td>全高清 Full HD（1080p）</td><td class="num">至少 5 Mbps</td><td>高帧率（60fps）、动态场景占比与多声道音轨</td></tr>
+        <tr><td>超高清 Ultra HD（4K）</td><td class="num">至少 15 Mbps</td><td>HDR/Dolby Vision 及平台码率策略（实际范围跨度大）</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>二、交互式视频流量预算工具（模拟输入）</h2>
+  <VideoTrafficTool />
+
+  <h2>三、流媒体用户的套餐选型避坑提示</h2>
+  <ul>
+    <li><strong>别被轻量年付低价迷惑：</strong>例如每月仅 69 GB 的轻量套餐，若你每天观看 2 小时高码率 1080p/4K 视频，不到两周就会撞上上限，须按真实月度峰值选档。</li>
+    <li><strong>叠加节点倍率核对：</strong>在通过代理节点观看高清视频时，务必先查清目标节点是 1 倍、2 倍还是高倍率专线，避免实际看 10 GB 却扣费 20 GB。</li>
+    <li><strong>不承诺解锁能力：</strong>任何品牌资料中关于“解锁某流媒体”的文字均属商家自述，购买前务必结合官方试用验证清晰度与实际可用性。</li>
+  </ul>
+</TopicLayout>

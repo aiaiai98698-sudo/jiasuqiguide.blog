@@ -1,0 +1,92 @@
+---
+import EvidenceStatusBadge from './EvidenceStatusBadge.astro';
+export interface Props {
+  brandId: string;
+  brandName: string;
+  slug: string;
+  operationYear: string;
+  planCount: number;
+  promotionEligible: boolean;
+  description: string;
+  reviewDate: string;
+}
+const { brandId, brandName, slug, operationYear, planCount, promotionEligible, description, reviewDate } = Astro.props;
+---
+<article class="brand-ev-card">
+  <div class="brand-ev-top">
+    <div>
+      <span class="brand-id-tag num">{brandId}</span>
+      <h3 class="brand-ev-name">
+        <a href={`/brands/${slug}/`}>{brandName}</a>
+      </h3>
+    </div>
+    <EvidenceStatusBadge
+      status={promotionEligible ? 'recalculated' : 'non_promo'}
+      text={promotionEligible ? '推广组 · 已核验' : '非推广收录'}
+    />
+  </div>
+  <p class="brand-ev-desc">{description}</p>
+  <dl class="brand-ev-meta">
+    <div><dt>资料载运营年份</dt><dd>{operationYear}</dd></div>
+    <div><dt>收录套餐行</dt><dd class="num">{planCount} 档</dd></div>
+    <div><dt>资料整理日期</dt><dd class="num">{reviewDate}</dd></div>
+    <div><dt>实测状态</dt><dd>未独立实测</dd></div>
+  </dl>
+  <div class="brand-ev-foot">
+    <a href={`/brands/${slug}/`} class="btn btn-outline" style="padding:6px 12px; font-size:0.84rem;">查看完整资料档案 →</a>
+  </div>
+</article>
+
+<style>
+  .brand-ev-card {
+    background: #FFFFFF;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .brand-ev-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .brand-id-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--color-teal-dark);
+    font-weight: 700;
+  }
+  .brand-ev-name {
+    margin: 2px 0 0;
+    font-size: 1.06rem;
+  }
+  .brand-ev-name a {
+    color: var(--color-deep-sea);
+    text-decoration: none;
+  }
+  .brand-ev-name a:hover {
+    text-decoration: underline;
+  }
+  .brand-ev-desc {
+    margin: 0;
+    font-size: 0.88rem;
+    color: var(--color-ink-secondary);
+    line-height: 1.55;
+  }
+  .brand-ev-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 12px;
+    margin: 0;
+    padding-top: 8px;
+    border-top: 1px solid #E9F0F3;
+    font-size: 0.8rem;
+  }
+  .brand-ev-meta dt { color: var(--color-ink-muted); }
+  .brand-ev-meta dd { margin: 0; font-weight: 600; color: var(--color-ink); }
+  .brand-ev-foot { margin-top: auto; padding-top: 4px; }
+</style>

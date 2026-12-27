@@ -1,0 +1,123 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '选购指南', href: '/recommend/' },
+  { name: '退款续费', href: '/renewal/' },
+];
+
+const faqs = [
+  {
+    question: '卸载手机里的加速器 App，自动续费会自动取消吗？',
+    answer: '不会。卸载应用只删除本地软件，不会终止您在 Apple App Store、Google Play、支付宝免密或微信代扣中签署的周期扣款协议，必须前往对应订阅管理页手动取消。',
+  },
+  {
+    question: '为什么本站对很多机场品牌的退款政策标注为“未知”？',
+    answer: '根据证据治理规范，只有查得品牌官方明文公开的退款条件才予以登记；缺失官方条款时一律标未知，绝不用第三方论坛评论代替官方政策，也不承诺一定可退。',
+  },
+];
+---
+<TopicLayout
+  title="加速器退款与自动续费取消指南｜渠道入口、截止时间与政策核对｜加速器指南"
+  description="拆解加速器退款条件、自动续费取消入口、续费原价差异与到期处理方式，明确服务使用截止时间与退款资格的区别，政策缺失一律标未知。"
+  h1="加速器退款与自动续费核对指南"
+  canonicalPath="/renewal/"
+  categoryLabel="选购指南"
+  contentLevel="S 完整专题"
+  evidenceBadge="渠道规则与证据边界"
+  answerFirst="避免非计划续费和退款纠纷的核心，是在付款前就分清“购买渠道、自动续费开关、续费价格与退款资格”四件事。绝大多数虚拟加速服务一旦使用过流量或超过极短时限即难获全额退款；凡未公开明文退款政策的服务商，本站一律标注“未知”，绝不保证用户必然可以退款。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '免费试用前核查清单', href: '/trial/' },
+    { title: '收费方式万字完整指南', href: '/billing/' },
+    { title: '79 家品牌资料库', href: '/brands/' },
+    { title: '计费对比计算器', href: '/tools/billing/' },
+  ]}
+>
+  <h2>一、不同购买渠道的自动续费取消路径核对</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>购买渠道</th>
+          <th>自动续费取消入口</th>
+          <th>关键截止时间提醒</th>
+          <th>退款裁决主体</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Apple App Store 内购</td><td>系统设置 → Apple 账户 → 订阅</td><td>通常须在当前周期结束前至少 24 小时关闭</td><td>由 Apple 官方退款审核流程裁决</td></tr>
+        <tr><td>Google Play 订阅</td><td>Play 商店 → 付款和订阅 → 订阅</td><td>须在下次扣款日前取消</td><td>按 Google Play 政策与开发者规则处理</td></tr>
+        <tr><td>支付宝 / 微信免密代扣</td><td>支付 App 设置 → 支付设置 → 免密支付/自动扣款</td><td>建议在支付 App 端与服务商官网两端同时核查解除</td><td>服务商售后通道及支付争议机制</td></tr>
+        <tr><td>官网单次支付（非代扣）</td><td>无需取消代扣，到期自动停机</td><td>留意到期前是否需备份配置，区分到期日与刷新日</td><td>完全依赖服务商官方明文退款政策</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>二、必须区分的两个时间：使用截止时间 vs 退款资格窗口</h2>
+  <ul>
+    <li><strong>取消自动续费后的使用截止时间：</strong>关闭续订通常只阻止下一周期扣款，已付费的当前周期往往可继续用到到期日（部分免费试用除外，取消后可能立即失效，以平台提示为准）。</li>
+    <li><strong>退款资格窗口：</strong>多数服务商对退款设有严苛的流量上限（如已用流量不得超过 1 GB 或 5%）与时间上限（如 24 小时或 7 天内），且虚拟数字商品、特价促销档或第三方渠道兑换码常被列入“不予退款”清单。</li>
+    <li><strong>续费原价核对：</strong>首月或首年享受过优惠码/新人折让的套餐，自动续费时大概率按标准原价结算，购买时应一并记录标准续费价。</li>
+  </ul>
+
+  <h2>三、试用取消 / 自动续费截止前 24 小时本地日历提醒（.ics 导出）</h2>
+  <section class="card" aria-label="自动续费取消提醒导出工具">
+    <p style="font-size:0.9rem; color:var(--color-ink-secondary); margin-bottom:12px;">
+      输入您的试用结束日或下次自动扣款日期，纯本地生成提前 1 天的 <code>.ics</code> 提醒文件，直接导入 Apple 日历 / Google Calendar，防止遗忘扣款。
+    </p>
+    <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:flex-end;">
+      <label style="display:flex; flex-direction:column; gap:4px; font-size:0.84rem; font-weight:700;">
+        <span>服务或订阅名称</span>
+        <input type="text" id="ren-name" value="加速器免费试用" style="padding:8px 10px; border:1px solid var(--color-border-strong); border-radius:4px;" />
+      </label>
+      <label style="display:flex; flex-direction:column; gap:4px; font-size:0.84rem; font-weight:700;">
+        <span>下次扣款 / 试用到期日期</span>
+        <input type="date" id="ren-date" value="2027-01-03" style="padding:8px 10px; border:1px solid var(--color-border-strong); border-radius:4px;" />
+      </label>
+      <button type="button" class="btn btn-teal" id="ren-ics-btn">导出提前 24 小时提醒 (.ics)</button>
+    </div>
+    <p id="ren-ics-msg" style="font-size:0.84rem; color:var(--color-teal-dark); margin:10px 0 0;"></p>
+  </section>
+
+  <h2>四、下单前留证建议</h2>
+  <p>
+    在首次付款或开启绑卡试用时，建议截屏保留三项信息：结算页总金额与续费提示、官方退款政策原文（如缺失则意识到风险自担）、以及取消订阅入口路径。优先采用小额单月测试验证网络效果，是规避大额退款纠纷最有效的方法。
+  </p>
+
+  <script is:inline>
+    (() => {
+      const btn = document.getElementById('ren-ics-btn');
+      const msg = document.getElementById('ren-ics-msg');
+      btn?.addEventListener('click', () => {
+        const name = (document.getElementById('ren-name')?.value || '加速器订阅').trim();
+        const dtVal = (document.getElementById('ren-date')?.value || '').trim();
+        const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dtVal);
+        if (!m) { if (msg) msg.textContent = '请选择有效的到期或扣款日期。'; return; }
+        const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]) - 1));
+        const ymd = `${d.getUTCFullYear()}${String(d.getUTCMonth() + 1).padStart(2, '0')}${String(d.getUTCDate()).padStart(2, '0')}`;
+        const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
+        const ics = [
+          'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//AccelGuide//Renewal Reminder//ZH',
+          'BEGIN:VEVENT',
+          `UID:accelguide-renewal-${ymd}@jiasuqiguide.blog`,
+          `DTSTAMP:${stamp}`,
+          `DTSTART;VALUE=DATE:${ymd}`,
+          `SUMMARY:【取消续费提醒】${name} 将于明日(${dtVal})到期或自动扣款`,
+          'DESCRIPTION:由加速器指南 (https://jiasuqiguide.blog/renewal/) 本地生成，请前往 App Store/支付宝/微信或官网后台确认是否关闭自动续费。',
+          'END:VEVENT', 'END:VCALENDAR', '',
+        ].join('\r\n');
+        const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'accelguide-renewal-reminder.ics';
+        a.click();
+        URL.revokeObjectURL(url);
+        if (msg) msg.textContent = `已本地生成 ${ymd.slice(0,4)}-${ymd.slice(4,6)}-${ymd.slice(6,8)} 提前 1 天提醒文件，未上传任何信息。`;
+      });
+    })();
+  </script>
+</TopicLayout>

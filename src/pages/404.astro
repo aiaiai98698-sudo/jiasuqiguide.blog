@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="页面未找到（404）｜加速器指南"
+  description="您访问的页面不存在或已移动。请返回加速器指南首页、使用站内搜索或查看 HTML 网站地图。"
+  canonicalPath="/404.html"
+  noindex={true}
+  pagefindIgnore={true}
+  currentPath="/404.html"
+>
+  <div class="container not-found-page">
+    <span class="badge badge-sea num">HTTP 404</span>
+    <h1>您访问的页面未找到</h1>
+    <p>该地址可能已更名、不存在或拼写有误。您可以通过下方核心入口继续浏览：</p>
+    <div class="nf-actions">
+      <a href="/" class="btn btn-primary">返回首页</a>
+      <a href="/tools/needs/" class="btn btn-volt">开始需求自测</a>
+      <a href="/search/" class="btn btn-outline">使用站内搜索</a>
+      <a href="/sitemap/" class="btn btn-outline">查看 HTML 网站地图</a>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .not-found-page {
+    padding-block: 72px 96px;
+    max-width: 680px;
+  }
+  .nf-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+  }
+</style>

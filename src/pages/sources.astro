@@ -1,0 +1,59 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '资料来源', href: '/sources/' },
+];
+---
+<TopicLayout
+  title="资料来源与参考文档清单｜加速器指南"
+  description="公开加速器指南采用的原始资料汇编、客户端与技术知识库、官方帮助文档参考入口与资料冲突优先原则。"
+  h1="资料来源、参考文档与冲突优先原则"
+  canonicalPath="/sources/"
+  categoryLabel="研究"
+  contentLevel="A 治理说明"
+  evidenceBadge="可追溯来源清单"
+  answerFirst="本站数据采用“单一真实数据源”模式：79 家品牌与 560 条套餐来自 2026-12-27 原始资料汇编；28 份客户端档案来自代理客户端知识库 V2.0；视频会议、高清视频与计费重置规则另对照相关官方帮助文档与公开技术资料核对。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '研究方法与证据规范', href: '/methodology/' },
+    { title: '79 家品牌资料库', href: '/brands/' },
+    { title: '客户端选择专题', href: '/clients/' },
+    { title: '原创研究中心', href: '/research/' },
+  ]}
+>
+  <h2>一、主要结构化内部资料源</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>资料类别</th>
+          <th>版本/日期</th>
+          <th>规模</th>
+          <th>核验状态与使用边界</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>79 家机场品牌与套餐汇编</td><td class="num">2026-12-27</td><td>79 家品牌 / 560 行套餐</td><td>资料摘录待结算页核验；34 家推广与 45 家非推广严格隔离</td></tr>
+        <tr><td>通用机场代理客户端知识库</td><td class="num">V2.0 (2026-12-09)</td><td>28 份独立客户端档案</td><td>入口已查阅；软件费用与节点服务严格区分</td></tr>
+        <tr><td>软件工具、AI 创作与免费资源知识库</td><td class="num">V1.0 (2026-12)</td><td>多领域场景与工具资料</td><td>仅围绕独立网络加速与传输用户任务按需融合</td></tr>
+        <tr><td>域名、品牌与栏目命名词库</td><td class="num">2026-12-27</td><td>13 类 / 208 个中英对照词条</td><td>用于中英术语检索、易混词口径自检与多站差异化分工，不作域名可用性或排名承诺</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>二、研究阶段参考的公开官方文档与行业页面</h2>
+  <ul>
+    <li>Zoom 官方视频会议带宽文档：<a href="https://support.zoom.com/hc/zh/article?id=zm_kb&sysparm_article=KB0083105" target="_blank" rel="noopener noreferrer">Zoom 帮助中心 KB0083105</a></li>
+    <li>Netflix 官方网速建议说明：<a href="https://help.netflix.com/zh-cn/node/306" target="_blank" rel="noopener noreferrer">Netflix 帮助中心 Node 306</a></li>
+    <li>Google 搜索中心官方规范：<a href="https://developers.google.com/search/docs/appearance/site-names?hl=zh-CN" target="_blank" rel="noopener noreferrer">网站名称（Site Names）</a> 与 <a href="https://developers.google.com/search/docs/ranking/ranking-systems-guide?hl=zh-cn" target="_blank" rel="noopener noreferrer">排名系统指南（含完全匹配网域说明）</a></li>
+    <li>合法开源/公共网络测速参考：<a href="https://speed.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare Speed Test</a> 与 <a href="https://fast.com/" target="_blank" rel="noopener noreferrer">FAST.com</a></li>
+    <li>计时暂停与流量重置公开研究参考页面：主流计时加速器帮助文档与重置日历技术说明（均以各服务商最新实时条款为准）。</li>
+  </ul>
+
+  <h2>三、资料冲突处理顺序</h2>
+  <p>
+    当多份资料存在冲突时，本站严格按“最新明确用户授权与项目身份 → 最新 79 家原始资料 → 实时官方结算与帮助文档 → 专业技术文档 → 授权知识库 → 历史资料”顺序采信，并保留时间依据，绝不静默删改历史记录。
+  </p>
+</TopicLayout>

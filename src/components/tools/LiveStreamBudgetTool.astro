@@ -1,0 +1,87 @@
+---
+// Embedded Auxiliary Tool #5: Live Stream Upload Budget Estimator
+---
+<section class="tool-widget" id="live-budget-tool" aria-label="直播推流上行预算工具">
+  <div class="tool-widget-head">
+    <h3>直播推流上行带宽预算器</h3>
+    <span class="badge badge-aqua">模拟输入示例 · 含冗余余量</span>
+  </div>
+  <p class="tool-widget-desc">
+    输入计划推流的视频码率与音频码率（kbps），以及抗波动安全余量倍数（建议 1.35×–1.5×），计算持续上行带宽门槛与每小时上行流量。
+  </p>
+
+  <form class="tool-form" id="lb-form" novalidate>
+    <div class="tool-grid">
+      <label>
+        <span>视频码率（kbps，默认示例 6000）</span>
+        <input type="number" id="lb-video" value="6000" min="0" step="200" />
+      </label>
+      <label>
+        <span>音频码率（kbps，默认示例 160）</span>
+        <input type="number" id="lb-audio" value="160" min="0" step="32" />
+      </label>
+      <label>
+        <span>稳定余量倍数（建议 1.35–1.50）</span>
+        <input type="number" id="lb-headroom" value="1.5" min="1" max="3" step="0.05" />
+      </label>
+    </div>
+    <div class="tool-actions">
+      <button type="submit" class="btn btn-primary">计算推流上行需求</button>
+      <button type="button" class="btn btn-outline" id="lb-reset">重置示例</button>
+    </div>
+  </form>
+
+  <div class="tool-output" id="lb-output" aria-live="polite">
+    <p><strong>默认模拟示例（6000 + 160 kbps，1.5× 余量）：</strong>总码率 <span class="num">6.16 Mbps</span>，建议稳定持续上行带宽 ≥ <strong class="num">9.24 Mbps</strong>，每小时上行流量约 <strong class="num">2.77 GB</strong>。</p>
+  </div>
+
+  <noscript>
+    <div class="callout" style="margin-top:12px;">
+      <strong>无 JavaScript 公式：</strong>建议持续上行(Mbps) = (视频 kbps + 音频 kbps) ÷ 1000 × 余量倍数；每小时上行(GB) = 总码率(Mbps) × 3600 ÷ 8000。
+    </div>
+  </noscript>
+</section>
+
+<script is:inline>
+  (() => {
+    const form = document.getElementById('lb-form');
+    const out = document.getElementById('lb-output');
+    const resetBtn = document.getElementById('lb-reset');
+    if (!form || !out) return;
+
+    function calc() {
+      const v = parseFloat(document.getElementById('lb-video').value);
+      const a = parseFloat(document.getElementById('lb-audio').value);
+      const h = parseFloat(document.getElementById('lb-headroom').value);
+      if (!Number.isFinite(v) || !Number.isFinite(a) || !Number.isFinite(h) || v < 0 || a < 0 || h < 1) {
+        out.innerHTML = '<p class="badge badge-danger">输入无效：码率须为非负数，安全余量倍数须 ≥ 1。</p>';
+        return;
+      }
+      const totalMbps = (v + a) / 1000;
+      const reqMbps = totalMbps * h;
+      const hourlyGB = (totalMbps * 3600) / 8000;
+      out.innerHTML = `<p><strong>模拟估算结果：</strong>总推流码率 <span class="num">${totalMbps.toFixed(2)} Mbps</span>，按 ${h.toFixed(2)}× 余量建议持续上行 ≥ <strong class="num">${reqMbps.toFixed(2)} Mbps</strong>，单小时上行消耗约 <strong class="num">${hourlyGB.toFixed(2)} GB</strong>。</p><p class="tool-note">提醒：测速峰值不等于持续上行能力；开播前应结合目标平台官方推荐上限与晚高峰抖动实测核对。</p>`;
+    }
+
+    form.addEventListener('submit', (e) => { e.preventDefault(); calc(); });
+    resetBtn?.addEventListener('click', () => {
+      document.getElementById('lb-video').value = '6000';
+      document.getElementById('lb-audio').value = '160';
+      document.getElementById('lb-headroom').value = '1.5';
+      calc();
+    });
+  })();
+</script>
+
+<style>
+  .tool-widget { margin: 24px 0; padding: 22px; background: #FFFFFF; border: 1px solid var(--color-border-strong); border-top: 4px solid var(--color-teal); border-radius: var(--radius-md); }
+  .tool-widget-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  .tool-widget-head h3 { margin: 0; font-size: 1.12rem; }
+  .tool-widget-desc { font-size: 0.9rem; color: var(--color-ink-secondary); margin-bottom: 14px; }
+  .tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .tool-form label { display: flex; flex-direction: column; gap: 5px; font-size: 0.85rem; font-weight: 600; color: var(--color-deep-sea); }
+  .tool-form input { padding: 9px 10px; border: 1px solid var(--color-border-strong); border-radius: 4px; font-size: 0.94rem; font-family: inherit; background: var(--color-warm-white); }
+  .tool-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+  .tool-output { padding: 14px 16px; background: var(--color-surface-muted); border-radius: 6px; border: 1px solid var(--color-border); font-size: 0.92rem; }
+  .tool-note { font-size: 0.84rem; color: var(--color-ink-muted); margin: 8px 0 0; }
+</style>

@@ -1,0 +1,143 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BrandEvidenceCard from '../../components/charts/BrandEvidenceCard.astro';
+import brands from '../../data/approved/brands.json';
+
+const promoBrands = brands.filter((b) => b.promotionEligible);
+const nonPromoBrands = brands.filter((b) => !b.promotionEligible);
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '79家品牌资料库', href: '/brands/' },
+];
+---
+<BaseLayout
+  title="79家机场品牌资料数据库｜推广34家与非推广45家完整档案｜加速器指南"
+  description="收录 79 家机场品牌资料档案（推广资料组 JC-001 至 JC-034 共 34 家；非推广资料收录组 JC-035 至 JC-079 共 45 家），保留原始资料顺序，严格隔离商业推广与客观数据。"
+  canonicalPath="/brands/"
+  pageType="CollectionPage"
+  breadcrumbs={breadcrumbs}
+  currentPath="/brands/"
+>
+  <div class="container brands-page" data-pagefind-filter="分类:品牌资料">
+    <nav class="breadcrumb" aria-label="面包屑导航" data-pagefind-ignore="all">
+      <a href="/">首页</a><span>/</span><span aria-current="page">79 家品牌资料库</span>
+    </nav>
+
+    <header class="page-head">
+      <h1>79 家机场品牌资料数据库</h1>
+      <p class="lead">
+        本库严格依据 2026-12-27 原始汇编导入全部 <strong>{brands.length}</strong> 家品牌与 560 行原始套餐记录。前 <strong>{promoBrands.length}</strong> 家（JC-001 至 JC-034）按推广资料原顺序排列（已由站长人工确认有效，外链均带佣金披露与 <code>nofollow sponsored</code>）；后 <strong>{nonPromoBrands.length}</strong> 家（JC-035 至 JC-079）为非推广资料收录，<strong>零推广链接、零邀请码、零购买引导按钮</strong>。
+      </p>
+      <div class="callout">
+        <strong>排序与公平声明：</strong>本目录顺序仅为原始资料编号顺序，<strong>不等于客观网络质量评分或价格最低排序</strong>。需要按计费模型与实际首付筛选，请使用 <a href="/plans/">560 条套餐价格库</a> 或 <a href="/tools/billing/">计费对比工具</a>。
+      </div>
+    </header>
+
+    <div class="filter-bar card" data-pagefind-ignore="all">
+      <label class="filter-search">
+        <span>按品牌名称、别名或 JC 编号快速筛选</span>
+        <input type="search" id="brand-filter-input" placeholder="如：光速云、JC-001、魔戒、JustMySocks..." />
+      </label>
+      <div class="filter-pills">
+        <button type="button" class="pill active" data-group="all">全部（79 家）</button>
+        <button type="button" class="pill" data-group="promo">推广资料组（34 家）</button>
+        <button type="button" class="pill" data-group="non-promo">非推广收录组（45 家）</button>
+      </div>
+    </div>
+
+    <section class="brand-section" data-section="promo">
+      <h2>第一部分：推广资料组（JC-001 至 JC-034，共 {promoBrands.length} 家）</h2>
+      <p class="section-desc">
+        按固定资料顺序排列，首位为重点评测品牌 <a href="/brands/guangsuyun/">光速云（JC-001）</a>。本组 34 家推广链接与资料已由站长于 2026-12-27 人工核验，外链均遵循佣金披露与 <code>rel="nofollow sponsored noopener"</code> 规范。
+      </p>
+      <div class="brands-grid">
+        {promoBrands.map((b) => (
+          <div class="brand-item-wrap" data-group="promo" data-search={`${b.brandId} ${b.originalName} ${b.aliases.join(' ')} ${b.slug}`.toLowerCase()}>
+            <BrandEvidenceCard
+              brandId={b.brandId}
+              brandName={b.originalName}
+              slug={b.slug}
+              operationYear={b.operationYear}
+              planCount={b.planCount}
+              promotionEligible={b.promotionEligible}
+              description={b.description}
+              reviewDate={b.reviewDate}
+            />
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="brand-section" data-section="non-promo">
+      <h2>第二部分：非推广资料收录组（JC-035 至 JC-079，共 {nonPromoBrands.length} 家）</h2>
+      <p class="section-desc">
+        本组 45 家品牌严格执行 <code>promotionEligible=false</code>、<code>affiliateEnabled=false</code>、<code>commercialPlacement=false</code>，仅保留客观计费与事实资料，不含任何推广链接、优惠码或购买引导。
+      </p>
+      <div class="brands-grid">
+        {nonPromoBrands.map((b) => (
+          <div class="brand-item-wrap" data-group="non-promo" data-search={`${b.brandId} ${b.originalName} ${b.aliases.join(' ')} ${b.slug}`.toLowerCase()}>
+            <BrandEvidenceCard
+              brandId={b.brandId}
+              brandName={b.originalName}
+              slug={b.slug}
+              operationYear={b.operationYear}
+              planCount={b.planCount}
+              promotionEligible={b.promotionEligible}
+              description={b.description}
+              reviewDate={b.reviewDate}
+            />
+          </div>
+        ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const input = document.getElementById('brand-filter-input');
+    const pills = document.querySelectorAll('.pill');
+    const wraps = document.querySelectorAll('.brand-item-wrap');
+    const sections = document.querySelectorAll('.brand-section');
+    let group = 'all';
+
+    function apply() {
+      const q = (input.value || '').trim().toLowerCase();
+      wraps.forEach((w) => {
+        const g = w.getAttribute('data-group');
+        const txt = w.getAttribute('data-search') || '';
+        const show = (group === 'all' || group === g) && (!q || txt.includes(q));
+        w.style.display = show ? '' : 'none';
+      });
+      sections.forEach((sec) => {
+        const sg = sec.getAttribute('data-section');
+        sec.style.display = group === 'all' || group === sg ? '' : 'none';
+      });
+    }
+
+    input?.addEventListener('input', apply);
+    pills.forEach((p) => {
+      p.addEventListener('click', () => {
+        group = p.getAttribute('data-group') || 'all';
+        pills.forEach((x) => x.classList.toggle('active', x === p));
+        apply();
+      });
+    });
+  })();
+</script>
+
+<style>
+  .brands-page { padding-block: var(--space-8) var(--space-16); }
+  .lead { max-width: 76ch; color: var(--color-ink-secondary); }
+  .filter-bar { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-block: 20px 28px; }
+  .filter-search { flex: 1; min-width: 240px; display: flex; flex-direction: column; gap: 6px; font-size: 0.85rem; font-weight: 700; color: var(--color-deep-sea); }
+  .filter-search input { padding: 9px 12px; border: 1px solid var(--color-border-strong); border-radius: 4px; font-size: 0.94rem; background: var(--color-warm-white); font-family: inherit; }
+  .filter-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+  .pill { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--color-border-strong); background: #FFFFFF; color: var(--color-deep-sea); font-size: 0.86rem; font-weight: 700; cursor: pointer; }
+  .pill.active { background: var(--color-deep-sea); color: #FFFFFF; border-color: var(--color-deep-sea); }
+  .section-desc { color: var(--color-ink-secondary); font-size: 0.94rem; margin-bottom: 16px; }
+  .brands-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 36px; }
+  @media (max-width: 960px) { .brands-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 620px) { .brands-grid { grid-template-columns: 1fr; } }
+</style>

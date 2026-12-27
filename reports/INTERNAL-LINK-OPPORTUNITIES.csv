@@ -1,0 +1,5 @@
+sourceURL,targetURL,anchorText,status,reason
+"/gaming/","/clients/windows/","Windows 客户端与 TUN 权限门槛","CANDIDATE","PC 游戏用户常同步核对桌面客户端权限"
+"/scenes/mobile/","/clients/android/","Android 客户端防后台强杀指南","CANDIDATE","手游卡顿与安卓后台策略直接关联"
+"/scenes/console/","/clients/openwrt/","OpenWrt 软路由硬件成本专题","CANDIDATE","主机联机路由方案直接衔接 OpenWrt 硬件核查"
+"/brands/guangsuyun/","/clients/ios/","iOS 付费客户端额外软件预算","CANDIDATE","苹果用户选光速云时需计入客户端买断成本"

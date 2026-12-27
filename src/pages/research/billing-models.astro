@@ -1,0 +1,103 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import BillingCoverageChart from '../../components/charts/BillingCoverageChart.astro';
+import BillingOverlapMatrix from '../../components/charts/BillingOverlapMatrix.astro';
+import research from '../../data/approved/research-billing.json';
+import { BILLING_RESEARCH_DEEP_SECTIONS } from '../../content/research/billing-models-deep';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '原创研究中心', href: '/research/' },
+  { name: '计费方式调查', href: '/research/billing-models/' },
+];
+
+const datasetSchema = {
+  '@type': 'Dataset',
+  name: research.title,
+  description: research.method,
+  dateModified: research.observedAt,
+  creator: { '@id': 'https://jiasuqiguide.blog/#organization' },
+};
+---
+<TopicLayout
+  title="79家机场品牌套餐计费方式与购买周期资料研究（33/79深度复算报告）｜加速器指南"
+  description="基于 79 家机场品牌 560 行原始套餐价格表的深度可复算研究：覆盖 /月（71家/345行）、/年（55家/126行）、/次（42家/136行），深度解析 33/79（41.77%）年付+按次并行现象与研究局限。"
+  h1="原创研究一：79 家机场品牌套餐计费方式与购买周期资料研究"
+  canonicalPath="/research/billing-models/"
+  ogImagePath="/brand/og/og-research-33-79.png"
+  categoryLabel="研究"
+  contentLevel="S 深度原创研究"
+  evidenceBadge="已复算研究（N=79 / 560行）"
+  answerFirst={`截至 ${research.observedAt} 的 79 家资料汇编（560 行原始价格记录）复算显示：价格栏出现 /月 的品牌有 71 家（345 行），出现 /年 有 55 家（126 行），出现 /次 有 42 家（136 行）；同一品牌价格栏同时出现 /年 与 /次 的为 33 / 79 家（41.77%）。该指标严格属于资料文字命中统计，不得解释为已核实全部在售的品牌数量。`}
+  breadcrumbs={breadcrumbs}
+  pageType="Dataset"
+  extraSchemas={[datasetSchema]}
+  relatedLinks={[
+    { title: '收费方式万字超级旗舰指南', href: '/billing/' },
+    { title: '原创研究二：有效使用成本模型', href: '/research/active-day-cost/' },
+    { title: '真实月付套餐数据筛选页', href: '/plans/monthly/' },
+    { title: '一次性流量包汇总页', href: '/plans/one-time/' },
+    { title: '79 家品牌完整资料库', href: '/brands/' },
+  ]}
+>
+  {BILLING_RESEARCH_DEEP_SECTIONS.map((sec) => (
+    <section id={sec.id}>
+      <h2>{sec.heading}</h2>
+      {sec.paragraphs.map((p) => (
+        <p>{p}</p>
+      ))}
+      {sec.id === 'res-key-findings' && (
+        <>
+          <BillingCoverageChart />
+          <BillingOverlapMatrix />
+        </>
+      )}
+    </section>
+  ))}
+
+  <section id="res-supplement">
+    <h2>五、补充关键词独立统计与 33 家命中编号清单</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>补充检索关键词</th>
+            <th>检索范围</th>
+            <th>命中品牌数（分母 79）</th>
+            <th>品牌占比</th>
+            <th>命中原始行数（分母 560）</th>
+            <th>口径提示</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>不限时</strong></td>
+            <td>全套餐行文本</td>
+            <td class="num">{research.supplementKeywords.unlimitedTime.brands} 家</td>
+            <td class="num">{research.supplementKeywords.unlimitedTime.brandPct}%</td>
+            <td class="num">{research.supplementKeywords.unlimitedTime.rows} 行</td>
+            <td>受长期运营边界制约，不等于永续合同担保</td>
+          </tr>
+          <tr>
+            <td><strong>一次性</strong></td>
+            <td>全套餐行文本</td>
+            <td class="num">{research.supplementKeywords.oneTimeWord.brands} 家</td>
+            <td class="num">{research.supplementKeywords.oneTimeWord.brandPct}%</td>
+            <td class="num">{research.supplementKeywords.oneTimeWord.rows} 行</td>
+            <td>两项统计样本交集不同，严禁直接画等号</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>同时出现 <code>/年</code> 与 <code>/次</code> 的 33 家品牌编号（按原始档案顺序）：</strong></p>
+    <p class="num" style="line-height:1.9;">{research.headlineMetric.matchedBrandIds.join('、')}</p>
+
+    <div class="callout" style="margin-top:18px;">
+      <strong>开放复算数据下载（欢迎媒体与研究者下载验证并注明出处）：</strong>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px;">
+        <a href="/data/billing-study-33-79.csv" download="accelguide-billing-study-33-79.csv" class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;">下载 79 家复算明细 CSV</a>
+        <a href="/data/billing-study-33-79.json" download="accelguide-billing-study-33-79.json" class="btn btn-outline" style="padding:7px 14px; font-size:0.86rem;">下载结构化研究汇总 JSON</a>
+      </div>
+    </div>
+  </section>
+</TopicLayout>

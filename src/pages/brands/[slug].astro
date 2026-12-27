@@ -1,0 +1,141 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import PlanCostBreakdown from '../../components/charts/PlanCostBreakdown.astro';
+import HistoricalPriceChart from '../../components/charts/HistoricalPriceChart.astro';
+import { SITE_CONFIG } from '../../config/site';
+import brands from '../../data/approved/brands.json';
+import plans from '../../data/approved/plans.json';
+
+export function getStaticPaths() {
+  return brands
+    .filter((b) => b.slug !== 'guangsuyun')
+    .map((brand) => ({
+      params: { slug: brand.slug },
+      props: { brand },
+    }));
+}
+
+const { brand } = Astro.props;
+const brandPlans = plans.filter((p) => p.brandId === brand.brandId);
+const primaryModel = brand.billingModels[0] || 'MONTHLY';
+const peerBrands = brands
+  .filter((b) => b.brandId !== brand.brandId && b.billingModels.includes(primaryModel))
+  .slice(0, 4);
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '79家品牌资料库', href: '/brands/' },
+  { name: `${brand.originalName}（${brand.brandId}）`, href: `/brands/${brand.slug}/` },
+];
+---
+<TopicLayout
+  title={`${brand.originalName}（${brand.brandId}）资料档案与套餐核对｜加速器指南`}
+  description={`查看 ${brand.originalName}（${brand.brandId}）的 ${brandPlans.length} 档原始套餐价格、实际首付、周期属性、设备条件与证据边界。${brand.promotionEligible ? '属推广资料组（链接未核验禁用）。' : '属非推广资料收录组，零推广链接与购买引导。'}`}
+  h1={`${brand.originalName}（${brand.brandId}）品牌资料与套餐档案`}
+  canonicalPath={`/brands/${brand.slug}/`}
+  categoryLabel="品牌资料"
+  contentLevel="A 品牌资料档案"
+  evidenceBadge={brand.promotionEligible ? '推广资料组·已核验' : '非推广资料收录'}
+  reviewDate={brand.reviewDate}
+  answerFirst={`${brand.originalName}（编号 ${brand.brandId}）资料记载运营年份为 ${brand.operationYear}，当前收录 ${brandPlans.length} 档原始套餐记录。${brand.description} 全部价格与线路说明均源自 2026-12-27 资料汇编，未经本站独立网络实测与实时结算页复核。`}
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '返回 79 家品牌资料库', href: '/brands/' },
+    { title: '560 条套餐价格总库', href: '/plans/' },
+    { title: '计费对比计算器', href: '/tools/billing/' },
+    { title: '79 家品牌计费方式研究（33/79）', href: '/research/billing-models/' },
+  ]}
+>
+  {brand.promotionEligible ? (
+    SITE_CONFIG.affiliateEnabled && (
+      <section class="callout" data-commercial-block="true" aria-label="推广披露与官方注册入口">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+          <div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="badge badge-sea">商业推广（顺序 #{brand.promotionOrder}）</span>
+              <span class="badge badge-pass">已核验 · {brand.reviewDate}</span>
+              {brand.couponRaw && <span class="badge badge-aqua">优惠码：{brand.couponRaw}</span>}
+            </div>
+            <p style="margin:0; font-size:0.88rem; color:var(--color-deep-sea);">
+              {SITE_CONFIG.disclosureText} 商业顺序不代表客观网络实测排名，最终价格以结算页为准。
+            </p>
+          </div>
+          {brand.affiliateURLRaw && (
+            <a
+              href={brand.affiliateURLRaw}
+              target="_blank"
+              rel="nofollow sponsored noopener"
+              class="btn btn-primary"
+            >
+              前往 {brand.originalName} 注册 →
+            </a>
+          )}
+        </div>
+      </section>
+    )
+  ) : (
+    <section class="callout">
+      <strong>商业边界与收录属性：</strong>
+      <span>
+        本品牌归属 45 家<strong>非推广资料收录组</strong>（<code>promotionEligible=false</code>、<code>affiliateEnabled=false</code>、<code>commercialPlacement=false</code>）。本页严禁投放任何推广链接、邀请码、佣金追踪或购买引导按钮，仅供客观计费与资料检索参考。
+      </span>
+    </section>
+  )}
+
+  <h2>一、基础档案与核查摘要</h2>
+  <div class="table-wrap">
+    <table>
+      <tbody>
+        <tr><th>品牌编号</th><td class="num">{brand.brandId}</td><th>资料标识</th><td><code>{brand.slug}</code></td></tr>
+        <tr><th>品牌名称</th><td>{brand.originalName}</td><th>资料载运营年份</th><td>{brand.operationYear}</td></tr>
+        <tr><th>收录分组</th><td>{brand.promotionEligible ? `推广资料组（顺序 #${brand.promotionOrder}）` : '非推广资料收录组（无商业入口）'}</td><th>收录套餐数</th><td class="num">{brandPlans.length} 档</td></tr>
+        <tr><th>资料整理日期</th><td class="num">{brand.reviewDate}</td><th>独立实测状态</th><td>{brand.testEvidence}</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>二、原始套餐价格与周期拆分</h2>
+  <PlanCostBreakdown
+    brandName={`${brand.originalName}（${brand.brandId}）`}
+    plans={brandPlans.map((p) => ({
+      planName: p.originalPlanName,
+      priceText: p.sourcePriceText,
+      trafficText: p.sourceTrafficText,
+      initialPayment: p.initialPayment,
+      effectiveMonthlyCost: p.effectiveMonthlyCost,
+      billingPeriod: p.billingPeriod,
+      resetType: p.resetType,
+    }))}
+  />
+
+  <h2>三、流量规则、设备限制与客户端条件</h2>
+  <ul>
+    <li><strong>流量与重置规则：</strong>{brand.trafficRules}</li>
+    <li><strong>设备与并发约束：</strong>{brand.deviceLimits}</li>
+    <li><strong>客户端与使用条件摘要：</strong>{brand.clientConditions}</li>
+    <li><strong>服务范围边界：</strong>{brand.serviceScope}</li>
+  </ul>
+
+  <h2>四、退款、续费与证据缺口说明</h2>
+  <ul>
+    <li><strong>退款政策：</strong>{brand.refundPolicy}</li>
+    <li><strong>续费政策：</strong>{brand.renewalPolicy}</li>
+    <li><strong>风险提示：</strong>{brand.riskStatus}</li>
+  </ul>
+
+  <HistoricalPriceChart brandName={`${brand.originalName}（${brand.brandId}）`} snapshotDate={brand.reviewDate} planCount={brandPlans.length} />
+
+  {peerBrands.length > 0 && (
+    <section aria-label="同计费结构客观对照品牌">
+      <h2>五、同计费结构客观对照品牌档案</h2>
+      <p>以下按相同计费模型客观匹配 4 家站内资料档案供横向核对价格与周期（不构成速度排名，非推广组零商业引导）：</p>
+      <ul>
+        {peerBrands.map((pb) => (
+          <li>
+            <a href={`/brands/${pb.slug}/`}><strong>{pb.originalName}（{pb.brandId}）</strong></a> — 收录 {pb.planCount} 档（{pb.promotionEligible ? '推广资料组·待核验' : '非推广资料收录'}）
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+</TopicLayout>

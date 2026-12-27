@@ -1,0 +1,55 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import PersonalExperienceComparison from '../../components/charts/PersonalExperienceComparison.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '原创研究中心', href: '/research/' },
+  { name: '体验前后对照方法', href: '/research/experience-method/' },
+];
+---
+<TopicLayout
+  title="个人网络加速体验前后对照研究方法｜同条件记录与防误判口径｜加速器指南"
+  description="公开 22 项个人网络体验记录字段、延迟/抖动/丢包变化公式与条件一致性校验规则：保留变差负值、丢包用百分点表述，禁止将个人主观记录冒充独立实测。"
+  h1="原创研究三：个人可重复记录的体验前后对照研究方法"
+  canonicalPath="/research/experience-method/"
+  categoryLabel="研究"
+  contentLevel="S+ 原创方法论"
+  evidenceBadge="公开研究规范"
+  answerFirst="判断一款加速器“到底有没有用”，核心不在商家宣传图，而在同一设备、同一接入网络、同一测试目标与相近时段下的使用前后对照。本研究规定：延迟、抖动与丢包变化按“基线减使用后”计算并保留负值（不隐藏变差结果）；丢包变化优先用“个百分点”表达；条件不一致时强制禁止做出因果改善结论。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '打开本地体验记录工具', href: '/tools/experience/' },
+    { title: '网络测速与条件记录表', href: '/quality/speed/' },
+    { title: '延迟高排查与判断树', href: '/quality/latency/' },
+    { title: '晚高峰分时段体验记录', href: '/quality/peak/' },
+  ]}
+>
+  <h2>一、22 项标准记录字段定义</h2>
+  <p>
+    为保证每次记录都可复核且能识别环境变量干扰，本站体验对照模型要求每条样本包含以下标准化结构（对应本地工具的 CSV/JSON 导出字段）：
+  </p>
+  <p>
+    <code>sampleId</code>（样本编号）、<code>timestamp</code>（记录时间）、<code>timezone</code>（本地时区）、<code>scenario</code>（使用场景）、<code>target</code>（测试目标）、<code>device</code>（设备型号）、<code>operatingSystem</code>（操作系统）、<code>networkType</code>（有线/Wi-Fi/蜂窝）、<code>ispOptional</code>（可选运营商）、<code>locationOptional</code>（可选地区）、<code>serviceMode</code>（使用前/使用后）、<code>measurementMethod</code>（测量工具与口径）、<code>latency</code>（延迟 ms）、<code>jitter</code>（抖动 ms）、<code>packetLoss</code>（丢包率 %）、<code>downloadRate</code>（下载 Mbps）、<code>uploadRate</code>（上传 Mbps）、<code>attempts</code>（尝试次数）、<code>successes</code>（成功次数）、<code>failures</code>（失败次数）、<code>subjectiveExperience</code>（主观现象）与 <code>limitations</code>（当次限制说明）。
+  </p>
+
+  <h2>二、指标变化与反粉饰计算规则</h2>
+  <ul>
+    <li><strong>越小越好的指标（延迟、抖动、丢包率）：</strong>变化值 = 基线值 − 使用后值。正值表示改善，负值表示变差，<strong>严禁隐藏或截断负值</strong>。</li>
+    <li><strong>越大越好的指标（下载速率、上传速率）：</strong>变化值 = 使用后值 − 基线值。</li>
+    <li><strong>相对变化率边界：</strong>仅当基线值大于 0 时计算相对变化百分比；若基线值为 0，严格显示“不可计算”。</li>
+    <li><strong>丢包率优先使用“个百分点”：</strong>例如基线丢包率 3% 降至 1%，应表述为“下降 2 个百分点”，避免与“相对下降 66.7%”产生语义混淆。</li>
+    <li><strong>条件一致性硬约束：</strong>若使用前为 Wi-Fi 而使用后切换至 5G，或更换了游戏区服/设备，则系统自动标记条件不一致并禁止生成因果结论。</li>
+  </ul>
+
+  <h2>三、对照结果展示规范示例</h2>
+  <PersonalExperienceComparison />
+
+  <h2>四、样本量与伦理边界</h2>
+  <ul>
+    <li><strong>样本不足提示：</strong>单次或少于 3 组的记录仅能说明当次现象，不足以推导长期稳定性或晚高峰表现。</li>
+    <li><strong>跨目标不合成榜单：</strong>面向不同游戏区服或不同流媒体测试目标的记录不可加权合并为单一评分排行。</li>
+    <li><strong>禁止未授权探测：</strong>本网站仅接受用户主动输入或授权自有环境的测量结果，不向外部未授权目标发起自动化扫描或探测请求。</li>
+    <li><strong>隐私保护：</strong>体验记录工具默认纯前端运行，不上传服务器，并自动拦截订阅地址、Token 与密码等敏感凭据。</li>
+  </ul>
+</TopicLayout>

@@ -1,0 +1,44 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '使用场景', href: '/scenes/pc/' },
+  { name: '手机游戏', href: '/scenes/mobile/' },
+];
+---
+<TopicLayout
+  title="手机游戏卡顿与手游加速器排查指南｜Wi-Fi/5G 切换、后台限制与同条件对照｜加速器指南"
+  description="研究手游卡顿与手游加速器的适用边界：区分无线信道干扰、蜂窝信号切换、系统后台省电强杀、VPN 权限授权与跨区服网络路径，提供同一时段对照方法。"
+  h1="手机游戏卡顿怎么查：无线、蜂窝与手游加速器边界"
+  canonicalPath="/scenes/mobile/"
+  categoryLabel="使用场景"
+  contentLevel="S 完整专题"
+  evidenceBadge="移动网络排查规范"
+  answerFirst="手机游戏突然跳红延迟（460ms）绝大多数发生在 Wi-Fi 与 4G/5G 自动切换、2.4GHz 蓝牙/微波干扰或系统省电策略限制后台进程时。购买手游加速器前，请先在同一时段分别用 5GHz Wi-Fi 与稳定 5G 蜂窝做对照，排除本地无线与手机发热降频，再评估是否需要付费。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '客户端选择与移动平台授权说明', href: '/clients/' },
+    { title: '使用前后体验记录工具', href: '/tools/experience/' },
+    { title: '游戏加速器计时与包月对照', href: '/gaming/' },
+    { title: '网络抖动怎么看', href: '/quality/jitter/' },
+  ]}
+>
+  <h2>一、手机端特有的四类非线路卡顿诱因</h2>
+  <ul>
+    <li><strong>Wi-Fi 与移动数据智能切换：</strong>当房间角落 Wi-Fi 信号变弱时，系统自动切换至蜂窝网络会直接造成长达数秒的连接重置与断线重连。</li>
+    <li><strong>2.4GHz 频段与蓝牙耳机干扰：</strong>在拥挤的公寓环境中，2.4GHz Wi-Fi 极易受邻居家路由器及蓝牙外设干扰，优先切换至 5GHz Wi-Fi 频段。</li>
+    <li><strong>系统后台省电与 VPN 权限约束：</strong>Android 与 iOS 均通过系统 VPN 接口接管加速流量；若电池优化在后台强杀加速应用，会导致游戏瞬间断流。需在系统设置中将对应应用设为“不受电池优化限制”，同时注意系统同一时间通常只允许启用一个 VPN 通道。</li>
+    <li><strong>机身发热导致的 SoC 降频：</strong>边充电边玩高画质手游引发降频掉帧，常被误判为网络卡顿。</li>
+  </ul>
+
+  <h2>二、移动端同条件对照测试方法</h2>
+  <p>
+    为避免误判，请在同一房间固定位置、关闭系统自动切网功能后，分别记录“仅 5GHz Wi-Fi 裸连”“仅 5G 移动数据裸连”以及“开启手游加速试用后”的延迟与丢包现象，并输入 <a href="/tools/experience/">体验记录工具</a>。注意：切换了网络类型（如从 Wi-Fi 换成 5G）后的记录不能直接归因于加速器生效。
+  </p>
+
+  <h2>三、手游软件授权与续费提醒</h2>
+  <p>
+    通过苹果 App Store 或安卓应用商店开通的手游会员常默认勾选自动续费，且部分应用存在“仅支持手机端、不与 PC/主机通用”的权限边界。付款前请核对 <a href="/renewal/">退款与续费指南</a> 与 <a href="/clients/">移动端客户端说明</a>。
+  </p>
+</TopicLayout>

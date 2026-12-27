@@ -1,0 +1,115 @@
+---
+// Embedded Auxiliary Tool #4: Large File Transfer Time Estimator
+---
+<section class="tool-widget" id="transfer-time-tool" aria-label="大文件传输耗时估算器">
+  <div class="tool-widget-head">
+    <h3>大文件传输耗时估算器</h3>
+    <span class="badge badge-aqua">严格区分 Mbps / MB/s 与 GB / GiB</span>
+  </div>
+  <p class="tool-widget-desc">
+    输入素材包、AI 短剧工程文件或备份体积及有效吞吐速率，换算理论耗时与计入协议开销后的参考区间。
+  </p>
+
+  <form class="tool-form" id="tt-form" novalidate>
+    <div class="tool-grid">
+      <label>
+        <span>文件大小</span>
+        <input type="number" id="tt-size" value="10" min="0" step="0.1" />
+      </label>
+      <label>
+        <span>体积单位</span>
+        <select id="tt-size-unit">
+          <option value="GB" selected>GB（十进制 10⁹ 字节）</option>
+          <option value="GiB">GiB（二进制 2³⁰ 字节）</option>
+          <option value="MB">MB（十进制 10⁶ 字节）</option>
+          <option value="TB">TB（十进制 10¹² 字节）</option>
+        </select>
+      </label>
+      <label>
+        <span>持续有效速率</span>
+        <input type="number" id="tt-speed" value="100" min="0.01" step="1" />
+      </label>
+      <label>
+        <span>速率单位</span>
+        <select id="tt-speed-unit">
+          <option value="Mbps" selected>Mbps（兆比特/秒）</option>
+          <option value="MB/s">MB/s（兆字节/秒，1 MB/s = 8 Mbps）</option>
+        </select>
+      </label>
+    </div>
+    <div class="tool-actions">
+      <button type="submit" class="btn btn-primary">估算传输耗时</button>
+      <button type="button" class="btn btn-outline" id="tt-reset">重置示例</button>
+    </div>
+  </form>
+
+  <div class="tool-output" id="tt-output" aria-live="polite">
+    <p><strong>默认示例（10 GB @ 100 Mbps）：</strong>理论纯耗时约 <strong class="num">13 分 20 秒</strong>（800 秒）；计入 10%–30% 协议与波动开销约 <strong class="num">14 分 40 秒 ～ 17 分 20 秒</strong>。</p>
+  </div>
+
+  <noscript>
+    <div class="callout" style="margin-top:12px;">
+      <strong>无 JavaScript 公式：</strong>1 MB/s = 8 Mbps；1 GB = 8000 Mb；1 GiB ≈ 8589.93 Mb。理论秒数 = 总兆比特 ÷ 有效 Mbps。
+    </div>
+  </noscript>
+</section>
+
+<script is:inline>
+  (() => {
+    const form = document.getElementById('tt-form');
+    const out = document.getElementById('tt-output');
+    const resetBtn = document.getElementById('tt-reset');
+    if (!form || !out) return;
+
+    function fmtSec(sec) {
+      if (sec < 60) return `${sec.toFixed(1)} 秒`;
+      const h = Math.floor(sec / 3600);
+      const m = Math.floor((sec % 3600) / 60);
+      const s = Math.round(sec % 60);
+      return h > 0 ? `${h} 小时 ${m} 分 ${s} 秒` : `${m} 分 ${s} 秒`;
+    }
+
+    function calc() {
+      const size = parseFloat(document.getElementById('tt-size').value);
+      const su = document.getElementById('tt-size-unit').value;
+      const spd = parseFloat(document.getElementById('tt-speed').value);
+      const spu = document.getElementById('tt-speed-unit').value;
+      if (!Number.isFinite(size) || !Number.isFinite(spd) || size < 0 || spd <= 0) {
+        out.innerHTML = '<p class="badge badge-danger">输入无效：文件大小须为非负数，有效速率须大于 0。</p>';
+        return;
+      }
+      let bytes = 0;
+      if (su === 'MB') bytes = size * 1e6;
+      else if (su === 'GB') bytes = size * 1e9;
+      else if (su === 'GiB') bytes = size * Math.pow(1024, 3);
+      else if (su === 'TB') bytes = size * 1e12;
+
+      const totalMb = (bytes * 8) / 1e6;
+      const effMbps = spu === 'Mbps' ? spd : spd * 8;
+      const sec = totalMb / effMbps;
+      out.innerHTML = `<p><strong>估算结果（折合有效速率 ${effMbps.toFixed(2)} Mbps）：</strong>理论耗时 <strong class="num">${fmtSec(sec)}</strong>（${sec.toFixed(1)} 秒）；计入 10%–30% 协议与波动开销约 <strong class="num">${fmtSec(sec * 1.1)} ～ ${fmtSec(sec * 1.3)}</strong>。</p><p class="tool-note">说明：小文件碎片、TLS 加密开销、网盘单线程限速与晚高峰拥塞可能导致实际耗时高于理论区间。</p>`;
+    }
+
+    form.addEventListener('submit', (e) => { e.preventDefault(); calc(); });
+    resetBtn?.addEventListener('click', () => {
+      document.getElementById('tt-size').value = '10';
+      document.getElementById('tt-size-unit').value = 'GB';
+      document.getElementById('tt-speed').value = '100';
+      document.getElementById('tt-speed-unit').value = 'Mbps';
+      calc();
+    });
+  })();
+</script>
+
+<style>
+  .tool-widget { margin: 24px 0; padding: 22px; background: #FFFFFF; border: 1px solid var(--color-border-strong); border-top: 4px solid var(--color-teal); border-radius: var(--radius-md); }
+  .tool-widget-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  .tool-widget-head h3 { margin: 0; font-size: 1.12rem; }
+  .tool-widget-desc { font-size: 0.9rem; color: var(--color-ink-secondary); margin-bottom: 14px; }
+  .tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .tool-form label { display: flex; flex-direction: column; gap: 5px; font-size: 0.85rem; font-weight: 600; color: var(--color-deep-sea); }
+  .tool-form input, .tool-form select { padding: 9px 10px; border: 1px solid var(--color-border-strong); border-radius: 4px; font-size: 0.94rem; font-family: inherit; background: var(--color-warm-white); }
+  .tool-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+  .tool-output { padding: 14px 16px; background: var(--color-surface-muted); border-radius: 6px; border: 1px solid var(--color-border); font-size: 0.92rem; }
+  .tool-note { font-size: 0.84rem; color: var(--color-ink-muted); margin: 8px 0 0; }
+</style>

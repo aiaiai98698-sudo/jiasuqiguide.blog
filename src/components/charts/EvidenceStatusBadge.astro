@@ -1,0 +1,21 @@
+---
+export interface Props {
+  status: 'unverified_source' | 'recalculated' | 'simulation' | 'rule_model' | 'promo_unverified' | 'non_promo' | 'unknown';
+  text?: string;
+}
+
+const { status, text } = Astro.props;
+
+const map: Record<Props['status'], { label: string; cls: string }> = {
+  unverified_source: { label: '资料摘录·待核验', cls: 'badge-warn' },
+  recalculated: { label: '已复算研究', cls: 'badge-pass' },
+  simulation: { label: '模拟输入示例', cls: 'badge-aqua' },
+  rule_model: { label: '公开规则模型', cls: 'badge-sea' },
+  promo_unverified: { label: '商业推广·链接未核验', cls: 'badge-warn' },
+  non_promo: { label: '非推广资料收录', cls: 'badge-unknown' },
+  unknown: { label: '条件未知', cls: 'badge-unknown' },
+};
+
+const cfg = map[status];
+---
+<span class={`badge ${cfg.cls}`}>{text || cfg.label}</span>

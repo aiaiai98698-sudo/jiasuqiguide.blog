@@ -1,0 +1,80 @@
+brandId,brandName,group,planRows,hasMonth,hasYear,hasOnce,hasBothYearAndOnce,hasUnlimitedTime,hasOneTimeWord
+JC-001,"光速云",推广资料组(34家),7,true,true,true,true,false,false
+JC-002,"暮光加速",推广资料组(34家),9,true,true,true,true,true,false
+JC-003,"飞猫云",推广资料组(34家),7,true,true,true,true,true,false
+JC-004,"微风网络",推广资料组(34家),7,true,true,true,true,true,false
+JC-005,"大佬云",推广资料组(34家),8,true,true,true,true,false,false
+JC-006,"星岛梦",推广资料组(34家),9,true,true,true,true,true,false
+JC-007,"极连云",推广资料组(34家),8,true,true,true,true,true,false
+JC-008,"速界",推广资料组(34家),5,true,false,false,false,false,false
+JC-009,"隐形人",推广资料组(34家),5,true,false,false,false,false,false
+JC-010,"U1s1",推广资料组(34家),7,true,true,true,true,true,false
+JC-011,"唯兔云",推广资料组(34家),9,true,true,true,true,true,false
+JC-012,"光年梯",推广资料组(34家),7,true,true,true,true,true,false
+JC-013,"快狸",推广资料组(34家),6,true,true,false,false,false,false
+JC-014,"二猫云",推广资料组(34家),4,true,false,false,false,false,false
+JC-015,"Roxi",推广资料组(34家),7,true,true,false,false,false,false
+JC-016,"小明Cloud",推广资料组(34家),6,true,true,false,false,false,false
+JC-017,"无忧链接",推广资料组(34家),7,true,false,false,false,false,false
+JC-018,"Firefly",推广资料组(34家),6,true,true,true,true,true,false
+JC-019,"宇宙云",推广资料组(34家),4,true,false,false,false,false,false
+JC-020,"灵猫网络",推广资料组(34家),10,true,true,true,true,true,false
+JC-021,"一翻云",推广资料组(34家),9,true,true,true,true,true,false
+JC-022,"SOGO云",推广资料组(34家),10,true,true,true,true,true,false
+JC-023,"可信云",推广资料组(34家),4,true,false,false,false,false,false
+JC-024,"闪跃",推广资料组(34家),8,true,true,true,true,true,false
+JC-025,"全球云",推广资料组(34家),9,true,true,true,true,true,false
+JC-026,"闪电鼠",推广资料组(34家),8,true,true,true,true,true,false
+JC-027,"云界线",推广资料组(34家),9,true,true,true,true,true,false
+JC-028,"榴莲云",推广资料组(34家),8,true,true,true,true,true,false
+JC-029,"神行加速",推广资料组(34家),8,true,true,true,true,true,false
+JC-030,"环球梯",推广资料组(34家),11,true,true,true,true,true,false
+JC-031,"梯子云",推广资料组(34家),9,true,true,true,true,true,false
+JC-032,"灵动云",推广资料组(34家),9,true,true,true,true,true,false
+JC-033,"浪网（WaveNet）",推广资料组(34家),9,true,true,true,true,true,false
+JC-034,"边缘节点",推广资料组(34家),18,true,true,false,false,false,false
+JC-035,"魔戒",非推广收录组(45家),7,false,false,true,false,true,true
+JC-036,"良心云",非推广收录组(45家),12,true,false,true,false,false,true
+JC-037,"SakuraCat",非推广收录组(45家),9,true,false,true,false,true,true
+JC-038,"iKuuu",非推广收录组(45家),2,true,true,false,false,false,false
+JC-039,"GLaDOS",非推广收录组(45家),3,true,false,false,false,false,false
+JC-040,"飞鸟云",非推广收录组(45家),14,true,true,true,true,true,true
+JC-041,"COCODUCK 小黄鸭",非推广收录组(45家),4,true,true,false,false,false,false
+JC-042,"一分机场",非推广收录组(45家),7,true,false,true,false,true,true
+JC-043,"Mitce",非推广收录组(45家),3,true,true,false,false,false,false
+JC-044,"夜煞云 Night Furyx",非推广收录组(45家),6,true,true,false,false,false,false
+JC-045,"Riolu 精灵学院",非推广收录组(45家),13,true,true,true,true,true,true
+JC-046,"丛雨云",非推广收录组(45家),7,false,true,false,false,true,false
+JC-047,"FSCloud",非推广收录组(45家),4,true,true,true,true,false,true
+JC-048,"一元机场",非推广收录组(45家),4,false,true,false,false,false,false
+JC-049,"MESL Cloud",非推广收录组(45家),6,true,true,false,false,false,false
+JC-050,"XFLTD 养鸡场",非推广收录组(45家),7,true,false,true,false,true,true
+JC-051,"大哥云",非推广收录组(45家),5,true,true,false,false,false,false
+JC-052,"Bitz+Net",非推广收录组(45家),3,false,false,false,false,false,false
+JC-053,"CokeCloud",非推广收录组(45家),1,true,false,false,false,false,false
+JC-054,"LiltPupu 千速喵",非推广收录组(45家),7,true,true,true,true,false,true
+JC-055,"YkkCloud",非推广收录组(45家),2,true,false,false,false,false,false
+JC-056,"CatNet",非推广收录组(45家),3,true,false,false,false,false,false
+JC-057,"小鲤鱼",非推广收录组(45家),4,true,true,false,false,false,false
+JC-058,"雨燕云",非推广收录组(45家),11,true,false,true,false,true,true
+JC-059,"BigME 大米机场",非推广收录组(45家),12,true,false,true,false,false,true
+JC-060,"JustMySocks",非推广收录组(45家),19,true,false,false,false,false,false
+JC-061,"TaiShan Net",非推广收录组(45家),5,true,true,true,true,false,true
+JC-062,"WgetCloud",非推广收录组(45家),3,false,false,false,false,false,false
+JC-063,"果粒橙",非推广收录组(45家),18,true,false,true,false,true,true
+JC-064,"CyberGuard（CG 加速器）",非推广收录组(45家),7,true,true,true,true,true,true
+JC-065,"一枝红杏",非推广收录组(45家),1,false,true,false,false,false,false
+JC-066,"Nexitally 奶昔",非推广收录组(45家),2,false,false,false,false,false,false
+JC-067,"TAG",非推广收录组(45家),4,true,true,false,false,false,false
+JC-068,"次元链接 Cylink",非推广收录组(45家),15,true,true,true,true,false,false
+JC-069,"青云梯",非推广收录组(45家),4,true,true,false,false,false,false
+JC-070,"FastLink",非推广收录组(45家),12,true,true,true,true,false,false
+JC-071,"AmyTelecom",非推广收录组(45家),4,true,true,false,false,false,false
+JC-072,"狗狗加速",非推广收录组(45家),4,true,true,false,false,false,false
+JC-073,"FlowerCloud",非推广收录组(45家),3,true,false,false,false,false,false
+JC-074,"SSRDOG",非推广收录组(45家),2,false,true,false,false,false,false
+JC-075,"悠兔",非推广收录组(45家),7,true,true,false,false,false,false
+JC-076,"Infiniport",非推广收录组(45家),9,true,false,true,false,true,true
+JC-077,"泡泡狗",非推广收录组(45家),7,true,true,true,true,false,true
+JC-078,"FATCAT 肥猫云",非推广收录组(45家),5,true,true,false,false,false,false
+JC-079,"飞机云",非推广收录组(45家),6,true,true,false,false,false,false

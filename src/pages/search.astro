@@ -1,0 +1,230 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '站内搜索', href: '/search/' },
+];
+
+const quickQueries = [
+  '光速云',
+  '计时加速器',
+  '流量重置',
+  '延迟高',
+  '视频会议',
+  '永久C套餐',
+  '99元年付',
+  'Android',
+  'Upfront Cost',
+  'Packet Loss',
+];
+
+const filterCategories = [
+  '全部',
+  '选购指南',
+  '使用场景',
+  '体验排查',
+  '品牌资料',
+  '套餐',
+  '研究',
+  '工具',
+  '客户端',
+];
+---
+<BaseLayout
+  title="全站全文搜索｜加速器指南"
+  description="使用 Pagefind 静态全文检索，搜索加速器指南 24 个核心专题、79 家品牌档案、560 条套餐记录、客户端资料与原创研究。"
+  canonicalPath="/search/"
+  noindex={true}
+  pagefindIgnore={true}
+  breadcrumbs={breadcrumbs}
+  currentPath="/search/"
+>
+  <div class="container search-page">
+    <nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="/">首页</a><span>/</span><span aria-current="page">全站搜索</span>
+    </nav>
+
+    <h1>全站全文检索（Pagefind）</h1>
+    <p class="search-lead">
+      支持检索中文专题、中英核心术语（如 Upfront Cost、Monthly Equivalent、Packet Loss、Billing Cycle、Jitter）、英文品牌名、客户端别名、套餐名（如“永久C套餐”“99元年付”）、使用场景与网络故障。搜索结果页不开放搜索引擎索引。
+    </p>
+
+    <div class="card search-shell">
+      <form id="pf-form" class="search-bar" role="search">
+        <label for="pf-input" class="sr-only">输入搜索关键词</label>
+        <input
+          type="search"
+          id="pf-input"
+          placeholder="输入关键词或英文术语，如：光速云、流量重置、Upfront Cost、Packet Loss、Android..."
+          autocomplete="off"
+        />
+        <button type="submit" class="btn btn-primary">检索</button>
+      </form>
+
+      <div class="quick-row" aria-label="快捷检索词">
+        <span class="quick-label">常用检索词：</span>
+        {quickQueries.map((q) => (
+          <button type="button" class="quick-chip" data-q={q}>{q}</button>
+        ))}
+      </div>
+
+      <div class="filter-row" role="group" aria-label="按内容分类筛选">
+        {filterCategories.map((cat, idx) => (
+          <button
+            type="button"
+            class:list={['filter-chip', { active: idx === 0 }]}
+            data-cat={cat}
+            aria-pressed={idx === 0 ? 'true' : 'false'}
+          >
+            {cat}
+          </button>
+        ))}
+      </div>
+
+      <div id="pf-status" class="search-status" aria-live="polite">
+        请输入关键词开始检索。支持按 Enter 提交、Tab 切换结果链接。
+      </div>
+      <div id="pf-results" class="search-results"></div>
+    </div>
+
+    <noscript>
+      <div class="callout" style="margin-top:20px;">
+        <strong>无 JavaScript 浏览建议：</strong>请通过 <a href="/sitemap/">HTML 网站地图</a> 或顶部 24 个固定专题导航直达所需页面。
+      </div>
+    </noscript>
+  </div>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const form = document.getElementById('pf-form');
+    const input = document.getElementById('pf-input');
+    const statusEl = document.getElementById('pf-status');
+    const resultsEl = document.getElementById('pf-results');
+    const catBtns = document.querySelectorAll('.filter-chip');
+    const quickBtns = document.querySelectorAll('.quick-chip');
+
+    let pf = null;
+    let activeCat = '全部';
+
+    async function loadPagefind() {
+      if (pf) return pf;
+      try {
+        const mod = await import('/pagefind/pagefind.js');
+        await mod.options({ excerptLength: 28 });
+        await mod.init();
+        pf = mod;
+        return pf;
+      } catch (err) {
+        statusEl.textContent = '站内索引正在加载或仅在静态构建后可用（开发模式下请先运行 npm run build）。';
+        return null;
+      }
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    async function doSearch() {
+      const q = (input.value || '').trim();
+      if (!q) {
+        statusEl.textContent = '当前关键词为空，请输入中文词、品牌名、套餐名或客户端名称。';
+        resultsEl.innerHTML = '';
+        return;
+      }
+      const engine = await loadPagefind();
+      if (!engine) return;
+
+      statusEl.textContent = `正在检索“${q}”...`;
+      const opts = activeCat !== '全部' ? { filters: { '分类': activeCat } } : {};
+      const search = await engine.search(q, opts);
+      const total = search.results.length;
+
+      if (total === 0) {
+        statusEl.textContent = `未找到与“${q}”${activeCat !== '全部' ? `（分类：${activeCat}）` : ''}匹配的内容，可切换“全部”分类或更换同义词重试。`;
+        resultsEl.innerHTML = '';
+        return;
+      }
+
+      const items = await Promise.all(search.results.slice(0, 20).map((r) => r.data()));
+      statusEl.textContent = `共找到 ${total} 条匹配结果（当前展示前 ${items.length} 条${activeCat !== '全部' ? `，已按“${activeCat}”筛选` : ''}）：`;
+
+      resultsEl.innerHTML = items
+        .map((item) => {
+          const subs = (item.sub_results || [])
+            .filter((s) => s.url !== item.url && s.title)
+            .slice(0, 3);
+          return `
+            <article class="result-card">
+              <h3><a href="${item.url}">${escapeHtml(item.meta?.title || item.url)}</a></h3>
+              <p class="result-url">${escapeHtml(item.url)}</p>
+              <p class="result-excerpt">${item.excerpt}</p>
+              ${
+                subs.length > 0
+                  ? `<div class="sub-links">${subs.map((s) => `<a href="${s.url}">§ ${escapeHtml(s.title)}</a>`).join('')}</div>`
+                  : ''
+              }
+            </article>`;
+        })
+        .join('');
+    }
+
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      doSearch();
+    });
+
+    let timer = null;
+    input?.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = setTimeout(doSearch, 220);
+    });
+
+    quickBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        input.value = btn.getAttribute('data-q') || '';
+        doSearch();
+      });
+    });
+
+    catBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.getAttribute('data-cat') || '全部';
+        catBtns.forEach((b) => {
+          const on = b === btn;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-pressed', String(on));
+        });
+        if (input.value.trim()) doSearch();
+      });
+    });
+
+    const qParam = new URLSearchParams(window.location.search).get('q');
+    if (qParam) {
+      input.value = qParam;
+      doSearch();
+    }
+  })();
+</script>
+
+<style>
+  .search-page { padding-block: var(--space-8) var(--space-16); max-width: 960px; }
+  .search-lead { color: var(--color-ink-secondary); max-width: 68ch; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+  .search-bar { display: flex; gap: 10px; }
+  .search-bar input { flex: 1; padding: 11px 14px; font-size: 1rem; border: 1px solid var(--color-border-strong); border-radius: 4px; background: var(--color-warm-white); font-family: inherit; }
+  .quick-row, .filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+  .quick-label { font-size: 0.84rem; font-weight: 700; color: var(--color-ink-muted); }
+  .quick-chip, .filter-chip { padding: 4px 11px; border-radius: 999px; border: 1px solid var(--color-border-strong); background: #FFFFFF; color: var(--color-deep-sea); font-size: 0.84rem; font-weight: 600; cursor: pointer; }
+  .quick-chip:hover { background: var(--color-aqua-soft); }
+  .filter-chip.active { background: var(--color-deep-sea); color: #FFFFFF; border-color: var(--color-deep-sea); }
+  .search-status { margin-top: 16px; padding: 10px 14px; background: var(--color-surface-muted); border-radius: 4px; font-size: 0.88rem; color: var(--color-ink-secondary); }
+  .search-results { display: flex; flex-direction: column; gap: 12px; margin-top: 14px; }
+  :global(.result-card) { border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 14px 16px; background: var(--color-warm-white); }
+  :global(.result-card h3) { margin: 0 0 4px; font-size: 1.06rem; }
+  :global(.result-url) { font-family: var(--font-mono); font-size: 0.78rem; color: var(--color-teal-dark); margin: 0 0 6px; }
+  :global(.result-excerpt) { font-size: 0.9rem; color: var(--color-ink-secondary); margin: 0; }
+  :global(.result-excerpt mark) { background: var(--color-volt); color: var(--color-deep-sea); padding: 0 2px; border-radius: 2px; }
+  :global(.sub-links) { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; font-size: 0.82rem; }
+</style>

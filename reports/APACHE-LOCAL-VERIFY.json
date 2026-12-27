@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-27",
+  "serverVersion": "Server version: Apache/2.4.56 (Unix)",
+  "mode": "LOCAL_LOOPBACK_ISOLATED_HTTPD",
+  "productionServerNote": "生产线上 Apache 服务器部署仍待站长明确授权，此处验证本地同构 Apache 2.4 模块与 .htaccess 规则实机运行。",
+  "allPassed": true,
+  "checks": [
+    {
+      "name": "DirectoryIndex / & Security Headers",
+      "status": "PASS",
+      "detail": "status=200, nosniff=nosniff, xfo=SAMEORIGIN"
+    },
+    {
+      "name": "Deep-link /billing/ refresh",
+      "status": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "name": "Deep-link /brands/guangsuyun/",
+      "status": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "name": "ErrorDocument 404 /404.html",
+      "status": "PASS",
+      "detail": "status=404"
+    },
+    {
+      "name": "robots.txt Cache-Control",
+      "status": "PASS",
+      "detail": "cc=public, max-age=300, must-revalidate"
+    },
+    {
+      "name": "sitemap.xml Cache-Control",
+      "status": "PASS",
+      "detail": "cc=public, max-age=0, must-revalidate"
+    },
+    {
+      "name": "WebP MIME type",
+      "status": "PASS",
+      "detail": "ct=image/webp"
+    },
+    {
+      "name": "Pagefind static serving",
+      "status": "PASS",
+      "detail": "pagefind.js=200, wasmAsset=wasm.unknown.pagefind"
+    }
+  ]
+}

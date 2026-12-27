@@ -1,0 +1,67 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '使用场景', href: '/scenes/pc/' },
+  { name: '电脑游戏', href: '/scenes/pc/' },
+];
+
+const faqs = [
+  {
+    question: '电脑网速测出来有 500 Mbps，为什么打外服游戏还是很卡？',
+    answer: '下载带宽大只代表水管粗，决定游戏操作跟手程度的是往返延迟（Ping）、延迟抖动（Jitter）与丢包率（Packet Loss）。若本地 Wi-Fi 干扰、路由绕路或电脑显卡帧率（FPS）掉帧，都会在千兆宽带下依然卡顿。',
+  },
+  {
+    question: '电脑游戏联机应该买包月还是按小时计时？',
+    answer: '先看每周游玩天数与暂停规则。每周仅玩 1–3 天且确认计时产品支持随时手动暂停时，计时包通常更能降低闲置成本；每天高频联机则需对比包月与小时消耗速度。',
+  },
+];
+---
+<TopicLayout
+  title="电脑游戏加速器选购与卡顿排查指南｜区分帧率、输入延迟与网络延迟｜加速器指南"
+  description="先区分电脑游戏卡顿究竟来自帧率（FPS）、输入延迟、本地无线、游戏服务器异常还是跨区网络延迟，再按游玩频率对照计时与包月方案。"
+  h1="电脑游戏卡顿与加速器购买前排查流程"
+  canonicalPath="/scenes/pc/"
+  categoryLabel="使用场景"
+  contentLevel="S 完整专题"
+  evidenceBadge="排查流程与规则模型"
+  answerFirst="电脑游戏“卡顿”不等于必须买加速器。购买前请严格区分四类现象：画面掉帧/卡死属于本地硬件 FPS 问题；键鼠滞后属于显示与输入延迟；全房间玩家同时掉线属于目标服务器异常；只有当网线直连状态下、访问特定跨区/外服服务器依然持续高 Ping 或丢包时，才进入游戏加速器的官方试用与计费对比阶段。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '延迟高怎么办：购买前原因判断树', href: '/quality/latency/' },
+    { title: '网络测速与基线记录表', href: '/quality/speed/' },
+    { title: '游戏加速器计时与暂停规则', href: '/gaming/' },
+    { title: '网络加速需求自测工具', href: '/tools/needs/' },
+    { title: '使用前后体验记录工具', href: '/tools/experience/' },
+  ]}
+>
+  <h2>一、四类“游戏卡顿”快速鉴别表</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>实际现象</th>
+          <th>真正根源</th>
+          <th>买加速器能否解决</th>
+          <th>优先处理动作</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>帧数从 144 FPS 骤降至 30 FPS，画面撕裂</td><td>显卡/CPU 过热降频、驱动或着色器编译</td><td>不能</td><td>检查游戏内性能监控、清理散热与更新驱动</td></tr>
+        <tr><td>游戏内 Ping 稳定 25 ms，但开枪转向发飘</td><td>外设回报率、垂直同步或显示器输入延迟</td><td>不能</td><td>核对显示器模式、关闭不必要帧缓冲与无线干扰</td></tr>
+        <tr><td>人物回弹瞬移，Ping 在 40–300 ms 剧烈跳动</td><td>多为本地 Wi-Fi 干扰或局域网上行占满</td><td>仅部分缓解，先修本地</td><td>切换有线网线直连，关闭后台网盘/下载上传</td></tr>
+        <tr><td>有线直连下，跨区服 Ping 稳定高于 140 ms 或固定丢包</td><td>跨运营商/跨国路由绕路与高峰期拥塞</td><td>可先试用验证</td><td>留存裸连基线，申请官方试用并在同区服做前后对照</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>二、电脑游戏购买前四步自检闭环</h2>
+  <ol>
+    <li><strong>切换有线直连：</strong>先用网线连接主路由，排除无线信号穿墙与邻频干扰。</li>
+    <li><strong>打开游戏内网络统计：</strong>记录裸连状态下目标区服的延迟（ms）、抖动（ms）与丢包率（%）。</li>
+    <li><strong>核对游玩频率选计费模型：</strong>通过 <a href="/tools/needs/">需求自测</a> 与 <a href="/tools/billing/">计费对比</a> 核算每周 2 天与每天游玩的真实有效小时成本。</li>
+    <li><strong>试用并记录前后对照：</strong>在相同区服、相同晚间时段将开启加速后的数值录入 <a href="/tools/experience/">体验记录工具</a>，若无改善或出现负值变差，及时停止续费。</li>
+  </ol>
+</TopicLayout>

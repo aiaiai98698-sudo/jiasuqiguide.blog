@@ -1,0 +1,67 @@
+---
+const scenarios = [
+  { name: '周末游戏（4周8天·24h）', spend: 25, days: 8, hours: 24, daily: 3.13, hourly: 1.04 },
+  { name: '每周3天办公（4周12天·36h）', spend: 25, days: 12, hours: 36, daily: 2.08, hourly: 0.69 },
+  { name: '每天短时使用（4周28天·28h）', spend: 25, days: 28, hours: 28, daily: 0.89, hourly: 0.89 },
+  { name: '假期集中7天（4周7天·42h）', spend: 25, days: 7, hours: 42, daily: 3.57, hourly: 0.60 },
+  { name: '临时出差3天（4周3天·9h）', spend: 25, days: 3, hours: 9, daily: 8.33, hourly: 2.78 },
+];
+const maxDaily = 9;
+---
+<figure class="chart-card">
+  <h3 class="chart-title">同一 25 元/期包月套餐在不同使用频率下的有效使用日成本（模拟输入）</h3>
+  <p class="chart-sub">观察期：4 周（28 天，不等同于固定自然月）｜假设周期支出：25 元｜性质：模拟输入演示，非任何品牌真实账单</p>
+
+  <svg viewBox="0 0 680 230" width="680" height="230" role="img" aria-label="不同使用频率下的有效使用日成本模拟横向对比图">
+    {scenarios.map((s, idx) => {
+      const y = 14 + idx * 42;
+      const w = Math.round((s.daily / maxDaily) * 320);
+      return (
+        <g transform={`translate(0, ${y})`}>
+          <text x="0" y="20" font-size="13" font-weight="600" fill="#101C25">{s.name}</text>
+          <rect x="225" y="4" width="320" height="24" rx="4" fill="#EDF3F5" />
+          <rect x="225" y="4" width={w} height="24" rx="4" fill={s.daily > 3 ? '#062F46' : '#087C83'} />
+          <text x="556" y="20" font-size="13" font-weight="700" fill="#062F46">{s.daily.toFixed(2)} 元/日</text>
+        </g>
+      );
+    })}
+  </svg>
+
+  <div class="table-wrap" style="margin-top:10px;">
+    <table>
+      <thead>
+        <tr>
+          <th>模拟场景（均按 28 天观察期）</th>
+          <th>期间支出</th>
+          <th>有效使用日</th>
+          <th>有效小时</th>
+          <th>有效日成本</th>
+          <th>有效小时成本</th>
+        </tr>
+      </thead>
+      <tbody>
+        {scenarios.map((s) => (
+          <tr>
+            <td>{s.name}</td>
+            <td class="num">{s.spend.toFixed(2)} 元</td>
+            <td class="num">{s.days} 天</td>
+            <td class="num">{s.hours} 小时</td>
+            <td class="num"><strong>{s.daily.toFixed(2)} 元/日</strong></td>
+            <td class="num">{s.hourly.toFixed(2)} 元/时</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <figcaption class="chart-foot">
+    限制说明：该图仅用于说明“同样 25 元在低频与高频下的分摊差异”，并不推导出计时、包月或按次哪一种必然更划算；若实际使用为 0 天，有效日成本应记为“不可计算”。
+  </figcaption>
+</figure>
+
+<style>
+  .chart-card { margin: 24px 0; padding: 20px; background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+  .chart-title { margin: 0 0 4px; font-size: 1.06rem; }
+  .chart-sub { margin: 0 0 12px; font-size: 0.82rem; color: var(--color-ink-muted); }
+  .chart-foot { font-size: 0.82rem; color: var(--color-ink-muted); }
+</style>

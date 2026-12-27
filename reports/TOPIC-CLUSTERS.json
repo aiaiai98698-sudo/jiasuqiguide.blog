@@ -1,0 +1,5559 @@
+[
+  {
+    "clusterId": "CL-CORE",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 20,
+    "sampleKeywords": [
+      "加速器推荐",
+      "加速器怎么选",
+      "加速器哪个好",
+      "网络加速器",
+      "游戏加速器推荐",
+      "回国加速器",
+      "加速器和VPN区别",
+      "加速器有必要买吗"
+    ]
+  },
+  {
+    "clusterId": "CL-A1",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 45,
+    "sampleKeywords": [
+      "加速器推荐怎么选",
+      "加速器推荐有必要买吗",
+      "加速器推荐收费方式",
+      "加速器推荐首付和月均区别",
+      "加速器推荐按小时还是包月",
+      "加速器推荐可以暂停吗",
+      "加速器推荐免费试用注意事项",
+      "加速器推荐自动续费怎么取消"
+    ]
+  },
+  {
+    "clusterId": "CL-A2",
+    "canonicalURL": "/gaming/",
+    "keywordCount": 45,
+    "sampleKeywords": [
+      "游戏加速器怎么选",
+      "游戏加速器有必要买吗",
+      "游戏加速器收费方式",
+      "游戏加速器首付和月均区别",
+      "游戏加速器按小时还是包月",
+      "游戏加速器可以暂停吗",
+      "游戏加速器免费试用注意事项",
+      "游戏加速器自动续费怎么取消"
+    ]
+  },
+  {
+    "clusterId": "CL-A3",
+    "canonicalURL": "/return/",
+    "keywordCount": 45,
+    "sampleKeywords": [
+      "回国加速器怎么选",
+      "回国加速器有必要买吗",
+      "回国加速器收费方式",
+      "回国加速器首付和月均区别",
+      "回国加速器按小时还是包月",
+      "回国加速器可以暂停吗",
+      "回国加速器免费试用注意事项",
+      "回国加速器自动续费怎么取消"
+    ]
+  },
+  {
+    "clusterId": "CL-A4",
+    "canonicalURL": "/vpn-vs-accelerator/",
+    "keywordCount": 45,
+    "sampleKeywords": [
+      "VPN区别怎么选",
+      "VPN区别有必要买吗",
+      "VPN区别收费方式",
+      "VPN区别首付和月均区别",
+      "VPN区别按小时还是包月",
+      "VPN区别可以暂停吗",
+      "VPN区别免费试用注意事项",
+      "VPN区别自动续费怎么取消"
+    ]
+  },
+  {
+    "clusterId": "CL-A5",
+    "canonicalURL": "/reviews/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "机场评测",
+      "机场评测怎么选",
+      "机场评测有必要买吗",
+      "机场评测收费方式",
+      "机场评测首付和月均区别",
+      "机场评测按小时还是包月",
+      "机场评测可以暂停吗",
+      "机场评测免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-A6",
+    "canonicalURL": "/trial/",
+    "keywordCount": 45,
+    "sampleKeywords": [
+      "免费试用怎么选",
+      "免费试用有必要买吗",
+      "免费试用收费方式",
+      "免费试用首付和月均区别",
+      "免费试用按小时还是包月",
+      "免费试用可以暂停吗",
+      "免费试用免费试用注意事项",
+      "免费试用自动续费怎么取消"
+    ]
+  },
+  {
+    "clusterId": "CL-A7",
+    "canonicalURL": "/billing/",
+    "keywordCount": 45,
+    "sampleKeywords": [
+      "收费方式怎么选",
+      "收费方式有必要买吗",
+      "收费方式收费方式",
+      "收费方式首付和月均区别",
+      "收费方式按小时还是包月",
+      "收费方式可以暂停吗",
+      "收费方式免费试用注意事项",
+      "收费方式自动续费怎么取消"
+    ]
+  },
+  {
+    "clusterId": "CL-A8",
+    "canonicalURL": "/renewal/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "加速器退款",
+      "退款续费怎么选",
+      "退款续费有必要买吗",
+      "退款续费收费方式",
+      "退款续费首付和月均区别",
+      "退款续费按小时还是包月",
+      "退款续费可以暂停吗",
+      "退款续费免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-B1",
+    "canonicalURL": "/scenes/pc/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "电脑游戏加速器",
+      "电脑游戏怎么选",
+      "电脑游戏有必要买吗",
+      "电脑游戏收费方式",
+      "电脑游戏首付和月均区别",
+      "电脑游戏按小时还是包月",
+      "电脑游戏可以暂停吗",
+      "电脑游戏免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-B2",
+    "canonicalURL": "/scenes/mobile/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "手游加速器",
+      "手机游戏怎么选",
+      "手机游戏有必要买吗",
+      "手机游戏收费方式",
+      "手机游戏首付和月均区别",
+      "手机游戏按小时还是包月",
+      "手机游戏可以暂停吗",
+      "手机游戏免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-B3",
+    "canonicalURL": "/scenes/console/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "主机加速器",
+      "主机联机怎么选",
+      "主机联机有必要买吗",
+      "主机联机收费方式",
+      "主机联机首付和月均区别",
+      "主机联机按小时还是包月",
+      "主机联机可以暂停吗",
+      "主机联机免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-B4",
+    "canonicalURL": "/scenes/meeting/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "视频会议网速",
+      "视频会议怎么选",
+      "视频会议有必要买吗",
+      "视频会议收费方式",
+      "视频会议首付和月均区别",
+      "视频会议按小时还是包月",
+      "视频会议可以暂停吗",
+      "视频会议免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-B5",
+    "canonicalURL": "/scenes/video/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "高清视频需要多少网速",
+      "高清视频怎么选",
+      "高清视频有必要买吗",
+      "高清视频收费方式",
+      "高清视频首付和月均区别",
+      "高清视频按小时还是包月",
+      "高清视频可以暂停吗",
+      "高清视频免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-B6",
+    "canonicalURL": "/scenes/live/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "直播上传速度",
+      "直播推流怎么选",
+      "直播推流有必要买吗",
+      "直播推流收费方式",
+      "直播推流首付和月均区别",
+      "直播推流按小时还是包月",
+      "直播推流可以暂停吗",
+      "直播推流免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-B7",
+    "canonicalURL": "/scenes/transfer/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "文件上传时间",
+      "大文件传输怎么选",
+      "大文件传输有必要买吗",
+      "大文件传输收费方式",
+      "大文件传输首付和月均区别",
+      "大文件传输按小时还是包月",
+      "大文件传输可以暂停吗",
+      "大文件传输免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-B8",
+    "canonicalURL": "/scenes/family/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "家庭网络加速",
+      "家庭共享怎么选",
+      "家庭共享有必要买吗",
+      "家庭共享收费方式",
+      "家庭共享首付和月均区别",
+      "家庭共享按小时还是包月",
+      "家庭共享可以暂停吗",
+      "家庭共享免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-C1",
+    "canonicalURL": "/quality/speed/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "网络测速",
+      "网络测速怎么选",
+      "网络测速有必要买吗",
+      "网络测速收费方式",
+      "网络测速首付和月均区别",
+      "网络测速按小时还是包月",
+      "网络测速可以暂停吗",
+      "网络测速免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-C2",
+    "canonicalURL": "/quality/latency/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "游戏延迟高",
+      "延迟高怎么选",
+      "延迟高有必要买吗",
+      "延迟高收费方式",
+      "延迟高首付和月均区别",
+      "延迟高按小时还是包月",
+      "延迟高可以暂停吗",
+      "延迟高免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-C3",
+    "canonicalURL": "/quality/loss/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "网络丢包",
+      "丢包怎么选",
+      "丢包有必要买吗",
+      "丢包收费方式",
+      "丢包首付和月均区别",
+      "丢包按小时还是包月",
+      "丢包可以暂停吗",
+      "丢包免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-C4",
+    "canonicalURL": "/quality/jitter/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "网络抖动",
+      "网络抖动怎么选",
+      "网络抖动有必要买吗",
+      "网络抖动收费方式",
+      "网络抖动首付和月均区别",
+      "网络抖动按小时还是包月",
+      "网络抖动可以暂停吗",
+      "网络抖动免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-C5",
+    "canonicalURL": "/quality/peak/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "晚高峰网速慢",
+      "晚高峰怎么选",
+      "晚高峰有必要买吗",
+      "晚高峰收费方式",
+      "晚高峰首付和月均区别",
+      "晚高峰按小时还是包月",
+      "晚高峰可以暂停吗",
+      "晚高峰免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-C6",
+    "canonicalURL": "/traffic/multiplier/",
+    "keywordCount": 46,
+    "sampleKeywords": [
+      "机场流量倍率",
+      "流量倍率怎么选",
+      "流量倍率有必要买吗",
+      "流量倍率收费方式",
+      "流量倍率首付和月均区别",
+      "流量倍率按小时还是包月",
+      "流量倍率可以暂停吗",
+      "流量倍率免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-C7",
+    "canonicalURL": "/traffic/reset/",
+    "keywordCount": 45,
+    "sampleKeywords": [
+      "流量重置怎么选",
+      "流量重置有必要买吗",
+      "流量重置收费方式",
+      "流量重置首付和月均区别",
+      "流量重置按小时还是包月",
+      "流量重置可以暂停吗",
+      "流量重置免费试用注意事项",
+      "流量重置自动续费怎么取消"
+    ]
+  },
+  {
+    "clusterId": "CL-C8",
+    "canonicalURL": "/clients/",
+    "keywordCount": 805,
+    "sampleKeywords": [
+      "加速器客户端",
+      "客户端选择怎么选",
+      "客户端选择有必要买吗",
+      "客户端选择收费方式",
+      "客户端选择首付和月均区别",
+      "客户端选择按小时还是包月",
+      "客户端选择可以暂停吗",
+      "客户端选择免费试用注意事项"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-001",
+    "canonicalURL": "/brands/guangsuyun/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "光速云",
+      "光速云怎么样",
+      "光速云套餐价格",
+      "光速云怎么收费",
+      "光速云年付和月付区别",
+      "光速云有一次性流量包吗",
+      "光速云不限时套餐",
+      "光速云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-002",
+    "canonicalURL": "/brands/twilight/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "暮光加速",
+      "暮光加速怎么样",
+      "暮光加速套餐价格",
+      "暮光加速怎么收费",
+      "暮光加速年付和月付区别",
+      "暮光加速有一次性流量包吗",
+      "暮光加速不限时套餐",
+      "暮光加速流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-003",
+    "canonicalURL": "/brands/flycat/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "飞猫云",
+      "飞猫云怎么样",
+      "飞猫云套餐价格",
+      "飞猫云怎么收费",
+      "飞猫云年付和月付区别",
+      "飞猫云有一次性流量包吗",
+      "飞猫云不限时套餐",
+      "飞猫云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-004",
+    "canonicalURL": "/brands/breezenet/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "微风网络",
+      "微风网络怎么样",
+      "微风网络套餐价格",
+      "微风网络怎么收费",
+      "微风网络年付和月付区别",
+      "微风网络有一次性流量包吗",
+      "微风网络不限时套餐",
+      "微风网络流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-005",
+    "canonicalURL": "/brands/dalaoyun/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "大佬云",
+      "大佬云怎么样",
+      "大佬云套餐价格",
+      "大佬云怎么收费",
+      "大佬云年付和月付区别",
+      "大佬云有一次性流量包吗",
+      "大佬云不限时套餐",
+      "大佬云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-006",
+    "canonicalURL": "/brands/xingdaomeng/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "星岛梦",
+      "星岛梦怎么样",
+      "星岛梦套餐价格",
+      "星岛梦怎么收费",
+      "星岛梦年付和月付区别",
+      "星岛梦有一次性流量包吗",
+      "星岛梦不限时套餐",
+      "星岛梦流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-007",
+    "canonicalURL": "/brands/jilianyun/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "极连云",
+      "极连云怎么样",
+      "极连云套餐价格",
+      "极连云怎么收费",
+      "极连云年付和月付区别",
+      "极连云有一次性流量包吗",
+      "极连云不限时套餐",
+      "极连云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-008",
+    "canonicalURL": "/brands/speedworld/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "速界",
+      "速界怎么样",
+      "速界套餐价格",
+      "速界怎么收费",
+      "速界年付和月付区别",
+      "速界有一次性流量包吗",
+      "速界不限时套餐",
+      "速界流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-009",
+    "canonicalURL": "/brands/invisible/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "隐形人",
+      "隐形人怎么样",
+      "隐形人套餐价格",
+      "隐形人怎么收费",
+      "隐形人年付和月付区别",
+      "隐形人有一次性流量包吗",
+      "隐形人不限时套餐",
+      "隐形人流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-010",
+    "canonicalURL": "/brands/u1s1/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "U1s1",
+      "U1s1怎么样",
+      "U1s1套餐价格",
+      "U1s1怎么收费",
+      "U1s1年付和月付区别",
+      "U1s1有一次性流量包吗",
+      "U1s1不限时套餐",
+      "U1s1流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-011",
+    "canonicalURL": "/brands/weitu/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "唯兔云",
+      "唯兔云怎么样",
+      "唯兔云套餐价格",
+      "唯兔云怎么收费",
+      "唯兔云年付和月付区别",
+      "唯兔云有一次性流量包吗",
+      "唯兔云不限时套餐",
+      "唯兔云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-012",
+    "canonicalURL": "/brands/guangnianti/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "光年梯",
+      "光年梯怎么样",
+      "光年梯套餐价格",
+      "光年梯怎么收费",
+      "光年梯年付和月付区别",
+      "光年梯有一次性流量包吗",
+      "光年梯不限时套餐",
+      "光年梯流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-013",
+    "canonicalURL": "/brands/kuaili/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "快狸",
+      "快狸怎么样",
+      "快狸套餐价格",
+      "快狸怎么收费",
+      "快狸年付和月付区别",
+      "快狸有一次性流量包吗",
+      "快狸不限时套餐",
+      "快狸流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-014",
+    "canonicalURL": "/brands/ermaoyun/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "二猫云",
+      "二猫云怎么样",
+      "二猫云套餐价格",
+      "二猫云怎么收费",
+      "二猫云年付和月付区别",
+      "二猫云有一次性流量包吗",
+      "二猫云不限时套餐",
+      "二猫云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-015",
+    "canonicalURL": "/brands/roxi/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "Roxi",
+      "Roxi怎么样",
+      "Roxi套餐价格",
+      "Roxi怎么收费",
+      "Roxi年付和月付区别",
+      "Roxi有一次性流量包吗",
+      "Roxi不限时套餐",
+      "Roxi流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-016",
+    "canonicalURL": "/brands/xiaoming-cloud/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "小明Cloud",
+      "小明Cloud怎么样",
+      "小明Cloud套餐价格",
+      "小明Cloud怎么收费",
+      "小明Cloud年付和月付区别",
+      "小明Cloud有一次性流量包吗",
+      "小明Cloud不限时套餐",
+      "小明Cloud流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-017",
+    "canonicalURL": "/brands/worryfree/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "无忧链接",
+      "无忧链接怎么样",
+      "无忧链接套餐价格",
+      "无忧链接怎么收费",
+      "无忧链接年付和月付区别",
+      "无忧链接有一次性流量包吗",
+      "无忧链接不限时套餐",
+      "无忧链接流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-018",
+    "canonicalURL": "/brands/firefly/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "Firefly",
+      "Firefly怎么样",
+      "Firefly套餐价格",
+      "Firefly怎么收费",
+      "Firefly年付和月付区别",
+      "Firefly有一次性流量包吗",
+      "Firefly不限时套餐",
+      "Firefly流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-019",
+    "canonicalURL": "/brands/yuzoucloud/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "宇宙云",
+      "宇宙云怎么样",
+      "宇宙云套餐价格",
+      "宇宙云怎么收费",
+      "宇宙云年付和月付区别",
+      "宇宙云有一次性流量包吗",
+      "宇宙云不限时套餐",
+      "宇宙云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-020",
+    "canonicalURL": "/brands/civetnet/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "灵猫网络",
+      "灵猫网络怎么样",
+      "灵猫网络套餐价格",
+      "灵猫网络怎么收费",
+      "灵猫网络年付和月付区别",
+      "灵猫网络有一次性流量包吗",
+      "灵猫网络不限时套餐",
+      "灵猫网络流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-021",
+    "canonicalURL": "/brands/yifanyun/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "一翻云",
+      "一翻云怎么样",
+      "一翻云套餐价格",
+      "一翻云怎么收费",
+      "一翻云年付和月付区别",
+      "一翻云有一次性流量包吗",
+      "一翻云不限时套餐",
+      "一翻云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-022",
+    "canonicalURL": "/brands/sogoyun/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "SOGO云",
+      "SOGO云怎么样",
+      "SOGO云套餐价格",
+      "SOGO云怎么收费",
+      "SOGO云年付和月付区别",
+      "SOGO云有一次性流量包吗",
+      "SOGO云不限时套餐",
+      "SOGO云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-023",
+    "canonicalURL": "/brands/kexinyun/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "可信云",
+      "可信云怎么样",
+      "可信云套餐价格",
+      "可信云怎么收费",
+      "可信云年付和月付区别",
+      "可信云有一次性流量包吗",
+      "可信云不限时套餐",
+      "可信云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-024",
+    "canonicalURL": "/brands/flashleap/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "闪跃",
+      "闪跃怎么样",
+      "闪跃套餐价格",
+      "闪跃怎么收费",
+      "闪跃年付和月付区别",
+      "闪跃有一次性流量包吗",
+      "闪跃不限时套餐",
+      "闪跃流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-025",
+    "canonicalURL": "/brands/globalcloud/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "全球云",
+      "全球云怎么样",
+      "全球云套餐价格",
+      "全球云怎么收费",
+      "全球云年付和月付区别",
+      "全球云有一次性流量包吗",
+      "全球云不限时套餐",
+      "全球云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-026",
+    "canonicalURL": "/brands/shandianshu/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "闪电鼠",
+      "闪电鼠怎么样",
+      "闪电鼠套餐价格",
+      "闪电鼠怎么收费",
+      "闪电鼠年付和月付区别",
+      "闪电鼠有一次性流量包吗",
+      "闪电鼠不限时套餐",
+      "闪电鼠流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-027",
+    "canonicalURL": "/brands/yunjiexian/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "云界线",
+      "云界线怎么样",
+      "云界线套餐价格",
+      "云界线怎么收费",
+      "云界线年付和月付区别",
+      "云界线有一次性流量包吗",
+      "云界线不限时套餐",
+      "云界线流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-028",
+    "canonicalURL": "/brands/liulianyun/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "榴莲云",
+      "榴莲云怎么样",
+      "榴莲云套餐价格",
+      "榴莲云怎么收费",
+      "榴莲云年付和月付区别",
+      "榴莲云有一次性流量包吗",
+      "榴莲云不限时套餐",
+      "榴莲云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-029",
+    "canonicalURL": "/brands/shenxing/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "神行加速",
+      "神行加速怎么样",
+      "神行加速套餐价格",
+      "神行加速怎么收费",
+      "神行加速年付和月付区别",
+      "神行加速有一次性流量包吗",
+      "神行加速不限时套餐",
+      "神行加速流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-030",
+    "canonicalURL": "/brands/huanqiuti/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "环球梯",
+      "环球梯怎么样",
+      "环球梯套餐价格",
+      "环球梯怎么收费",
+      "环球梯年付和月付区别",
+      "环球梯有一次性流量包吗",
+      "环球梯不限时套餐",
+      "环球梯流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-031",
+    "canonicalURL": "/brands/tiziyun/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "梯子云",
+      "梯子云怎么样",
+      "梯子云套餐价格",
+      "梯子云怎么收费",
+      "梯子云年付和月付区别",
+      "梯子云有一次性流量包吗",
+      "梯子云不限时套餐",
+      "梯子云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-032",
+    "canonicalURL": "/brands/lingdongcloud/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "灵动云",
+      "灵动云怎么样",
+      "灵动云套餐价格",
+      "灵动云怎么收费",
+      "灵动云年付和月付区别",
+      "灵动云有一次性流量包吗",
+      "灵动云不限时套餐",
+      "灵动云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-033",
+    "canonicalURL": "/brands/wavenet/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "浪网（WaveNet）",
+      "浪网（WaveNet）怎么样",
+      "浪网（WaveNet）套餐价格",
+      "浪网（WaveNet）怎么收费",
+      "浪网（WaveNet）年付和月付区别",
+      "浪网（WaveNet）有一次性流量包吗",
+      "浪网（WaveNet）不限时套餐",
+      "浪网（WaveNet）流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-034",
+    "canonicalURL": "/brands/edgenova/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "边缘节点",
+      "边缘节点怎么样",
+      "边缘节点套餐价格",
+      "边缘节点怎么收费",
+      "边缘节点年付和月付区别",
+      "边缘节点有一次性流量包吗",
+      "边缘节点不限时套餐",
+      "边缘节点流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-035",
+    "canonicalURL": "/brands/jc-035/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "魔戒",
+      "魔戒怎么样",
+      "魔戒套餐价格",
+      "魔戒怎么收费",
+      "魔戒年付和月付区别",
+      "魔戒有一次性流量包吗",
+      "魔戒不限时套餐",
+      "魔戒流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-036",
+    "canonicalURL": "/brands/jc-036/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "良心云",
+      "良心云怎么样",
+      "良心云套餐价格",
+      "良心云怎么收费",
+      "良心云年付和月付区别",
+      "良心云有一次性流量包吗",
+      "良心云不限时套餐",
+      "良心云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-037",
+    "canonicalURL": "/brands/jc-037-sakuracat/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "SakuraCat",
+      "SakuraCat怎么样",
+      "SakuraCat套餐价格",
+      "SakuraCat怎么收费",
+      "SakuraCat年付和月付区别",
+      "SakuraCat有一次性流量包吗",
+      "SakuraCat不限时套餐",
+      "SakuraCat流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-038",
+    "canonicalURL": "/brands/jc-038-ikuuu/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "iKuuu",
+      "iKuuu怎么样",
+      "iKuuu套餐价格",
+      "iKuuu怎么收费",
+      "iKuuu年付和月付区别",
+      "iKuuu有一次性流量包吗",
+      "iKuuu不限时套餐",
+      "iKuuu流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-039",
+    "canonicalURL": "/brands/jc-039-glados/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "GLaDOS",
+      "GLaDOS怎么样",
+      "GLaDOS套餐价格",
+      "GLaDOS怎么收费",
+      "GLaDOS年付和月付区别",
+      "GLaDOS有一次性流量包吗",
+      "GLaDOS不限时套餐",
+      "GLaDOS流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-040",
+    "canonicalURL": "/brands/jc-040/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "飞鸟云",
+      "飞鸟云怎么样",
+      "飞鸟云套餐价格",
+      "飞鸟云怎么收费",
+      "飞鸟云年付和月付区别",
+      "飞鸟云有一次性流量包吗",
+      "飞鸟云不限时套餐",
+      "飞鸟云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-041",
+    "canonicalURL": "/brands/jc-041-cocoduck/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "COCODUCK 小黄鸭",
+      "COCODUCK 小黄鸭怎么样",
+      "COCODUCK 小黄鸭套餐价格",
+      "COCODUCK 小黄鸭怎么收费",
+      "COCODUCK 小黄鸭年付和月付区别",
+      "COCODUCK 小黄鸭有一次性流量包吗",
+      "COCODUCK 小黄鸭不限时套餐",
+      "COCODUCK 小黄鸭流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-042",
+    "canonicalURL": "/brands/jc-042/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "一分机场",
+      "一分机场怎么样",
+      "一分机场套餐价格",
+      "一分机场怎么收费",
+      "一分机场年付和月付区别",
+      "一分机场有一次性流量包吗",
+      "一分机场不限时套餐",
+      "一分机场流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-043",
+    "canonicalURL": "/brands/jc-043-mitce/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "Mitce",
+      "Mitce怎么样",
+      "Mitce套餐价格",
+      "Mitce怎么收费",
+      "Mitce年付和月付区别",
+      "Mitce有一次性流量包吗",
+      "Mitce不限时套餐",
+      "Mitce流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-044",
+    "canonicalURL": "/brands/jc-044-night-furyx/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "夜煞云 Night Furyx",
+      "夜煞云 Night Furyx怎么样",
+      "夜煞云 Night Furyx套餐价格",
+      "夜煞云 Night Furyx怎么收费",
+      "夜煞云 Night Furyx年付和月付区别",
+      "夜煞云 Night Furyx有一次性流量包吗",
+      "夜煞云 Night Furyx不限时套餐",
+      "夜煞云 Night Furyx流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-045",
+    "canonicalURL": "/brands/jc-045-riolu/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "Riolu 精灵学院",
+      "Riolu 精灵学院怎么样",
+      "Riolu 精灵学院套餐价格",
+      "Riolu 精灵学院怎么收费",
+      "Riolu 精灵学院年付和月付区别",
+      "Riolu 精灵学院有一次性流量包吗",
+      "Riolu 精灵学院不限时套餐",
+      "Riolu 精灵学院流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-046",
+    "canonicalURL": "/brands/jc-046/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "丛雨云",
+      "丛雨云怎么样",
+      "丛雨云套餐价格",
+      "丛雨云怎么收费",
+      "丛雨云年付和月付区别",
+      "丛雨云有一次性流量包吗",
+      "丛雨云不限时套餐",
+      "丛雨云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-047",
+    "canonicalURL": "/brands/jc-047-fscloud/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "FSCloud",
+      "FSCloud怎么样",
+      "FSCloud套餐价格",
+      "FSCloud怎么收费",
+      "FSCloud年付和月付区别",
+      "FSCloud有一次性流量包吗",
+      "FSCloud不限时套餐",
+      "FSCloud流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-048",
+    "canonicalURL": "/brands/jc-048/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "一元机场",
+      "一元机场怎么样",
+      "一元机场套餐价格",
+      "一元机场怎么收费",
+      "一元机场年付和月付区别",
+      "一元机场有一次性流量包吗",
+      "一元机场不限时套餐",
+      "一元机场流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-049",
+    "canonicalURL": "/brands/jc-049-mesl-cloud/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "MESL Cloud",
+      "MESL Cloud怎么样",
+      "MESL Cloud套餐价格",
+      "MESL Cloud怎么收费",
+      "MESL Cloud年付和月付区别",
+      "MESL Cloud有一次性流量包吗",
+      "MESL Cloud不限时套餐",
+      "MESL Cloud流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-050",
+    "canonicalURL": "/brands/jc-050-xfltd/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "XFLTD 养鸡场",
+      "XFLTD 养鸡场怎么样",
+      "XFLTD 养鸡场套餐价格",
+      "XFLTD 养鸡场怎么收费",
+      "XFLTD 养鸡场年付和月付区别",
+      "XFLTD 养鸡场有一次性流量包吗",
+      "XFLTD 养鸡场不限时套餐",
+      "XFLTD 养鸡场流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-051",
+    "canonicalURL": "/brands/jc-051/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "大哥云",
+      "大哥云怎么样",
+      "大哥云套餐价格",
+      "大哥云怎么收费",
+      "大哥云年付和月付区别",
+      "大哥云有一次性流量包吗",
+      "大哥云不限时套餐",
+      "大哥云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-052",
+    "canonicalURL": "/brands/jc-052-bitz-net/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "Bitz+Net",
+      "Bitz+Net怎么样",
+      "Bitz+Net套餐价格",
+      "Bitz+Net怎么收费",
+      "Bitz+Net年付和月付区别",
+      "Bitz+Net有一次性流量包吗",
+      "Bitz+Net不限时套餐",
+      "Bitz+Net流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-053",
+    "canonicalURL": "/brands/jc-053-cokecloud/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "CokeCloud",
+      "CokeCloud怎么样",
+      "CokeCloud套餐价格",
+      "CokeCloud怎么收费",
+      "CokeCloud年付和月付区别",
+      "CokeCloud有一次性流量包吗",
+      "CokeCloud不限时套餐",
+      "CokeCloud流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-054",
+    "canonicalURL": "/brands/jc-054-liltpupu/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "LiltPupu 千速喵",
+      "LiltPupu 千速喵怎么样",
+      "LiltPupu 千速喵套餐价格",
+      "LiltPupu 千速喵怎么收费",
+      "LiltPupu 千速喵年付和月付区别",
+      "LiltPupu 千速喵有一次性流量包吗",
+      "LiltPupu 千速喵不限时套餐",
+      "LiltPupu 千速喵流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-055",
+    "canonicalURL": "/brands/jc-055-ykkcloud/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "YkkCloud",
+      "YkkCloud怎么样",
+      "YkkCloud套餐价格",
+      "YkkCloud怎么收费",
+      "YkkCloud年付和月付区别",
+      "YkkCloud有一次性流量包吗",
+      "YkkCloud不限时套餐",
+      "YkkCloud流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-056",
+    "canonicalURL": "/brands/jc-056-catnet/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "CatNet",
+      "CatNet怎么样",
+      "CatNet套餐价格",
+      "CatNet怎么收费",
+      "CatNet年付和月付区别",
+      "CatNet有一次性流量包吗",
+      "CatNet不限时套餐",
+      "CatNet流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-057",
+    "canonicalURL": "/brands/jc-057/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "小鲤鱼",
+      "小鲤鱼怎么样",
+      "小鲤鱼套餐价格",
+      "小鲤鱼怎么收费",
+      "小鲤鱼年付和月付区别",
+      "小鲤鱼有一次性流量包吗",
+      "小鲤鱼不限时套餐",
+      "小鲤鱼流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-058",
+    "canonicalURL": "/brands/jc-058/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "雨燕云",
+      "雨燕云怎么样",
+      "雨燕云套餐价格",
+      "雨燕云怎么收费",
+      "雨燕云年付和月付区别",
+      "雨燕云有一次性流量包吗",
+      "雨燕云不限时套餐",
+      "雨燕云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-059",
+    "canonicalURL": "/brands/jc-059-bigme/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "BigME 大米机场",
+      "BigME 大米机场怎么样",
+      "BigME 大米机场套餐价格",
+      "BigME 大米机场怎么收费",
+      "BigME 大米机场年付和月付区别",
+      "BigME 大米机场有一次性流量包吗",
+      "BigME 大米机场不限时套餐",
+      "BigME 大米机场流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-060",
+    "canonicalURL": "/brands/jc-060-justmysocks/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "JustMySocks",
+      "JustMySocks怎么样",
+      "JustMySocks套餐价格",
+      "JustMySocks怎么收费",
+      "JustMySocks年付和月付区别",
+      "JustMySocks有一次性流量包吗",
+      "JustMySocks不限时套餐",
+      "JustMySocks流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-061",
+    "canonicalURL": "/brands/jc-061-taishan-net/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "TaiShan Net",
+      "TaiShan Net怎么样",
+      "TaiShan Net套餐价格",
+      "TaiShan Net怎么收费",
+      "TaiShan Net年付和月付区别",
+      "TaiShan Net有一次性流量包吗",
+      "TaiShan Net不限时套餐",
+      "TaiShan Net流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-062",
+    "canonicalURL": "/brands/jc-062-wgetcloud/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "WgetCloud",
+      "WgetCloud怎么样",
+      "WgetCloud套餐价格",
+      "WgetCloud怎么收费",
+      "WgetCloud年付和月付区别",
+      "WgetCloud有一次性流量包吗",
+      "WgetCloud不限时套餐",
+      "WgetCloud流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-063",
+    "canonicalURL": "/brands/jc-063/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "果粒橙",
+      "果粒橙怎么样",
+      "果粒橙套餐价格",
+      "果粒橙怎么收费",
+      "果粒橙年付和月付区别",
+      "果粒橙有一次性流量包吗",
+      "果粒橙不限时套餐",
+      "果粒橙流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-064",
+    "canonicalURL": "/brands/jc-064-cyberguard-cg/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "CyberGuard（CG 加速器）",
+      "CyberGuard（CG 加速器）怎么样",
+      "CyberGuard（CG 加速器）套餐价格",
+      "CyberGuard（CG 加速器）怎么收费",
+      "CyberGuard（CG 加速器）年付和月付区别",
+      "CyberGuard（CG 加速器）有一次性流量包吗",
+      "CyberGuard（CG 加速器）不限时套餐",
+      "CyberGuard（CG 加速器）流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-065",
+    "canonicalURL": "/brands/jc-065/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "一枝红杏",
+      "一枝红杏怎么样",
+      "一枝红杏套餐价格",
+      "一枝红杏怎么收费",
+      "一枝红杏年付和月付区别",
+      "一枝红杏有一次性流量包吗",
+      "一枝红杏不限时套餐",
+      "一枝红杏流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-066",
+    "canonicalURL": "/brands/jc-066-nexitally/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "Nexitally 奶昔",
+      "Nexitally 奶昔怎么样",
+      "Nexitally 奶昔套餐价格",
+      "Nexitally 奶昔怎么收费",
+      "Nexitally 奶昔年付和月付区别",
+      "Nexitally 奶昔有一次性流量包吗",
+      "Nexitally 奶昔不限时套餐",
+      "Nexitally 奶昔流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-067",
+    "canonicalURL": "/brands/jc-067-tag/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "TAG",
+      "TAG怎么样",
+      "TAG套餐价格",
+      "TAG怎么收费",
+      "TAG年付和月付区别",
+      "TAG有一次性流量包吗",
+      "TAG不限时套餐",
+      "TAG流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-068",
+    "canonicalURL": "/brands/jc-068-cylink/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "次元链接 Cylink",
+      "次元链接 Cylink怎么样",
+      "次元链接 Cylink套餐价格",
+      "次元链接 Cylink怎么收费",
+      "次元链接 Cylink年付和月付区别",
+      "次元链接 Cylink有一次性流量包吗",
+      "次元链接 Cylink不限时套餐",
+      "次元链接 Cylink流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-069",
+    "canonicalURL": "/brands/jc-069/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "青云梯",
+      "青云梯怎么样",
+      "青云梯套餐价格",
+      "青云梯怎么收费",
+      "青云梯年付和月付区别",
+      "青云梯有一次性流量包吗",
+      "青云梯不限时套餐",
+      "青云梯流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-070",
+    "canonicalURL": "/brands/jc-070-fastlink/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "FastLink",
+      "FastLink怎么样",
+      "FastLink套餐价格",
+      "FastLink怎么收费",
+      "FastLink年付和月付区别",
+      "FastLink有一次性流量包吗",
+      "FastLink不限时套餐",
+      "FastLink流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-071",
+    "canonicalURL": "/brands/jc-071-amytelecom/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "AmyTelecom",
+      "AmyTelecom怎么样",
+      "AmyTelecom套餐价格",
+      "AmyTelecom怎么收费",
+      "AmyTelecom年付和月付区别",
+      "AmyTelecom有一次性流量包吗",
+      "AmyTelecom不限时套餐",
+      "AmyTelecom流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-072",
+    "canonicalURL": "/brands/jc-072/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "狗狗加速",
+      "狗狗加速怎么样",
+      "狗狗加速套餐价格",
+      "狗狗加速怎么收费",
+      "狗狗加速年付和月付区别",
+      "狗狗加速有一次性流量包吗",
+      "狗狗加速不限时套餐",
+      "狗狗加速流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-073",
+    "canonicalURL": "/brands/jc-073-flowercloud/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "FlowerCloud",
+      "FlowerCloud怎么样",
+      "FlowerCloud套餐价格",
+      "FlowerCloud怎么收费",
+      "FlowerCloud年付和月付区别",
+      "FlowerCloud有一次性流量包吗",
+      "FlowerCloud不限时套餐",
+      "FlowerCloud流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-074",
+    "canonicalURL": "/brands/jc-074-ssrdog/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "SSRDOG",
+      "SSRDOG怎么样",
+      "SSRDOG套餐价格",
+      "SSRDOG怎么收费",
+      "SSRDOG年付和月付区别",
+      "SSRDOG有一次性流量包吗",
+      "SSRDOG不限时套餐",
+      "SSRDOG流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-075",
+    "canonicalURL": "/brands/jc-075/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "悠兔",
+      "悠兔怎么样",
+      "悠兔套餐价格",
+      "悠兔怎么收费",
+      "悠兔年付和月付区别",
+      "悠兔有一次性流量包吗",
+      "悠兔不限时套餐",
+      "悠兔流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-076",
+    "canonicalURL": "/brands/jc-076-infiniport/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "Infiniport",
+      "Infiniport怎么样",
+      "Infiniport套餐价格",
+      "Infiniport怎么收费",
+      "Infiniport年付和月付区别",
+      "Infiniport有一次性流量包吗",
+      "Infiniport不限时套餐",
+      "Infiniport流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-077",
+    "canonicalURL": "/brands/jc-077/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "泡泡狗",
+      "泡泡狗怎么样",
+      "泡泡狗套餐价格",
+      "泡泡狗怎么收费",
+      "泡泡狗年付和月付区别",
+      "泡泡狗有一次性流量包吗",
+      "泡泡狗不限时套餐",
+      "泡泡狗流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-078",
+    "canonicalURL": "/brands/jc-078-fatcat/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "FATCAT 肥猫云",
+      "FATCAT 肥猫云怎么样",
+      "FATCAT 肥猫云套餐价格",
+      "FATCAT 肥猫云怎么收费",
+      "FATCAT 肥猫云年付和月付区别",
+      "FATCAT 肥猫云有一次性流量包吗",
+      "FATCAT 肥猫云不限时套餐",
+      "FATCAT 肥猫云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-JC-079",
+    "canonicalURL": "/brands/jc-079/",
+    "keywordCount": 71,
+    "sampleKeywords": [
+      "飞机云",
+      "飞机云怎么样",
+      "飞机云套餐价格",
+      "飞机云怎么收费",
+      "飞机云年付和月付区别",
+      "飞机云有一次性流量包吗",
+      "飞机云不限时套餐",
+      "飞机云流量什么时候重置"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-windows",
+    "canonicalURL": "/clients/windows/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "Windows代理客户端推荐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-windows-ClashVergeRev",
+    "canonicalURL": "/clients/windows/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Windows Clash Verge Rev 软件怎么收费",
+      "Windows Clash Verge Rev 官方下载入口",
+      "Windows Clash Verge Rev 安装前检查",
+      "Windows Clash Verge Rev 内核区别",
+      "Windows Clash Verge Rev 订阅兼容",
+      "Windows Clash Verge Rev 多设备与权限",
+      "Windows Clash Verge Rev 值得买付费版吗",
+      "Windows Clash Verge Rev 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-windows-v2rayN",
+    "canonicalURL": "/clients/windows/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Windows v2rayN 软件怎么收费",
+      "Windows v2rayN 官方下载入口",
+      "Windows v2rayN 安装前检查",
+      "Windows v2rayN 内核区别",
+      "Windows v2rayN 订阅兼容",
+      "Windows v2rayN 多设备与权限",
+      "Windows v2rayN 值得买付费版吗",
+      "Windows v2rayN 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-windows-FlClash",
+    "canonicalURL": "/clients/windows/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Windows FlClash 软件怎么收费",
+      "Windows FlClash 官方下载入口",
+      "Windows FlClash 安装前检查",
+      "Windows FlClash 内核区别",
+      "Windows FlClash 订阅兼容",
+      "Windows FlClash 多设备与权限",
+      "Windows FlClash 值得买付费版吗",
+      "Windows FlClash 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-windows-Hiddify",
+    "canonicalURL": "/clients/windows/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Windows Hiddify 软件怎么收费",
+      "Windows Hiddify 官方下载入口",
+      "Windows Hiddify 安装前检查",
+      "Windows Hiddify 内核区别",
+      "Windows Hiddify 订阅兼容",
+      "Windows Hiddify 多设备与权限",
+      "Windows Hiddify 值得买付费版吗",
+      "Windows Hiddify 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-windows-Karing",
+    "canonicalURL": "/clients/windows/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Windows Karing 软件怎么收费",
+      "Windows Karing 官方下载入口",
+      "Windows Karing 安装前检查",
+      "Windows Karing 内核区别",
+      "Windows Karing 订阅兼容",
+      "Windows Karing 多设备与权限",
+      "Windows Karing 值得买付费版吗",
+      "Windows Karing 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-windows-ClashMi",
+    "canonicalURL": "/clients/windows/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Windows Clash Mi 软件怎么收费",
+      "Windows Clash Mi 官方下载入口",
+      "Windows Clash Mi 安装前检查",
+      "Windows Clash Mi 内核区别",
+      "Windows Clash Mi 订阅兼容",
+      "Windows Clash Mi 多设备与权限",
+      "Windows Clash Mi 值得买付费版吗",
+      "Windows Clash Mi 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-macos",
+    "canonicalURL": "/clients/macos/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "macOS代理客户端推荐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-macos-ClashVergeRev",
+    "canonicalURL": "/clients/macos/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "macOS Clash Verge Rev 软件怎么收费",
+      "macOS Clash Verge Rev 官方下载入口",
+      "macOS Clash Verge Rev 安装前检查",
+      "macOS Clash Verge Rev 内核区别",
+      "macOS Clash Verge Rev 订阅兼容",
+      "macOS Clash Verge Rev 多设备与权限",
+      "macOS Clash Verge Rev 值得买付费版吗",
+      "macOS Clash Verge Rev 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-macos-FlClash",
+    "canonicalURL": "/clients/macos/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "macOS FlClash 软件怎么收费",
+      "macOS FlClash 官方下载入口",
+      "macOS FlClash 安装前检查",
+      "macOS FlClash 内核区别",
+      "macOS FlClash 订阅兼容",
+      "macOS FlClash 多设备与权限",
+      "macOS FlClash 值得买付费版吗",
+      "macOS FlClash 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-macos-SurgeMac",
+    "canonicalURL": "/clients/macos/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "macOS Surge Mac 软件怎么收费",
+      "macOS Surge Mac 官方下载入口",
+      "macOS Surge Mac 安装前检查",
+      "macOS Surge Mac 内核区别",
+      "macOS Surge Mac 订阅兼容",
+      "macOS Surge Mac 多设备与权限",
+      "macOS Surge Mac 值得买付费版吗",
+      "macOS Surge Mac 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-macos-Hiddify",
+    "canonicalURL": "/clients/macos/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "macOS Hiddify 软件怎么收费",
+      "macOS Hiddify 官方下载入口",
+      "macOS Hiddify 安装前检查",
+      "macOS Hiddify 内核区别",
+      "macOS Hiddify 订阅兼容",
+      "macOS Hiddify 多设备与权限",
+      "macOS Hiddify 值得买付费版吗",
+      "macOS Hiddify 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-macos-ClashMi",
+    "canonicalURL": "/clients/macos/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "macOS Clash Mi 软件怎么收费",
+      "macOS Clash Mi 官方下载入口",
+      "macOS Clash Mi 安装前检查",
+      "macOS Clash Mi 内核区别",
+      "macOS Clash Mi 订阅兼容",
+      "macOS Clash Mi 多设备与权限",
+      "macOS Clash Mi 值得买付费版吗",
+      "macOS Clash Mi 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-macos-sing-boxformacOS",
+    "canonicalURL": "/clients/macos/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "macOS sing-box for macOS 软件怎么收费",
+      "macOS sing-box for macOS 官方下载入口",
+      "macOS sing-box for macOS 安装前检查",
+      "macOS sing-box for macOS 内核区别",
+      "macOS sing-box for macOS 订阅兼容",
+      "macOS sing-box for macOS 多设备与权限",
+      "macOS sing-box for macOS 值得买付费版吗",
+      "macOS sing-box for macOS 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-android",
+    "canonicalURL": "/clients/android/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "Android代理客户端推荐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-android-v2rayNG",
+    "canonicalURL": "/clients/android/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Android v2rayNG 软件怎么收费",
+      "Android v2rayNG 官方下载入口",
+      "Android v2rayNG 安装前检查",
+      "Android v2rayNG 内核区别",
+      "Android v2rayNG 订阅兼容",
+      "Android v2rayNG 多设备与权限",
+      "Android v2rayNG 值得买付费版吗",
+      "Android v2rayNG 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-android-FlClash",
+    "canonicalURL": "/clients/android/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Android FlClash 软件怎么收费",
+      "Android FlClash 官方下载入口",
+      "Android FlClash 安装前检查",
+      "Android FlClash 内核区别",
+      "Android FlClash 订阅兼容",
+      "Android FlClash 多设备与权限",
+      "Android FlClash 值得买付费版吗",
+      "Android FlClash 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-android-Karing",
+    "canonicalURL": "/clients/android/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Android Karing 软件怎么收费",
+      "Android Karing 官方下载入口",
+      "Android Karing 安装前检查",
+      "Android Karing 内核区别",
+      "Android Karing 订阅兼容",
+      "Android Karing 多设备与权限",
+      "Android Karing 值得买付费版吗",
+      "Android Karing 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-android-Hiddify",
+    "canonicalURL": "/clients/android/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Android Hiddify 软件怎么收费",
+      "Android Hiddify 官方下载入口",
+      "Android Hiddify 安装前检查",
+      "Android Hiddify 内核区别",
+      "Android Hiddify 订阅兼容",
+      "Android Hiddify 多设备与权限",
+      "Android Hiddify 值得买付费版吗",
+      "Android Hiddify 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-android-sing-boxforAndroid",
+    "canonicalURL": "/clients/android/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Android sing-box for Android 软件怎么收费",
+      "Android sing-box for Android 官方下载入口",
+      "Android sing-box for Android 安装前检查",
+      "Android sing-box for Android 内核区别",
+      "Android sing-box for Android 订阅兼容",
+      "Android sing-box for Android 多设备与权限",
+      "Android sing-box for Android 值得买付费版吗",
+      "Android sing-box for Android 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-android-NekoBox",
+    "canonicalURL": "/clients/android/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Android NekoBox 软件怎么收费",
+      "Android NekoBox 官方下载入口",
+      "Android NekoBox 安装前检查",
+      "Android NekoBox 内核区别",
+      "Android NekoBox 订阅兼容",
+      "Android NekoBox 多设备与权限",
+      "Android NekoBox 值得买付费版吗",
+      "Android NekoBox 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-ios",
+    "canonicalURL": "/clients/ios/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "iOS代理客户端推荐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-ios-Shadowrocket",
+    "canonicalURL": "/clients/ios/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "iOS Shadowrocket 软件怎么收费",
+      "iOS Shadowrocket 官方下载入口",
+      "iOS Shadowrocket 安装前检查",
+      "iOS Shadowrocket 内核区别",
+      "iOS Shadowrocket 订阅兼容",
+      "iOS Shadowrocket 多设备与权限",
+      "iOS Shadowrocket 值得买付费版吗",
+      "iOS Shadowrocket 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-ios-Stash",
+    "canonicalURL": "/clients/ios/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "iOS Stash 软件怎么收费",
+      "iOS Stash 官方下载入口",
+      "iOS Stash 安装前检查",
+      "iOS Stash 内核区别",
+      "iOS Stash 订阅兼容",
+      "iOS Stash 多设备与权限",
+      "iOS Stash 值得买付费版吗",
+      "iOS Stash 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-ios-QuantumultX",
+    "canonicalURL": "/clients/ios/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "iOS Quantumult X 软件怎么收费",
+      "iOS Quantumult X 官方下载入口",
+      "iOS Quantumult X 安装前检查",
+      "iOS Quantumult X 内核区别",
+      "iOS Quantumult X 订阅兼容",
+      "iOS Quantumult X 多设备与权限",
+      "iOS Quantumult X 值得买付费版吗",
+      "iOS Quantumult X 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-ios-Surge5",
+    "canonicalURL": "/clients/ios/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "iOS Surge 5 软件怎么收费",
+      "iOS Surge 5 官方下载入口",
+      "iOS Surge 5 安装前检查",
+      "iOS Surge 5 内核区别",
+      "iOS Surge 5 订阅兼容",
+      "iOS Surge 5 多设备与权限",
+      "iOS Surge 5 值得买付费版吗",
+      "iOS Surge 5 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-ios-sing-boxforiOS",
+    "canonicalURL": "/clients/ios/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "iOS sing-box for iOS 软件怎么收费",
+      "iOS sing-box for iOS 官方下载入口",
+      "iOS sing-box for iOS 安装前检查",
+      "iOS sing-box for iOS 内核区别",
+      "iOS sing-box for iOS 订阅兼容",
+      "iOS sing-box for iOS 多设备与权限",
+      "iOS sing-box for iOS 值得买付费版吗",
+      "iOS sing-box for iOS 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-ios-Streisand",
+    "canonicalURL": "/clients/ios/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "iOS Streisand 软件怎么收费",
+      "iOS Streisand 官方下载入口",
+      "iOS Streisand 安装前检查",
+      "iOS Streisand 内核区别",
+      "iOS Streisand 订阅兼容",
+      "iOS Streisand 多设备与权限",
+      "iOS Streisand 值得买付费版吗",
+      "iOS Streisand 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-linux",
+    "canonicalURL": "/clients/linux/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "Linux代理客户端推荐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-linux-ClashVergeRev",
+    "canonicalURL": "/clients/linux/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Linux Clash Verge Rev 软件怎么收费",
+      "Linux Clash Verge Rev 官方下载入口",
+      "Linux Clash Verge Rev 安装前检查",
+      "Linux Clash Verge Rev 内核区别",
+      "Linux Clash Verge Rev 订阅兼容",
+      "Linux Clash Verge Rev 多设备与权限",
+      "Linux Clash Verge Rev 值得买付费版吗",
+      "Linux Clash Verge Rev 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-linux-v2rayA",
+    "canonicalURL": "/clients/linux/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Linux v2rayA 软件怎么收费",
+      "Linux v2rayA 官方下载入口",
+      "Linux v2rayA 安装前检查",
+      "Linux v2rayA 内核区别",
+      "Linux v2rayA 订阅兼容",
+      "Linux v2rayA 多设备与权限",
+      "Linux v2rayA 值得买付费版吗",
+      "Linux v2rayA 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-linux-FlClash",
+    "canonicalURL": "/clients/linux/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Linux FlClash 软件怎么收费",
+      "Linux FlClash 官方下载入口",
+      "Linux FlClash 安装前检查",
+      "Linux FlClash 内核区别",
+      "Linux FlClash 订阅兼容",
+      "Linux FlClash 多设备与权限",
+      "Linux FlClash 值得买付费版吗",
+      "Linux FlClash 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-linux-Hiddify",
+    "canonicalURL": "/clients/linux/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Linux Hiddify 软件怎么收费",
+      "Linux Hiddify 官方下载入口",
+      "Linux Hiddify 安装前检查",
+      "Linux Hiddify 内核区别",
+      "Linux Hiddify 订阅兼容",
+      "Linux Hiddify 多设备与权限",
+      "Linux Hiddify 值得买付费版吗",
+      "Linux Hiddify 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-linux-sing-boxforDesktop",
+    "canonicalURL": "/clients/linux/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "Linux sing-box for Desktop 软件怎么收费",
+      "Linux sing-box for Desktop 官方下载入口",
+      "Linux sing-box for Desktop 安装前检查",
+      "Linux sing-box for Desktop 内核区别",
+      "Linux sing-box for Desktop 订阅兼容",
+      "Linux sing-box for Desktop 多设备与权限",
+      "Linux sing-box for Desktop 值得买付费版吗",
+      "Linux sing-box for Desktop 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-openwrt",
+    "canonicalURL": "/clients/openwrt/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "OpenWrt代理客户端推荐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-openwrt-OpenClash",
+    "canonicalURL": "/clients/openwrt/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "OpenWrt OpenClash 软件怎么收费",
+      "OpenWrt OpenClash 官方下载入口",
+      "OpenWrt OpenClash 安装前检查",
+      "OpenWrt OpenClash 内核区别",
+      "OpenWrt OpenClash 订阅兼容",
+      "OpenWrt OpenClash 多设备与权限",
+      "OpenWrt OpenClash 值得买付费版吗",
+      "OpenWrt OpenClash 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-openwrt-PassWall2",
+    "canonicalURL": "/clients/openwrt/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "OpenWrt PassWall2 软件怎么收费",
+      "OpenWrt PassWall2 官方下载入口",
+      "OpenWrt PassWall2 安装前检查",
+      "OpenWrt PassWall2 内核区别",
+      "OpenWrt PassWall2 订阅兼容",
+      "OpenWrt PassWall2 多设备与权限",
+      "OpenWrt PassWall2 值得买付费版吗",
+      "OpenWrt PassWall2 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-openwrt-Nikki",
+    "canonicalURL": "/clients/openwrt/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "OpenWrt Nikki 软件怎么收费",
+      "OpenWrt Nikki 官方下载入口",
+      "OpenWrt Nikki 安装前检查",
+      "OpenWrt Nikki 内核区别",
+      "OpenWrt Nikki 订阅兼容",
+      "OpenWrt Nikki 多设备与权限",
+      "OpenWrt Nikki 值得买付费版吗",
+      "OpenWrt Nikki 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAT-openwrt-HomeProxy",
+    "canonicalURL": "/clients/openwrt/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "OpenWrt HomeProxy 软件怎么收费",
+      "OpenWrt HomeProxy 官方下载入口",
+      "OpenWrt HomeProxy 安装前检查",
+      "OpenWrt HomeProxy 内核区别",
+      "OpenWrt HomeProxy 订阅兼容",
+      "OpenWrt HomeProxy 多设备与权限",
+      "OpenWrt HomeProxy 值得买付费版吗",
+      "OpenWrt HomeProxy 连接失败排查"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-10元以内-50GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内50GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-10元以内-50GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内50GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-10元以内-100GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内100GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-10元以内-100GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内100GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-10元以内-150GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内150GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-10元以内-150GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内150GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-10元以内-200GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内200GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-10元以内-200GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内200GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-10元以内-300GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内300GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-10元以内-300GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内300GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-10元以内-500GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内500GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-10元以内-500GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内500GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-10元以内-1TB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内1TB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-10元以内-1TB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "10元以内1TB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-15元左右-50GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右50GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-15元左右-50GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右50GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-15元左右-100GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右100GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-15元左右-100GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右100GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-15元左右-150GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右150GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-15元左右-150GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右150GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-15元左右-200GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右200GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-15元左右-200GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右200GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-15元左右-300GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右300GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-15元左右-300GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右300GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-15元左右-500GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右500GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-15元左右-500GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右500GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-15元左右-1TB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右1TB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-15元左右-1TB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "15元左右1TB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-20元以内-50GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内50GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-20元以内-50GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内50GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-20元以内-100GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内100GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-20元以内-100GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内100GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-20元以内-150GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内150GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-20元以内-150GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内150GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-20元以内-200GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内200GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-20元以内-200GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内200GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-20元以内-300GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内300GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-20元以内-300GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内300GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-20元以内-500GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内500GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-20元以内-500GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内500GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-20元以内-1TB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内1TB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-20元以内-1TB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "20元以内1TB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-25元档-50GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档50GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-25元档-50GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档50GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-25元档-100GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档100GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-25元档-100GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档100GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-25元档-150GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档150GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-25元档-150GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档150GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-25元档-200GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档200GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-25元档-200GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档200GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-25元档-300GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档300GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-25元档-300GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档300GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-25元档-500GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档500GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-25元档-500GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档500GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-25元档-1TB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档1TB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-25元档-1TB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "25元档1TB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-30元左右-50GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右50GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-30元左右-50GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右50GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-30元左右-100GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右100GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-30元左右-100GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右100GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-30元左右-150GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右150GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-30元左右-150GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右150GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-30元左右-200GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右200GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-30元左右-200GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右200GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-30元左右-300GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右300GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-30元左右-300GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右300GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-30元左右-500GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右500GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-30元左右-500GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右500GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-30元左右-1TB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右1TB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-30元左右-1TB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "30元左右1TB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-50元以内-50GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内50GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-50元以内-50GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内50GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-50元以内-100GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内100GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-50元以内-100GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内100GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-50元以内-150GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内150GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-50元以内-150GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内150GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-50元以内-200GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内200GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-50元以内-200GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内200GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-50元以内-300GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内300GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-50元以内-300GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内300GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-50元以内-500GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内500GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-50元以内-500GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内500GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-50元以内-1TB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内1TB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-50元以内-1TB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "50元以内1TB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-100元以内-50GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内50GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-100元以内-50GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内50GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-100元以内-100GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内100GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-100元以内-100GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内100GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-100元以内-150GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内150GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-100元以内-150GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内150GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-100元以内-200GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内200GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-100元以内-200GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内200GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-100元以内-300GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内300GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-100元以内-300GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内300GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-100元以内-500GB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内500GB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-100元以内-500GB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内500GB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-M-100元以内-1TB",
+    "canonicalURL": "/plans/monthly/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内1TB真实月付机场套餐"
+    ]
+  },
+  {
+    "clusterId": "CL-PLAN-O-100元以内-1TB",
+    "canonicalURL": "/plans/one-time/",
+    "keywordCount": 1,
+    "sampleKeywords": [
+      "100元以内1TB一次性不限时流量包"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-每周用2",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器每周用2天怎么选",
+      "回国加速器每周用2天怎么选",
+      "网络加速器每周用2天怎么选",
+      "机场套餐每周用2天怎么选",
+      "代理服务每周用2天怎么选",
+      "计时加速器每周用2天怎么选",
+      "包月加速器每周用2天怎么选",
+      "主机加速器每周用2天怎么选"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-每周用3",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器每周用3天划算吗",
+      "回国加速器每周用3天划算吗",
+      "网络加速器每周用3天划算吗",
+      "机场套餐每周用3天划算吗",
+      "代理服务每周用3天划算吗",
+      "计时加速器每周用3天划算吗",
+      "包月加速器每周用3天划算吗",
+      "主机加速器每周用3天划算吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-按小时暂",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器按小时暂停条件",
+      "回国加速器按小时暂停条件",
+      "网络加速器按小时暂停条件",
+      "机场套餐按小时暂停条件",
+      "代理服务按小时暂停条件",
+      "计时加速器按小时暂停条件",
+      "包月加速器按小时暂停条件",
+      "主机加速器按小时暂停条件"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-赠送时长",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器赠送时长能暂停吗",
+      "回国加速器赠送时长能暂停吗",
+      "网络加速器赠送时长能暂停吗",
+      "机场套餐赠送时长能暂停吗",
+      "代理服务赠送时长能暂停吗",
+      "计时加速器赠送时长能暂停吗",
+      "包月加速器赠送时长能暂停吗",
+      "主机加速器赠送时长能暂停吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-年付首付",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器年付首付和月均区别",
+      "回国加速器年付首付和月均区别",
+      "网络加速器年付首付和月均区别",
+      "机场套餐年付首付和月均区别",
+      "代理服务年付首付和月均区别",
+      "计时加速器年付首付和月均区别",
+      "包月加速器年付首付和月均区别",
+      "主机加速器年付首付和月均区别"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-自然月1",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器自然月1日和购买日刷新区别",
+      "回国加速器自然月1日和购买日刷新区别",
+      "网络加速器自然月1日和购买日刷新区别",
+      "机场套餐自然月1日和购买日刷新区别",
+      "代理服务自然月1日和购买日刷新区别",
+      "计时加速器自然月1日和购买日刷新区别",
+      "包月加速器自然月1日和购买日刷新区别",
+      "主机加速器自然月1日和购买日刷新区别"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-固定30",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器固定30天重置怎么算",
+      "回国加速器固定30天重置怎么算",
+      "网络加速器固定30天重置怎么算",
+      "机场套餐固定30天重置怎么算",
+      "代理服务固定30天重置怎么算",
+      "计时加速器固定30天重置怎么算",
+      "包月加速器固定30天重置怎么算",
+      "主机加速器固定30天重置怎么算"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-2倍流量",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器2倍流量倍率怎么算",
+      "回国加速器2倍流量倍率怎么算",
+      "网络加速器2倍流量倍率怎么算",
+      "机场套餐2倍流量倍率怎么算",
+      "代理服务2倍流量倍率怎么算",
+      "计时加速器2倍流量倍率怎么算",
+      "包月加速器2倍流量倍率怎么算",
+      "主机加速器2倍流量倍率怎么算"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-一次性流",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器一次性流量会过期吗",
+      "回国加速器一次性流量会过期吗",
+      "网络加速器一次性流量会过期吗",
+      "机场套餐一次性流量会过期吗",
+      "代理服务一次性流量会过期吗",
+      "计时加速器一次性流量会过期吗",
+      "包月加速器一次性流量会过期吗",
+      "主机加速器一次性流量会过期吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-0天未使",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器0天未使用成本怎么算",
+      "回国加速器0天未使用成本怎么算",
+      "网络加速器0天未使用成本怎么算",
+      "机场套餐0天未使用成本怎么算",
+      "代理服务0天未使用成本怎么算",
+      "计时加速器0天未使用成本怎么算",
+      "包月加速器0天未使用成本怎么算",
+      "主机加速器0天未使用成本怎么算"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-自动续费",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器自动续费关闭步骤",
+      "回国加速器自动续费关闭步骤",
+      "网络加速器自动续费关闭步骤",
+      "机场套餐自动续费关闭步骤",
+      "代理服务自动续费关闭步骤",
+      "计时加速器自动续费关闭步骤",
+      "包月加速器自动续费关闭步骤",
+      "主机加速器自动续费关闭步骤"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-App ",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器App Store订阅取消",
+      "回国加速器App Store订阅取消",
+      "网络加速器App Store订阅取消",
+      "机场套餐App Store订阅取消",
+      "代理服务App Store订阅取消",
+      "计时加速器App Store订阅取消",
+      "包月加速器App Store订阅取消",
+      "主机加速器App Store订阅取消"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-免费试用",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器免费试用避坑",
+      "回国加速器免费试用避坑",
+      "网络加速器免费试用避坑",
+      "机场套餐免费试用避坑",
+      "代理服务免费试用避坑",
+      "计时加速器免费试用避坑",
+      "包月加速器免费试用避坑",
+      "主机加速器免费试用避坑"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-不限设备",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器不限设备能合租吗",
+      "回国加速器不限设备能合租吗",
+      "网络加速器不限设备能合租吗",
+      "机场套餐不限设备能合租吗",
+      "代理服务不限设备能合租吗",
+      "计时加速器不限设备能合租吗",
+      "包月加速器不限设备能合租吗",
+      "主机加速器不限设备能合租吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-有必要买",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器有必要买吗自测",
+      "回国加速器有必要买吗自测",
+      "网络加速器有必要买吗自测",
+      "机场套餐有必要买吗自测",
+      "代理服务有必要买吗自测",
+      "计时加速器有必要买吗自测",
+      "包月加速器有必要买吗自测",
+      "主机加速器有必要买吗自测"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-网速快但",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器网速快但延迟高原因",
+      "回国加速器网速快但延迟高原因",
+      "网络加速器网速快但延迟高原因",
+      "机场套餐网速快但延迟高原因",
+      "代理服务网速快但延迟高原因",
+      "计时加速器网速快但延迟高原因",
+      "包月加速器网速快但延迟高原因",
+      "主机加速器网速快但延迟高原因"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-晚高峰2",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器晚高峰21点丢包排查",
+      "回国加速器晚高峰21点丢包排查",
+      "网络加速器晚高峰21点丢包排查",
+      "机场套餐晚高峰21点丢包排查",
+      "代理服务晚高峰21点丢包排查",
+      "计时加速器晚高峰21点丢包排查",
+      "包月加速器晚高峰21点丢包排查",
+      "主机加速器晚高峰21点丢包排查"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-抖动超过",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器抖动超过30ms怎么办",
+      "回国加速器抖动超过30ms怎么办",
+      "网络加速器抖动超过30ms怎么办",
+      "机场套餐抖动超过30ms怎么办",
+      "代理服务抖动超过30ms怎么办",
+      "计时加速器抖动超过30ms怎么办",
+      "包月加速器抖动超过30ms怎么办",
+      "主机加速器抖动超过30ms怎么办"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-4K视频",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器4K视频每小时耗多少流量",
+      "回国加速器4K视频每小时耗多少流量",
+      "网络加速器4K视频每小时耗多少流量",
+      "机场套餐4K视频每小时耗多少流量",
+      "代理服务4K视频每小时耗多少流量",
+      "计时加速器4K视频每小时耗多少流量",
+      "包月加速器4K视频每小时耗多少流量",
+      "主机加速器4K视频每小时耗多少流量"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-视频会议",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器视频会议上传带宽要求",
+      "回国加速器视频会议上传带宽要求",
+      "网络加速器视频会议上传带宽要求",
+      "机场套餐视频会议上传带宽要求",
+      "代理服务视频会议上传带宽要求",
+      "计时加速器视频会议上传带宽要求",
+      "包月加速器视频会议上传带宽要求",
+      "主机加速器视频会议上传带宽要求"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-直播推流",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器直播推流6000kbps要多少上行",
+      "回国加速器直播推流6000kbps要多少上行",
+      "网络加速器直播推流6000kbps要多少上行",
+      "机场套餐直播推流6000kbps要多少上行",
+      "代理服务直播推流6000kbps要多少上行",
+      "计时加速器直播推流6000kbps要多少上行",
+      "包月加速器直播推流6000kbps要多少上行",
+      "主机加速器直播推流6000kbps要多少上行"
+    ]
+  },
+  {
+    "clusterId": "CL-TASK-10GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "游戏加速器10GB文件上传多久",
+      "回国加速器10GB文件上传多久",
+      "网络加速器10GB文件上传多久",
+      "机场套餐10GB文件上传多久",
+      "代理服务10GB文件上传多久",
+      "计时加速器10GB文件上传多久",
+      "包月加速器10GB文件上传多久",
+      "主机加速器10GB文件上传多久"
+    ]
+  },
+  {
+    "clusterId": "CL-ENV-国内宽带",
+    "canonicalURL": "/tools/needs/",
+    "keywordCount": 120,
+    "sampleKeywords": [
+      "国内宽带游戏加速器每周用2天怎么选",
+      "国内宽带游戏加速器每周用3天划算吗",
+      "国内宽带游戏加速器按小时暂停条件",
+      "国内宽带游戏加速器赠送时长能暂停吗",
+      "国内宽带游戏加速器年付首付和月均区别",
+      "国内宽带游戏加速器自然月1日和购买日刷新区别",
+      "国内宽带游戏加速器固定30天重置怎么算",
+      "国内宽带游戏加速器2倍流量倍率怎么算"
+    ]
+  },
+  {
+    "clusterId": "CL-ENV-校园网",
+    "canonicalURL": "/tools/needs/",
+    "keywordCount": 120,
+    "sampleKeywords": [
+      "校园网游戏加速器每周用2天怎么选",
+      "校园网游戏加速器每周用3天划算吗",
+      "校园网游戏加速器按小时暂停条件",
+      "校园网游戏加速器赠送时长能暂停吗",
+      "校园网游戏加速器年付首付和月均区别",
+      "校园网游戏加速器自然月1日和购买日刷新区别",
+      "校园网游戏加速器固定30天重置怎么算",
+      "校园网游戏加速器2倍流量倍率怎么算"
+    ]
+  },
+  {
+    "clusterId": "CL-ENV-马来西亚华人",
+    "canonicalURL": "/tools/needs/",
+    "keywordCount": 120,
+    "sampleKeywords": [
+      "马来西亚华人游戏加速器每周用2天怎么选",
+      "马来西亚华人游戏加速器每周用3天划算吗",
+      "马来西亚华人游戏加速器按小时暂停条件",
+      "马来西亚华人游戏加速器赠送时长能暂停吗",
+      "马来西亚华人游戏加速器年付首付和月均区别",
+      "马来西亚华人游戏加速器自然月1日和购买日刷新区别",
+      "马来西亚华人游戏加速器固定30天重置怎么算",
+      "马来西亚华人游戏加速器2倍流量倍率怎么算"
+    ]
+  },
+  {
+    "clusterId": "CL-ENV-新加坡海外",
+    "canonicalURL": "/tools/needs/",
+    "keywordCount": 120,
+    "sampleKeywords": [
+      "新加坡海外游戏加速器每周用2天怎么选",
+      "新加坡海外游戏加速器每周用3天划算吗",
+      "新加坡海外游戏加速器按小时暂停条件",
+      "新加坡海外游戏加速器赠送时长能暂停吗",
+      "新加坡海外游戏加速器年付首付和月均区别",
+      "新加坡海外游戏加速器自然月1日和购买日刷新区别",
+      "新加坡海外游戏加速器固定30天重置怎么算",
+      "新加坡海外游戏加速器2倍流量倍率怎么算"
+    ]
+  },
+  {
+    "clusterId": "CL-ENV-北美留学",
+    "canonicalURL": "/tools/needs/",
+    "keywordCount": 120,
+    "sampleKeywords": [
+      "北美留学游戏加速器每周用2天怎么选",
+      "北美留学游戏加速器每周用3天划算吗",
+      "北美留学游戏加速器按小时暂停条件",
+      "北美留学游戏加速器赠送时长能暂停吗",
+      "北美留学游戏加速器年付首付和月均区别",
+      "北美留学游戏加速器自然月1日和购买日刷新区别",
+      "北美留学游戏加速器固定30天重置怎么算",
+      "北美留学游戏加速器2倍流量倍率怎么算"
+    ]
+  },
+  {
+    "clusterId": "CL-ENV-家庭光纤",
+    "canonicalURL": "/tools/needs/",
+    "keywordCount": 120,
+    "sampleKeywords": [
+      "家庭光纤游戏加速器每周用2天怎么选",
+      "家庭光纤游戏加速器每周用3天划算吗",
+      "家庭光纤游戏加速器按小时暂停条件",
+      "家庭光纤游戏加速器赠送时长能暂停吗",
+      "家庭光纤游戏加速器年付首付和月均区别",
+      "家庭光纤游戏加速器自然月1日和购买日刷新区别",
+      "家庭光纤游戏加速器固定30天重置怎么算",
+      "家庭光纤游戏加速器2倍流量倍率怎么算"
+    ]
+  },
+  {
+    "clusterId": "CL-ENV-5G手机热点",
+    "canonicalURL": "/tools/needs/",
+    "keywordCount": 120,
+    "sampleKeywords": [
+      "5G手机热点游戏加速器每周用2天怎么选",
+      "5G手机热点游戏加速器每周用3天划算吗",
+      "5G手机热点游戏加速器按小时暂停条件",
+      "5G手机热点游戏加速器赠送时长能暂停吗",
+      "5G手机热点游戏加速器年付首付和月均区别",
+      "5G手机热点游戏加速器自然月1日和购买日刷新区别",
+      "5G手机热点游戏加速器固定30天重置怎么算",
+      "5G手机热点游戏加速器2倍流量倍率怎么算"
+    ]
+  },
+  {
+    "clusterId": "CL-MAT-FPS射击游戏",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算FPS射击游戏游戏加速器怎么选",
+      "30元预算FPS射击游戏游戏加速器怎么选",
+      "50元预算FPS射击游戏游戏加速器怎么选",
+      "100元预算FPS射击游戏游戏加速器怎么选",
+      "150元预算FPS射击游戏游戏加速器怎么选",
+      "200元预算FPS射击游戏游戏加速器怎么选",
+      "月用50GBFPS射击游戏游戏加速器怎么选",
+      "月用100GBFPS射击游戏游戏加速器怎么选"
+    ]
+  },
+  {
+    "clusterId": "CL-MAT-MMO外服",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算MMO外服游戏加速器怎么选",
+      "30元预算MMO外服游戏加速器怎么选",
+      "50元预算MMO外服游戏加速器怎么选",
+      "100元预算MMO外服游戏加速器怎么选",
+      "150元预算MMO外服游戏加速器怎么选",
+      "200元预算MMO外服游戏加速器怎么选",
+      "月用50GBMMO外服游戏加速器怎么选",
+      "月用100GBMMO外服游戏加速器怎么选"
+    ]
+  },
+  {
+    "clusterId": "CL-MAT-Steam联机",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算Steam联机游戏加速器怎么选",
+      "30元预算Steam联机游戏加速器怎么选",
+      "50元预算Steam联机游戏加速器怎么选",
+      "100元预算Steam联机游戏加速器怎么选",
+      "150元预算Steam联机游戏加速器怎么选",
+      "200元预算Steam联机游戏加速器怎么选",
+      "月用50GBSteam联机游戏加速器怎么选",
+      "月用100GBSteam联机游戏加速器怎么选"
+    ]
+  },
+  {
+    "clusterId": "CL-MAT-Switch联机",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算Switch联机游戏加速器怎么选",
+      "30元预算Switch联机游戏加速器怎么选",
+      "50元预算Switch联机游戏加速器怎么选",
+      "100元预算Switch联机游戏加速器怎么选",
+      "150元预算Switch联机游戏加速器怎么选",
+      "200元预算Switch联机游戏加速器怎么选",
+      "月用50GBSwitch联机游戏加速器怎么选",
+      "月用100GBSwitch联机游戏加速器怎么选"
+    ]
+  },
+  {
+    "clusterId": "CL-MAT-PS5联机",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算PS5联机游戏加速器怎么选",
+      "30元预算PS5联机游戏加速器怎么选",
+      "50元预算PS5联机游戏加速器怎么选",
+      "100元预算PS5联机游戏加速器怎么选",
+      "150元预算PS5联机游戏加速器怎么选",
+      "200元预算PS5联机游戏加速器怎么选",
+      "月用50GBPS5联机游戏加速器怎么选",
+      "月用100GBPS5联机游戏加速器怎么选"
+    ]
+  },
+  {
+    "clusterId": "CL-MAT-Zoom国际会议",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算Zoom国际会议游戏加速器怎么选",
+      "30元预算Zoom国际会议游戏加速器怎么选",
+      "50元预算Zoom国际会议游戏加速器怎么选",
+      "100元预算Zoom国际会议游戏加速器怎么选",
+      "150元预算Zoom国际会议游戏加速器怎么选",
+      "200元预算Zoom国际会议游戏加速器怎么选",
+      "月用50GBZoom国际会议游戏加速器怎么选",
+      "月用100GBZoom国际会议游戏加速器怎么选"
+    ]
+  },
+  {
+    "clusterId": "CL-MAT-Teams办公",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算Teams办公游戏加速器怎么选",
+      "30元预算Teams办公游戏加速器怎么选",
+      "50元预算Teams办公游戏加速器怎么选",
+      "100元预算Teams办公游戏加速器怎么选",
+      "150元预算Teams办公游戏加速器怎么选",
+      "200元预算Teams办公游戏加速器怎么选",
+      "月用50GBTeams办公游戏加速器怎么选",
+      "月用100GBTeams办公游戏加速器怎么选"
+    ]
+  },
+  {
+    "clusterId": "CL-MAT-4K流媒体",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算4K流媒体游戏加速器怎么选",
+      "30元预算4K流媒体游戏加速器怎么选",
+      "50元预算4K流媒体游戏加速器怎么选",
+      "100元预算4K流媒体游戏加速器怎么选",
+      "150元预算4K流媒体游戏加速器怎么选",
+      "200元预算4K流媒体游戏加速器怎么选",
+      "月用50GB4K流媒体游戏加速器怎么选",
+      "月用100GB4K流媒体游戏加速器怎么选"
+    ]
+  },
+  {
+    "clusterId": "CL-MAT-OBS直播推流",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算OBS直播推流游戏加速器怎么选",
+      "30元预算OBS直播推流游戏加速器怎么选",
+      "50元预算OBS直播推流游戏加速器怎么选",
+      "100元预算OBS直播推流游戏加速器怎么选",
+      "150元预算OBS直播推流游戏加速器怎么选",
+      "200元预算OBS直播推流游戏加速器怎么选",
+      "月用50GBOBS直播推流游戏加速器怎么选",
+      "月用100GBOBS直播推流游戏加速器怎么选"
+    ]
+  },
+  {
+    "clusterId": "CL-MAT-AI视频上传",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算AI视频上传游戏加速器怎么选",
+      "30元预算AI视频上传游戏加速器怎么选",
+      "50元预算AI视频上传游戏加速器怎么选",
+      "100元预算AI视频上传游戏加速器怎么选",
+      "150元预算AI视频上传游戏加速器怎么选",
+      "200元预算AI视频上传游戏加速器怎么选",
+      "月用50GBAI视频上传游戏加速器怎么选",
+      "月用100GBAI视频上传游戏加速器怎么选"
+    ]
+  },
+  {
+    "clusterId": "CL-FREQ-每周2天",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算每周2天游戏加速器首付对比",
+      "30元预算每周2天游戏加速器首付对比",
+      "50元预算每周2天游戏加速器首付对比",
+      "100元预算每周2天游戏加速器首付对比",
+      "150元预算每周2天游戏加速器首付对比",
+      "200元预算每周2天游戏加速器首付对比",
+      "月用50GB每周2天游戏加速器首付对比",
+      "月用100GB每周2天游戏加速器首付对比"
+    ]
+  },
+  {
+    "clusterId": "CL-FREQ-周末玩家",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算周末玩家游戏加速器首付对比",
+      "30元预算周末玩家游戏加速器首付对比",
+      "50元预算周末玩家游戏加速器首付对比",
+      "100元预算周末玩家游戏加速器首付对比",
+      "150元预算周末玩家游戏加速器首付对比",
+      "200元预算周末玩家游戏加速器首付对比",
+      "月用50GB周末玩家游戏加速器首付对比",
+      "月用100GB周末玩家游戏加速器首付对比"
+    ]
+  },
+  {
+    "clusterId": "CL-FREQ-每天使用",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算每天使用游戏加速器首付对比",
+      "30元预算每天使用游戏加速器首付对比",
+      "50元预算每天使用游戏加速器首付对比",
+      "100元预算每天使用游戏加速器首付对比",
+      "150元预算每天使用游戏加速器首付对比",
+      "200元预算每天使用游戏加速器首付对比",
+      "月用50GB每天使用游戏加速器首付对比",
+      "月用100GB每天使用游戏加速器首付对比"
+    ]
+  },
+  {
+    "clusterId": "CL-FREQ-临时出差",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算临时出差游戏加速器首付对比",
+      "30元预算临时出差游戏加速器首付对比",
+      "50元预算临时出差游戏加速器首付对比",
+      "100元预算临时出差游戏加速器首付对比",
+      "150元预算临时出差游戏加速器首付对比",
+      "200元预算临时出差游戏加速器首付对比",
+      "月用50GB临时出差游戏加速器首付对比",
+      "月用100GB临时出差游戏加速器首付对比"
+    ]
+  },
+  {
+    "clusterId": "CL-FREQ-偶尔备用",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算偶尔备用游戏加速器首付对比",
+      "30元预算偶尔备用游戏加速器首付对比",
+      "50元预算偶尔备用游戏加速器首付对比",
+      "100元预算偶尔备用游戏加速器首付对比",
+      "150元预算偶尔备用游戏加速器首付对比",
+      "200元预算偶尔备用游戏加速器首付对比",
+      "月用50GB偶尔备用游戏加速器首付对比",
+      "月用100GB偶尔备用游戏加速器首付对比"
+    ]
+  },
+  {
+    "clusterId": "CL-FREQ-高频办公",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算高频办公游戏加速器首付对比",
+      "30元预算高频办公游戏加速器首付对比",
+      "50元预算高频办公游戏加速器首付对比",
+      "100元预算高频办公游戏加速器首付对比",
+      "150元预算高频办公游戏加速器首付对比",
+      "200元预算高频办公游戏加速器首付对比",
+      "月用50GB高频办公游戏加速器首付对比",
+      "月用100GB高频办公游戏加速器首付对比"
+    ]
+  },
+  {
+    "clusterId": "CL-FREQ-家庭多人",
+    "canonicalURL": "/tools/billing/",
+    "keywordCount": 100,
+    "sampleKeywords": [
+      "20元预算家庭多人游戏加速器首付对比",
+      "30元预算家庭多人游戏加速器首付对比",
+      "50元预算家庭多人游戏加速器首付对比",
+      "100元预算家庭多人游戏加速器首付对比",
+      "150元预算家庭多人游戏加速器首付对比",
+      "200元预算家庭多人游戏加速器首付对比",
+      "月用50GB家庭多人游戏加速器首付对比",
+      "月用100GB家庭多人游戏加速器首付对比"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-10元以内-FPS射击游戏",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "10元以内FPS射击游戏游戏加速器购前核对",
+      "10元以内FPS射击游戏回国加速器购前核对",
+      "10元以内FPS射击游戏网络加速器购前核对",
+      "10元以内FPS射击游戏机场套餐购前核对",
+      "10元以内FPS射击游戏代理服务购前核对",
+      "10元以内FPS射击游戏计时加速器购前核对",
+      "10元以内FPS射击游戏包月加速器购前核对",
+      "10元以内FPS射击游戏主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-10元以内-MMO外服",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "10元以内MMO外服游戏加速器购前核对",
+      "10元以内MMO外服回国加速器购前核对",
+      "10元以内MMO外服网络加速器购前核对",
+      "10元以内MMO外服机场套餐购前核对",
+      "10元以内MMO外服代理服务购前核对",
+      "10元以内MMO外服计时加速器购前核对",
+      "10元以内MMO外服包月加速器购前核对",
+      "10元以内MMO外服主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-10元以内-Steam联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "10元以内Steam联机游戏加速器购前核对",
+      "10元以内Steam联机回国加速器购前核对",
+      "10元以内Steam联机网络加速器购前核对",
+      "10元以内Steam联机机场套餐购前核对",
+      "10元以内Steam联机代理服务购前核对",
+      "10元以内Steam联机计时加速器购前核对",
+      "10元以内Steam联机包月加速器购前核对",
+      "10元以内Steam联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-10元以内-Switch联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "10元以内Switch联机游戏加速器购前核对",
+      "10元以内Switch联机回国加速器购前核对",
+      "10元以内Switch联机网络加速器购前核对",
+      "10元以内Switch联机机场套餐购前核对",
+      "10元以内Switch联机代理服务购前核对",
+      "10元以内Switch联机计时加速器购前核对",
+      "10元以内Switch联机包月加速器购前核对",
+      "10元以内Switch联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-10元以内-PS5联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "10元以内PS5联机游戏加速器购前核对",
+      "10元以内PS5联机回国加速器购前核对",
+      "10元以内PS5联机网络加速器购前核对",
+      "10元以内PS5联机机场套餐购前核对",
+      "10元以内PS5联机代理服务购前核对",
+      "10元以内PS5联机计时加速器购前核对",
+      "10元以内PS5联机包月加速器购前核对",
+      "10元以内PS5联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-10元以内-Zoom国际会议",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "10元以内Zoom国际会议游戏加速器购前核对",
+      "10元以内Zoom国际会议回国加速器购前核对",
+      "10元以内Zoom国际会议网络加速器购前核对",
+      "10元以内Zoom国际会议机场套餐购前核对",
+      "10元以内Zoom国际会议代理服务购前核对",
+      "10元以内Zoom国际会议计时加速器购前核对",
+      "10元以内Zoom国际会议包月加速器购前核对",
+      "10元以内Zoom国际会议主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-10元以内-Teams办公",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "10元以内Teams办公游戏加速器购前核对",
+      "10元以内Teams办公回国加速器购前核对",
+      "10元以内Teams办公网络加速器购前核对",
+      "10元以内Teams办公机场套餐购前核对",
+      "10元以内Teams办公代理服务购前核对",
+      "10元以内Teams办公计时加速器购前核对",
+      "10元以内Teams办公包月加速器购前核对",
+      "10元以内Teams办公主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-10元以内-4K流媒体",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "10元以内4K流媒体游戏加速器购前核对",
+      "10元以内4K流媒体回国加速器购前核对",
+      "10元以内4K流媒体网络加速器购前核对",
+      "10元以内4K流媒体机场套餐购前核对",
+      "10元以内4K流媒体代理服务购前核对",
+      "10元以内4K流媒体计时加速器购前核对",
+      "10元以内4K流媒体包月加速器购前核对",
+      "10元以内4K流媒体主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-10元以内-OBS直播推流",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "10元以内OBS直播推流游戏加速器购前核对",
+      "10元以内OBS直播推流回国加速器购前核对",
+      "10元以内OBS直播推流网络加速器购前核对",
+      "10元以内OBS直播推流机场套餐购前核对",
+      "10元以内OBS直播推流代理服务购前核对",
+      "10元以内OBS直播推流计时加速器购前核对",
+      "10元以内OBS直播推流包月加速器购前核对",
+      "10元以内OBS直播推流主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-10元以内-AI视频上传",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "10元以内AI视频上传游戏加速器购前核对",
+      "10元以内AI视频上传回国加速器购前核对",
+      "10元以内AI视频上传网络加速器购前核对",
+      "10元以内AI视频上传机场套餐购前核对",
+      "10元以内AI视频上传代理服务购前核对",
+      "10元以内AI视频上传计时加速器购前核对",
+      "10元以内AI视频上传包月加速器购前核对",
+      "10元以内AI视频上传主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-15元左右-FPS射击游戏",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "15元左右FPS射击游戏游戏加速器购前核对",
+      "15元左右FPS射击游戏回国加速器购前核对",
+      "15元左右FPS射击游戏网络加速器购前核对",
+      "15元左右FPS射击游戏机场套餐购前核对",
+      "15元左右FPS射击游戏代理服务购前核对",
+      "15元左右FPS射击游戏计时加速器购前核对",
+      "15元左右FPS射击游戏包月加速器购前核对",
+      "15元左右FPS射击游戏主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-15元左右-MMO外服",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "15元左右MMO外服游戏加速器购前核对",
+      "15元左右MMO外服回国加速器购前核对",
+      "15元左右MMO外服网络加速器购前核对",
+      "15元左右MMO外服机场套餐购前核对",
+      "15元左右MMO外服代理服务购前核对",
+      "15元左右MMO外服计时加速器购前核对",
+      "15元左右MMO外服包月加速器购前核对",
+      "15元左右MMO外服主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-15元左右-Steam联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "15元左右Steam联机游戏加速器购前核对",
+      "15元左右Steam联机回国加速器购前核对",
+      "15元左右Steam联机网络加速器购前核对",
+      "15元左右Steam联机机场套餐购前核对",
+      "15元左右Steam联机代理服务购前核对",
+      "15元左右Steam联机计时加速器购前核对",
+      "15元左右Steam联机包月加速器购前核对",
+      "15元左右Steam联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-15元左右-Switch联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "15元左右Switch联机游戏加速器购前核对",
+      "15元左右Switch联机回国加速器购前核对",
+      "15元左右Switch联机网络加速器购前核对",
+      "15元左右Switch联机机场套餐购前核对",
+      "15元左右Switch联机代理服务购前核对",
+      "15元左右Switch联机计时加速器购前核对",
+      "15元左右Switch联机包月加速器购前核对",
+      "15元左右Switch联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-15元左右-PS5联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "15元左右PS5联机游戏加速器购前核对",
+      "15元左右PS5联机回国加速器购前核对",
+      "15元左右PS5联机网络加速器购前核对",
+      "15元左右PS5联机机场套餐购前核对",
+      "15元左右PS5联机代理服务购前核对",
+      "15元左右PS5联机计时加速器购前核对",
+      "15元左右PS5联机包月加速器购前核对",
+      "15元左右PS5联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-15元左右-Zoom国际会议",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "15元左右Zoom国际会议游戏加速器购前核对",
+      "15元左右Zoom国际会议回国加速器购前核对",
+      "15元左右Zoom国际会议网络加速器购前核对",
+      "15元左右Zoom国际会议机场套餐购前核对",
+      "15元左右Zoom国际会议代理服务购前核对",
+      "15元左右Zoom国际会议计时加速器购前核对",
+      "15元左右Zoom国际会议包月加速器购前核对",
+      "15元左右Zoom国际会议主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-15元左右-Teams办公",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "15元左右Teams办公游戏加速器购前核对",
+      "15元左右Teams办公回国加速器购前核对",
+      "15元左右Teams办公网络加速器购前核对",
+      "15元左右Teams办公机场套餐购前核对",
+      "15元左右Teams办公代理服务购前核对",
+      "15元左右Teams办公计时加速器购前核对",
+      "15元左右Teams办公包月加速器购前核对",
+      "15元左右Teams办公主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-15元左右-4K流媒体",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "15元左右4K流媒体游戏加速器购前核对",
+      "15元左右4K流媒体回国加速器购前核对",
+      "15元左右4K流媒体网络加速器购前核对",
+      "15元左右4K流媒体机场套餐购前核对",
+      "15元左右4K流媒体代理服务购前核对",
+      "15元左右4K流媒体计时加速器购前核对",
+      "15元左右4K流媒体包月加速器购前核对",
+      "15元左右4K流媒体主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-15元左右-OBS直播推流",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "15元左右OBS直播推流游戏加速器购前核对",
+      "15元左右OBS直播推流回国加速器购前核对",
+      "15元左右OBS直播推流网络加速器购前核对",
+      "15元左右OBS直播推流机场套餐购前核对",
+      "15元左右OBS直播推流代理服务购前核对",
+      "15元左右OBS直播推流计时加速器购前核对",
+      "15元左右OBS直播推流包月加速器购前核对",
+      "15元左右OBS直播推流主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-15元左右-AI视频上传",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "15元左右AI视频上传游戏加速器购前核对",
+      "15元左右AI视频上传回国加速器购前核对",
+      "15元左右AI视频上传网络加速器购前核对",
+      "15元左右AI视频上传机场套餐购前核对",
+      "15元左右AI视频上传代理服务购前核对",
+      "15元左右AI视频上传计时加速器购前核对",
+      "15元左右AI视频上传包月加速器购前核对",
+      "15元左右AI视频上传主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-20元以内-FPS射击游戏",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "20元以内FPS射击游戏游戏加速器购前核对",
+      "20元以内FPS射击游戏回国加速器购前核对",
+      "20元以内FPS射击游戏网络加速器购前核对",
+      "20元以内FPS射击游戏机场套餐购前核对",
+      "20元以内FPS射击游戏代理服务购前核对",
+      "20元以内FPS射击游戏计时加速器购前核对",
+      "20元以内FPS射击游戏包月加速器购前核对",
+      "20元以内FPS射击游戏主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-20元以内-MMO外服",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "20元以内MMO外服游戏加速器购前核对",
+      "20元以内MMO外服回国加速器购前核对",
+      "20元以内MMO外服网络加速器购前核对",
+      "20元以内MMO外服机场套餐购前核对",
+      "20元以内MMO外服代理服务购前核对",
+      "20元以内MMO外服计时加速器购前核对",
+      "20元以内MMO外服包月加速器购前核对",
+      "20元以内MMO外服主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-20元以内-Steam联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "20元以内Steam联机游戏加速器购前核对",
+      "20元以内Steam联机回国加速器购前核对",
+      "20元以内Steam联机网络加速器购前核对",
+      "20元以内Steam联机机场套餐购前核对",
+      "20元以内Steam联机代理服务购前核对",
+      "20元以内Steam联机计时加速器购前核对",
+      "20元以内Steam联机包月加速器购前核对",
+      "20元以内Steam联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-20元以内-Switch联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "20元以内Switch联机游戏加速器购前核对",
+      "20元以内Switch联机回国加速器购前核对",
+      "20元以内Switch联机网络加速器购前核对",
+      "20元以内Switch联机机场套餐购前核对",
+      "20元以内Switch联机代理服务购前核对",
+      "20元以内Switch联机计时加速器购前核对",
+      "20元以内Switch联机包月加速器购前核对",
+      "20元以内Switch联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-20元以内-PS5联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "20元以内PS5联机游戏加速器购前核对",
+      "20元以内PS5联机回国加速器购前核对",
+      "20元以内PS5联机网络加速器购前核对",
+      "20元以内PS5联机机场套餐购前核对",
+      "20元以内PS5联机代理服务购前核对",
+      "20元以内PS5联机计时加速器购前核对",
+      "20元以内PS5联机包月加速器购前核对",
+      "20元以内PS5联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-20元以内-Zoom国际会议",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "20元以内Zoom国际会议游戏加速器购前核对",
+      "20元以内Zoom国际会议回国加速器购前核对",
+      "20元以内Zoom国际会议网络加速器购前核对",
+      "20元以内Zoom国际会议机场套餐购前核对",
+      "20元以内Zoom国际会议代理服务购前核对",
+      "20元以内Zoom国际会议计时加速器购前核对",
+      "20元以内Zoom国际会议包月加速器购前核对",
+      "20元以内Zoom国际会议主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-20元以内-Teams办公",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "20元以内Teams办公游戏加速器购前核对",
+      "20元以内Teams办公回国加速器购前核对",
+      "20元以内Teams办公网络加速器购前核对",
+      "20元以内Teams办公机场套餐购前核对",
+      "20元以内Teams办公代理服务购前核对",
+      "20元以内Teams办公计时加速器购前核对",
+      "20元以内Teams办公包月加速器购前核对",
+      "20元以内Teams办公主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-20元以内-4K流媒体",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "20元以内4K流媒体游戏加速器购前核对",
+      "20元以内4K流媒体回国加速器购前核对",
+      "20元以内4K流媒体网络加速器购前核对",
+      "20元以内4K流媒体机场套餐购前核对",
+      "20元以内4K流媒体代理服务购前核对",
+      "20元以内4K流媒体计时加速器购前核对",
+      "20元以内4K流媒体包月加速器购前核对",
+      "20元以内4K流媒体主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-20元以内-OBS直播推流",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "20元以内OBS直播推流游戏加速器购前核对",
+      "20元以内OBS直播推流回国加速器购前核对",
+      "20元以内OBS直播推流网络加速器购前核对",
+      "20元以内OBS直播推流机场套餐购前核对",
+      "20元以内OBS直播推流代理服务购前核对",
+      "20元以内OBS直播推流计时加速器购前核对",
+      "20元以内OBS直播推流包月加速器购前核对",
+      "20元以内OBS直播推流主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-20元以内-AI视频上传",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "20元以内AI视频上传游戏加速器购前核对",
+      "20元以内AI视频上传回国加速器购前核对",
+      "20元以内AI视频上传网络加速器购前核对",
+      "20元以内AI视频上传机场套餐购前核对",
+      "20元以内AI视频上传代理服务购前核对",
+      "20元以内AI视频上传计时加速器购前核对",
+      "20元以内AI视频上传包月加速器购前核对",
+      "20元以内AI视频上传主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-25元档-FPS射击游戏",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "25元档FPS射击游戏游戏加速器购前核对",
+      "25元档FPS射击游戏回国加速器购前核对",
+      "25元档FPS射击游戏网络加速器购前核对",
+      "25元档FPS射击游戏机场套餐购前核对",
+      "25元档FPS射击游戏代理服务购前核对",
+      "25元档FPS射击游戏计时加速器购前核对",
+      "25元档FPS射击游戏包月加速器购前核对",
+      "25元档FPS射击游戏主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-25元档-MMO外服",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "25元档MMO外服游戏加速器购前核对",
+      "25元档MMO外服回国加速器购前核对",
+      "25元档MMO外服网络加速器购前核对",
+      "25元档MMO外服机场套餐购前核对",
+      "25元档MMO外服代理服务购前核对",
+      "25元档MMO外服计时加速器购前核对",
+      "25元档MMO外服包月加速器购前核对",
+      "25元档MMO外服主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-25元档-Steam联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "25元档Steam联机游戏加速器购前核对",
+      "25元档Steam联机回国加速器购前核对",
+      "25元档Steam联机网络加速器购前核对",
+      "25元档Steam联机机场套餐购前核对",
+      "25元档Steam联机代理服务购前核对",
+      "25元档Steam联机计时加速器购前核对",
+      "25元档Steam联机包月加速器购前核对",
+      "25元档Steam联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-25元档-Switch联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "25元档Switch联机游戏加速器购前核对",
+      "25元档Switch联机回国加速器购前核对",
+      "25元档Switch联机网络加速器购前核对",
+      "25元档Switch联机机场套餐购前核对",
+      "25元档Switch联机代理服务购前核对",
+      "25元档Switch联机计时加速器购前核对",
+      "25元档Switch联机包月加速器购前核对",
+      "25元档Switch联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-25元档-PS5联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "25元档PS5联机游戏加速器购前核对",
+      "25元档PS5联机回国加速器购前核对",
+      "25元档PS5联机网络加速器购前核对",
+      "25元档PS5联机机场套餐购前核对",
+      "25元档PS5联机代理服务购前核对",
+      "25元档PS5联机计时加速器购前核对",
+      "25元档PS5联机包月加速器购前核对",
+      "25元档PS5联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-25元档-Zoom国际会议",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "25元档Zoom国际会议游戏加速器购前核对",
+      "25元档Zoom国际会议回国加速器购前核对",
+      "25元档Zoom国际会议网络加速器购前核对",
+      "25元档Zoom国际会议机场套餐购前核对",
+      "25元档Zoom国际会议代理服务购前核对",
+      "25元档Zoom国际会议计时加速器购前核对",
+      "25元档Zoom国际会议包月加速器购前核对",
+      "25元档Zoom国际会议主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-25元档-Teams办公",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "25元档Teams办公游戏加速器购前核对",
+      "25元档Teams办公回国加速器购前核对",
+      "25元档Teams办公网络加速器购前核对",
+      "25元档Teams办公机场套餐购前核对",
+      "25元档Teams办公代理服务购前核对",
+      "25元档Teams办公计时加速器购前核对",
+      "25元档Teams办公包月加速器购前核对",
+      "25元档Teams办公主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-25元档-4K流媒体",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "25元档4K流媒体游戏加速器购前核对",
+      "25元档4K流媒体回国加速器购前核对",
+      "25元档4K流媒体网络加速器购前核对",
+      "25元档4K流媒体机场套餐购前核对",
+      "25元档4K流媒体代理服务购前核对",
+      "25元档4K流媒体计时加速器购前核对",
+      "25元档4K流媒体包月加速器购前核对",
+      "25元档4K流媒体主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-25元档-OBS直播推流",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "25元档OBS直播推流游戏加速器购前核对",
+      "25元档OBS直播推流回国加速器购前核对",
+      "25元档OBS直播推流网络加速器购前核对",
+      "25元档OBS直播推流机场套餐购前核对",
+      "25元档OBS直播推流代理服务购前核对",
+      "25元档OBS直播推流计时加速器购前核对",
+      "25元档OBS直播推流包月加速器购前核对",
+      "25元档OBS直播推流主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-25元档-AI视频上传",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "25元档AI视频上传游戏加速器购前核对",
+      "25元档AI视频上传回国加速器购前核对",
+      "25元档AI视频上传网络加速器购前核对",
+      "25元档AI视频上传机场套餐购前核对",
+      "25元档AI视频上传代理服务购前核对",
+      "25元档AI视频上传计时加速器购前核对",
+      "25元档AI视频上传包月加速器购前核对",
+      "25元档AI视频上传主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-30元左右-FPS射击游戏",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "30元左右FPS射击游戏游戏加速器购前核对",
+      "30元左右FPS射击游戏回国加速器购前核对",
+      "30元左右FPS射击游戏网络加速器购前核对",
+      "30元左右FPS射击游戏机场套餐购前核对",
+      "30元左右FPS射击游戏代理服务购前核对",
+      "30元左右FPS射击游戏计时加速器购前核对",
+      "30元左右FPS射击游戏包月加速器购前核对",
+      "30元左右FPS射击游戏主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-30元左右-MMO外服",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "30元左右MMO外服游戏加速器购前核对",
+      "30元左右MMO外服回国加速器购前核对",
+      "30元左右MMO外服网络加速器购前核对",
+      "30元左右MMO外服机场套餐购前核对",
+      "30元左右MMO外服代理服务购前核对",
+      "30元左右MMO外服计时加速器购前核对",
+      "30元左右MMO外服包月加速器购前核对",
+      "30元左右MMO外服主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-30元左右-Steam联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "30元左右Steam联机游戏加速器购前核对",
+      "30元左右Steam联机回国加速器购前核对",
+      "30元左右Steam联机网络加速器购前核对",
+      "30元左右Steam联机机场套餐购前核对",
+      "30元左右Steam联机代理服务购前核对",
+      "30元左右Steam联机计时加速器购前核对",
+      "30元左右Steam联机包月加速器购前核对",
+      "30元左右Steam联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-30元左右-Switch联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "30元左右Switch联机游戏加速器购前核对",
+      "30元左右Switch联机回国加速器购前核对",
+      "30元左右Switch联机网络加速器购前核对",
+      "30元左右Switch联机机场套餐购前核对",
+      "30元左右Switch联机代理服务购前核对",
+      "30元左右Switch联机计时加速器购前核对",
+      "30元左右Switch联机包月加速器购前核对",
+      "30元左右Switch联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-30元左右-PS5联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "30元左右PS5联机游戏加速器购前核对",
+      "30元左右PS5联机回国加速器购前核对",
+      "30元左右PS5联机网络加速器购前核对",
+      "30元左右PS5联机机场套餐购前核对",
+      "30元左右PS5联机代理服务购前核对",
+      "30元左右PS5联机计时加速器购前核对",
+      "30元左右PS5联机包月加速器购前核对",
+      "30元左右PS5联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-30元左右-Zoom国际会议",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "30元左右Zoom国际会议游戏加速器购前核对",
+      "30元左右Zoom国际会议回国加速器购前核对",
+      "30元左右Zoom国际会议网络加速器购前核对",
+      "30元左右Zoom国际会议机场套餐购前核对",
+      "30元左右Zoom国际会议代理服务购前核对",
+      "30元左右Zoom国际会议计时加速器购前核对",
+      "30元左右Zoom国际会议包月加速器购前核对",
+      "30元左右Zoom国际会议主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-30元左右-Teams办公",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "30元左右Teams办公游戏加速器购前核对",
+      "30元左右Teams办公回国加速器购前核对",
+      "30元左右Teams办公网络加速器购前核对",
+      "30元左右Teams办公机场套餐购前核对",
+      "30元左右Teams办公代理服务购前核对",
+      "30元左右Teams办公计时加速器购前核对",
+      "30元左右Teams办公包月加速器购前核对",
+      "30元左右Teams办公主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-30元左右-4K流媒体",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "30元左右4K流媒体游戏加速器购前核对",
+      "30元左右4K流媒体回国加速器购前核对",
+      "30元左右4K流媒体网络加速器购前核对",
+      "30元左右4K流媒体机场套餐购前核对",
+      "30元左右4K流媒体代理服务购前核对",
+      "30元左右4K流媒体计时加速器购前核对",
+      "30元左右4K流媒体包月加速器购前核对",
+      "30元左右4K流媒体主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-30元左右-OBS直播推流",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "30元左右OBS直播推流游戏加速器购前核对",
+      "30元左右OBS直播推流回国加速器购前核对",
+      "30元左右OBS直播推流网络加速器购前核对",
+      "30元左右OBS直播推流机场套餐购前核对",
+      "30元左右OBS直播推流代理服务购前核对",
+      "30元左右OBS直播推流计时加速器购前核对",
+      "30元左右OBS直播推流包月加速器购前核对",
+      "30元左右OBS直播推流主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-30元左右-AI视频上传",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "30元左右AI视频上传游戏加速器购前核对",
+      "30元左右AI视频上传回国加速器购前核对",
+      "30元左右AI视频上传网络加速器购前核对",
+      "30元左右AI视频上传机场套餐购前核对",
+      "30元左右AI视频上传代理服务购前核对",
+      "30元左右AI视频上传计时加速器购前核对",
+      "30元左右AI视频上传包月加速器购前核对",
+      "30元左右AI视频上传主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-50元以内-FPS射击游戏",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "50元以内FPS射击游戏游戏加速器购前核对",
+      "50元以内FPS射击游戏回国加速器购前核对",
+      "50元以内FPS射击游戏网络加速器购前核对",
+      "50元以内FPS射击游戏机场套餐购前核对",
+      "50元以内FPS射击游戏代理服务购前核对",
+      "50元以内FPS射击游戏计时加速器购前核对",
+      "50元以内FPS射击游戏包月加速器购前核对",
+      "50元以内FPS射击游戏主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-50元以内-MMO外服",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "50元以内MMO外服游戏加速器购前核对",
+      "50元以内MMO外服回国加速器购前核对",
+      "50元以内MMO外服网络加速器购前核对",
+      "50元以内MMO外服机场套餐购前核对",
+      "50元以内MMO外服代理服务购前核对",
+      "50元以内MMO外服计时加速器购前核对",
+      "50元以内MMO外服包月加速器购前核对",
+      "50元以内MMO外服主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-50元以内-Steam联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "50元以内Steam联机游戏加速器购前核对",
+      "50元以内Steam联机回国加速器购前核对",
+      "50元以内Steam联机网络加速器购前核对",
+      "50元以内Steam联机机场套餐购前核对",
+      "50元以内Steam联机代理服务购前核对",
+      "50元以内Steam联机计时加速器购前核对",
+      "50元以内Steam联机包月加速器购前核对",
+      "50元以内Steam联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-50元以内-Switch联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "50元以内Switch联机游戏加速器购前核对",
+      "50元以内Switch联机回国加速器购前核对",
+      "50元以内Switch联机网络加速器购前核对",
+      "50元以内Switch联机机场套餐购前核对",
+      "50元以内Switch联机代理服务购前核对",
+      "50元以内Switch联机计时加速器购前核对",
+      "50元以内Switch联机包月加速器购前核对",
+      "50元以内Switch联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-50元以内-PS5联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "50元以内PS5联机游戏加速器购前核对",
+      "50元以内PS5联机回国加速器购前核对",
+      "50元以内PS5联机网络加速器购前核对",
+      "50元以内PS5联机机场套餐购前核对",
+      "50元以内PS5联机代理服务购前核对",
+      "50元以内PS5联机计时加速器购前核对",
+      "50元以内PS5联机包月加速器购前核对",
+      "50元以内PS5联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-50元以内-Zoom国际会议",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "50元以内Zoom国际会议游戏加速器购前核对",
+      "50元以内Zoom国际会议回国加速器购前核对",
+      "50元以内Zoom国际会议网络加速器购前核对",
+      "50元以内Zoom国际会议机场套餐购前核对",
+      "50元以内Zoom国际会议代理服务购前核对",
+      "50元以内Zoom国际会议计时加速器购前核对",
+      "50元以内Zoom国际会议包月加速器购前核对",
+      "50元以内Zoom国际会议主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-50元以内-Teams办公",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "50元以内Teams办公游戏加速器购前核对",
+      "50元以内Teams办公回国加速器购前核对",
+      "50元以内Teams办公网络加速器购前核对",
+      "50元以内Teams办公机场套餐购前核对",
+      "50元以内Teams办公代理服务购前核对",
+      "50元以内Teams办公计时加速器购前核对",
+      "50元以内Teams办公包月加速器购前核对",
+      "50元以内Teams办公主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-50元以内-4K流媒体",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "50元以内4K流媒体游戏加速器购前核对",
+      "50元以内4K流媒体回国加速器购前核对",
+      "50元以内4K流媒体网络加速器购前核对",
+      "50元以内4K流媒体机场套餐购前核对",
+      "50元以内4K流媒体代理服务购前核对",
+      "50元以内4K流媒体计时加速器购前核对",
+      "50元以内4K流媒体包月加速器购前核对",
+      "50元以内4K流媒体主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-50元以内-OBS直播推流",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "50元以内OBS直播推流游戏加速器购前核对",
+      "50元以内OBS直播推流回国加速器购前核对",
+      "50元以内OBS直播推流网络加速器购前核对",
+      "50元以内OBS直播推流机场套餐购前核对",
+      "50元以内OBS直播推流代理服务购前核对",
+      "50元以内OBS直播推流计时加速器购前核对",
+      "50元以内OBS直播推流包月加速器购前核对",
+      "50元以内OBS直播推流主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-50元以内-AI视频上传",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "50元以内AI视频上传游戏加速器购前核对",
+      "50元以内AI视频上传回国加速器购前核对",
+      "50元以内AI视频上传网络加速器购前核对",
+      "50元以内AI视频上传机场套餐购前核对",
+      "50元以内AI视频上传代理服务购前核对",
+      "50元以内AI视频上传计时加速器购前核对",
+      "50元以内AI视频上传包月加速器购前核对",
+      "50元以内AI视频上传主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-100元以内-FPS射击游戏",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "100元以内FPS射击游戏游戏加速器购前核对",
+      "100元以内FPS射击游戏回国加速器购前核对",
+      "100元以内FPS射击游戏网络加速器购前核对",
+      "100元以内FPS射击游戏机场套餐购前核对",
+      "100元以内FPS射击游戏代理服务购前核对",
+      "100元以内FPS射击游戏计时加速器购前核对",
+      "100元以内FPS射击游戏包月加速器购前核对",
+      "100元以内FPS射击游戏主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-100元以内-MMO外服",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "100元以内MMO外服游戏加速器购前核对",
+      "100元以内MMO外服回国加速器购前核对",
+      "100元以内MMO外服网络加速器购前核对",
+      "100元以内MMO外服机场套餐购前核对",
+      "100元以内MMO外服代理服务购前核对",
+      "100元以内MMO外服计时加速器购前核对",
+      "100元以内MMO外服包月加速器购前核对",
+      "100元以内MMO外服主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-100元以内-Steam联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "100元以内Steam联机游戏加速器购前核对",
+      "100元以内Steam联机回国加速器购前核对",
+      "100元以内Steam联机网络加速器购前核对",
+      "100元以内Steam联机机场套餐购前核对",
+      "100元以内Steam联机代理服务购前核对",
+      "100元以内Steam联机计时加速器购前核对",
+      "100元以内Steam联机包月加速器购前核对",
+      "100元以内Steam联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-100元以内-Switch联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "100元以内Switch联机游戏加速器购前核对",
+      "100元以内Switch联机回国加速器购前核对",
+      "100元以内Switch联机网络加速器购前核对",
+      "100元以内Switch联机机场套餐购前核对",
+      "100元以内Switch联机代理服务购前核对",
+      "100元以内Switch联机计时加速器购前核对",
+      "100元以内Switch联机包月加速器购前核对",
+      "100元以内Switch联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-100元以内-PS5联机",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "100元以内PS5联机游戏加速器购前核对",
+      "100元以内PS5联机回国加速器购前核对",
+      "100元以内PS5联机网络加速器购前核对",
+      "100元以内PS5联机机场套餐购前核对",
+      "100元以内PS5联机代理服务购前核对",
+      "100元以内PS5联机计时加速器购前核对",
+      "100元以内PS5联机包月加速器购前核对",
+      "100元以内PS5联机主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-100元以内-Zoom国际会议",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "100元以内Zoom国际会议游戏加速器购前核对",
+      "100元以内Zoom国际会议回国加速器购前核对",
+      "100元以内Zoom国际会议网络加速器购前核对",
+      "100元以内Zoom国际会议机场套餐购前核对",
+      "100元以内Zoom国际会议代理服务购前核对",
+      "100元以内Zoom国际会议计时加速器购前核对",
+      "100元以内Zoom国际会议包月加速器购前核对",
+      "100元以内Zoom国际会议主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-100元以内-Teams办公",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "100元以内Teams办公游戏加速器购前核对",
+      "100元以内Teams办公回国加速器购前核对",
+      "100元以内Teams办公网络加速器购前核对",
+      "100元以内Teams办公机场套餐购前核对",
+      "100元以内Teams办公代理服务购前核对",
+      "100元以内Teams办公计时加速器购前核对",
+      "100元以内Teams办公包月加速器购前核对",
+      "100元以内Teams办公主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-100元以内-4K流媒体",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "100元以内4K流媒体游戏加速器购前核对",
+      "100元以内4K流媒体回国加速器购前核对",
+      "100元以内4K流媒体网络加速器购前核对",
+      "100元以内4K流媒体机场套餐购前核对",
+      "100元以内4K流媒体代理服务购前核对",
+      "100元以内4K流媒体计时加速器购前核对",
+      "100元以内4K流媒体包月加速器购前核对",
+      "100元以内4K流媒体主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-100元以内-OBS直播推流",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "100元以内OBS直播推流游戏加速器购前核对",
+      "100元以内OBS直播推流回国加速器购前核对",
+      "100元以内OBS直播推流网络加速器购前核对",
+      "100元以内OBS直播推流机场套餐购前核对",
+      "100元以内OBS直播推流代理服务购前核对",
+      "100元以内OBS直播推流计时加速器购前核对",
+      "100元以内OBS直播推流包月加速器购前核对",
+      "100元以内OBS直播推流主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-CHK-100元以内-AI视频上传",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "100元以内AI视频上传游戏加速器购前核对",
+      "100元以内AI视频上传回国加速器购前核对",
+      "100元以内AI视频上传网络加速器购前核对",
+      "100元以内AI视频上传机场套餐购前核对",
+      "100元以内AI视频上传代理服务购前核对",
+      "100元以内AI视频上传计时加速器购前核对",
+      "100元以内AI视频上传包月加速器购前核对",
+      "100元以内AI视频上传主机加速器购前核对"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-国内宽带-50GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "国内宽带50GB游戏加速器够用吗",
+      "国内宽带50GB回国加速器够用吗",
+      "国内宽带50GB网络加速器够用吗",
+      "国内宽带50GB机场套餐够用吗",
+      "国内宽带50GB代理服务够用吗",
+      "国内宽带50GB计时加速器够用吗",
+      "国内宽带50GB包月加速器够用吗",
+      "国内宽带50GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-校园网-50GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "校园网50GB游戏加速器够用吗",
+      "校园网50GB回国加速器够用吗",
+      "校园网50GB网络加速器够用吗",
+      "校园网50GB机场套餐够用吗",
+      "校园网50GB代理服务够用吗",
+      "校园网50GB计时加速器够用吗",
+      "校园网50GB包月加速器够用吗",
+      "校园网50GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-马来西亚华人-50GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "马来西亚华人50GB游戏加速器够用吗",
+      "马来西亚华人50GB回国加速器够用吗",
+      "马来西亚华人50GB网络加速器够用吗",
+      "马来西亚华人50GB机场套餐够用吗",
+      "马来西亚华人50GB代理服务够用吗",
+      "马来西亚华人50GB计时加速器够用吗",
+      "马来西亚华人50GB包月加速器够用吗",
+      "马来西亚华人50GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-新加坡海外-50GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "新加坡海外50GB游戏加速器够用吗",
+      "新加坡海外50GB回国加速器够用吗",
+      "新加坡海外50GB网络加速器够用吗",
+      "新加坡海外50GB机场套餐够用吗",
+      "新加坡海外50GB代理服务够用吗",
+      "新加坡海外50GB计时加速器够用吗",
+      "新加坡海外50GB包月加速器够用吗",
+      "新加坡海外50GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-北美留学-50GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "北美留学50GB游戏加速器够用吗",
+      "北美留学50GB回国加速器够用吗",
+      "北美留学50GB网络加速器够用吗",
+      "北美留学50GB机场套餐够用吗",
+      "北美留学50GB代理服务够用吗",
+      "北美留学50GB计时加速器够用吗",
+      "北美留学50GB包月加速器够用吗",
+      "北美留学50GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-家庭光纤-50GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "家庭光纤50GB游戏加速器够用吗",
+      "家庭光纤50GB回国加速器够用吗",
+      "家庭光纤50GB网络加速器够用吗",
+      "家庭光纤50GB机场套餐够用吗",
+      "家庭光纤50GB代理服务够用吗",
+      "家庭光纤50GB计时加速器够用吗",
+      "家庭光纤50GB包月加速器够用吗",
+      "家庭光纤50GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-5G手机热点-50GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "5G手机热点50GB游戏加速器够用吗",
+      "5G手机热点50GB回国加速器够用吗",
+      "5G手机热点50GB网络加速器够用吗",
+      "5G手机热点50GB机场套餐够用吗",
+      "5G手机热点50GB代理服务够用吗",
+      "5G手机热点50GB计时加速器够用吗",
+      "5G手机热点50GB包月加速器够用吗",
+      "5G手机热点50GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-国内宽带-100GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "国内宽带100GB游戏加速器够用吗",
+      "国内宽带100GB回国加速器够用吗",
+      "国内宽带100GB网络加速器够用吗",
+      "国内宽带100GB机场套餐够用吗",
+      "国内宽带100GB代理服务够用吗",
+      "国内宽带100GB计时加速器够用吗",
+      "国内宽带100GB包月加速器够用吗",
+      "国内宽带100GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-校园网-100GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "校园网100GB游戏加速器够用吗",
+      "校园网100GB回国加速器够用吗",
+      "校园网100GB网络加速器够用吗",
+      "校园网100GB机场套餐够用吗",
+      "校园网100GB代理服务够用吗",
+      "校园网100GB计时加速器够用吗",
+      "校园网100GB包月加速器够用吗",
+      "校园网100GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-马来西亚华人-100GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "马来西亚华人100GB游戏加速器够用吗",
+      "马来西亚华人100GB回国加速器够用吗",
+      "马来西亚华人100GB网络加速器够用吗",
+      "马来西亚华人100GB机场套餐够用吗",
+      "马来西亚华人100GB代理服务够用吗",
+      "马来西亚华人100GB计时加速器够用吗",
+      "马来西亚华人100GB包月加速器够用吗",
+      "马来西亚华人100GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-新加坡海外-100GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "新加坡海外100GB游戏加速器够用吗",
+      "新加坡海外100GB回国加速器够用吗",
+      "新加坡海外100GB网络加速器够用吗",
+      "新加坡海外100GB机场套餐够用吗",
+      "新加坡海外100GB代理服务够用吗",
+      "新加坡海外100GB计时加速器够用吗",
+      "新加坡海外100GB包月加速器够用吗",
+      "新加坡海外100GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-北美留学-100GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "北美留学100GB游戏加速器够用吗",
+      "北美留学100GB回国加速器够用吗",
+      "北美留学100GB网络加速器够用吗",
+      "北美留学100GB机场套餐够用吗",
+      "北美留学100GB代理服务够用吗",
+      "北美留学100GB计时加速器够用吗",
+      "北美留学100GB包月加速器够用吗",
+      "北美留学100GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-家庭光纤-100GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "家庭光纤100GB游戏加速器够用吗",
+      "家庭光纤100GB回国加速器够用吗",
+      "家庭光纤100GB网络加速器够用吗",
+      "家庭光纤100GB机场套餐够用吗",
+      "家庭光纤100GB代理服务够用吗",
+      "家庭光纤100GB计时加速器够用吗",
+      "家庭光纤100GB包月加速器够用吗",
+      "家庭光纤100GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-5G手机热点-100GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "5G手机热点100GB游戏加速器够用吗",
+      "5G手机热点100GB回国加速器够用吗",
+      "5G手机热点100GB网络加速器够用吗",
+      "5G手机热点100GB机场套餐够用吗",
+      "5G手机热点100GB代理服务够用吗",
+      "5G手机热点100GB计时加速器够用吗",
+      "5G手机热点100GB包月加速器够用吗",
+      "5G手机热点100GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-国内宽带-150GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "国内宽带150GB游戏加速器够用吗",
+      "国内宽带150GB回国加速器够用吗",
+      "国内宽带150GB网络加速器够用吗",
+      "国内宽带150GB机场套餐够用吗",
+      "国内宽带150GB代理服务够用吗",
+      "国内宽带150GB计时加速器够用吗",
+      "国内宽带150GB包月加速器够用吗",
+      "国内宽带150GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-校园网-150GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "校园网150GB游戏加速器够用吗",
+      "校园网150GB回国加速器够用吗",
+      "校园网150GB网络加速器够用吗",
+      "校园网150GB机场套餐够用吗",
+      "校园网150GB代理服务够用吗",
+      "校园网150GB计时加速器够用吗",
+      "校园网150GB包月加速器够用吗",
+      "校园网150GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-马来西亚华人-150GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "马来西亚华人150GB游戏加速器够用吗",
+      "马来西亚华人150GB回国加速器够用吗",
+      "马来西亚华人150GB网络加速器够用吗",
+      "马来西亚华人150GB机场套餐够用吗",
+      "马来西亚华人150GB代理服务够用吗",
+      "马来西亚华人150GB计时加速器够用吗",
+      "马来西亚华人150GB包月加速器够用吗",
+      "马来西亚华人150GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-新加坡海外-150GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "新加坡海外150GB游戏加速器够用吗",
+      "新加坡海外150GB回国加速器够用吗",
+      "新加坡海外150GB网络加速器够用吗",
+      "新加坡海外150GB机场套餐够用吗",
+      "新加坡海外150GB代理服务够用吗",
+      "新加坡海外150GB计时加速器够用吗",
+      "新加坡海外150GB包月加速器够用吗",
+      "新加坡海外150GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-北美留学-150GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "北美留学150GB游戏加速器够用吗",
+      "北美留学150GB回国加速器够用吗",
+      "北美留学150GB网络加速器够用吗",
+      "北美留学150GB机场套餐够用吗",
+      "北美留学150GB代理服务够用吗",
+      "北美留学150GB计时加速器够用吗",
+      "北美留学150GB包月加速器够用吗",
+      "北美留学150GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-家庭光纤-150GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "家庭光纤150GB游戏加速器够用吗",
+      "家庭光纤150GB回国加速器够用吗",
+      "家庭光纤150GB网络加速器够用吗",
+      "家庭光纤150GB机场套餐够用吗",
+      "家庭光纤150GB代理服务够用吗",
+      "家庭光纤150GB计时加速器够用吗",
+      "家庭光纤150GB包月加速器够用吗",
+      "家庭光纤150GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-5G手机热点-150GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "5G手机热点150GB游戏加速器够用吗",
+      "5G手机热点150GB回国加速器够用吗",
+      "5G手机热点150GB网络加速器够用吗",
+      "5G手机热点150GB机场套餐够用吗",
+      "5G手机热点150GB代理服务够用吗",
+      "5G手机热点150GB计时加速器够用吗",
+      "5G手机热点150GB包月加速器够用吗",
+      "5G手机热点150GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-国内宽带-200GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "国内宽带200GB游戏加速器够用吗",
+      "国内宽带200GB回国加速器够用吗",
+      "国内宽带200GB网络加速器够用吗",
+      "国内宽带200GB机场套餐够用吗",
+      "国内宽带200GB代理服务够用吗",
+      "国内宽带200GB计时加速器够用吗",
+      "国内宽带200GB包月加速器够用吗",
+      "国内宽带200GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-校园网-200GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "校园网200GB游戏加速器够用吗",
+      "校园网200GB回国加速器够用吗",
+      "校园网200GB网络加速器够用吗",
+      "校园网200GB机场套餐够用吗",
+      "校园网200GB代理服务够用吗",
+      "校园网200GB计时加速器够用吗",
+      "校园网200GB包月加速器够用吗",
+      "校园网200GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-马来西亚华人-200GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "马来西亚华人200GB游戏加速器够用吗",
+      "马来西亚华人200GB回国加速器够用吗",
+      "马来西亚华人200GB网络加速器够用吗",
+      "马来西亚华人200GB机场套餐够用吗",
+      "马来西亚华人200GB代理服务够用吗",
+      "马来西亚华人200GB计时加速器够用吗",
+      "马来西亚华人200GB包月加速器够用吗",
+      "马来西亚华人200GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-新加坡海外-200GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "新加坡海外200GB游戏加速器够用吗",
+      "新加坡海外200GB回国加速器够用吗",
+      "新加坡海外200GB网络加速器够用吗",
+      "新加坡海外200GB机场套餐够用吗",
+      "新加坡海外200GB代理服务够用吗",
+      "新加坡海外200GB计时加速器够用吗",
+      "新加坡海外200GB包月加速器够用吗",
+      "新加坡海外200GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-北美留学-200GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "北美留学200GB游戏加速器够用吗",
+      "北美留学200GB回国加速器够用吗",
+      "北美留学200GB网络加速器够用吗",
+      "北美留学200GB机场套餐够用吗",
+      "北美留学200GB代理服务够用吗",
+      "北美留学200GB计时加速器够用吗",
+      "北美留学200GB包月加速器够用吗",
+      "北美留学200GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-家庭光纤-200GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "家庭光纤200GB游戏加速器够用吗",
+      "家庭光纤200GB回国加速器够用吗",
+      "家庭光纤200GB网络加速器够用吗",
+      "家庭光纤200GB机场套餐够用吗",
+      "家庭光纤200GB代理服务够用吗",
+      "家庭光纤200GB计时加速器够用吗",
+      "家庭光纤200GB包月加速器够用吗",
+      "家庭光纤200GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-5G手机热点-200GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "5G手机热点200GB游戏加速器够用吗",
+      "5G手机热点200GB回国加速器够用吗",
+      "5G手机热点200GB网络加速器够用吗",
+      "5G手机热点200GB机场套餐够用吗",
+      "5G手机热点200GB代理服务够用吗",
+      "5G手机热点200GB计时加速器够用吗",
+      "5G手机热点200GB包月加速器够用吗",
+      "5G手机热点200GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-国内宽带-300GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "国内宽带300GB游戏加速器够用吗",
+      "国内宽带300GB回国加速器够用吗",
+      "国内宽带300GB网络加速器够用吗",
+      "国内宽带300GB机场套餐够用吗",
+      "国内宽带300GB代理服务够用吗",
+      "国内宽带300GB计时加速器够用吗",
+      "国内宽带300GB包月加速器够用吗",
+      "国内宽带300GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-校园网-300GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "校园网300GB游戏加速器够用吗",
+      "校园网300GB回国加速器够用吗",
+      "校园网300GB网络加速器够用吗",
+      "校园网300GB机场套餐够用吗",
+      "校园网300GB代理服务够用吗",
+      "校园网300GB计时加速器够用吗",
+      "校园网300GB包月加速器够用吗",
+      "校园网300GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-马来西亚华人-300GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "马来西亚华人300GB游戏加速器够用吗",
+      "马来西亚华人300GB回国加速器够用吗",
+      "马来西亚华人300GB网络加速器够用吗",
+      "马来西亚华人300GB机场套餐够用吗",
+      "马来西亚华人300GB代理服务够用吗",
+      "马来西亚华人300GB计时加速器够用吗",
+      "马来西亚华人300GB包月加速器够用吗",
+      "马来西亚华人300GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-新加坡海外-300GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "新加坡海外300GB游戏加速器够用吗",
+      "新加坡海外300GB回国加速器够用吗",
+      "新加坡海外300GB网络加速器够用吗",
+      "新加坡海外300GB机场套餐够用吗",
+      "新加坡海外300GB代理服务够用吗",
+      "新加坡海外300GB计时加速器够用吗",
+      "新加坡海外300GB包月加速器够用吗",
+      "新加坡海外300GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-北美留学-300GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "北美留学300GB游戏加速器够用吗",
+      "北美留学300GB回国加速器够用吗",
+      "北美留学300GB网络加速器够用吗",
+      "北美留学300GB机场套餐够用吗",
+      "北美留学300GB代理服务够用吗",
+      "北美留学300GB计时加速器够用吗",
+      "北美留学300GB包月加速器够用吗",
+      "北美留学300GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-家庭光纤-300GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "家庭光纤300GB游戏加速器够用吗",
+      "家庭光纤300GB回国加速器够用吗",
+      "家庭光纤300GB网络加速器够用吗",
+      "家庭光纤300GB机场套餐够用吗",
+      "家庭光纤300GB代理服务够用吗",
+      "家庭光纤300GB计时加速器够用吗",
+      "家庭光纤300GB包月加速器够用吗",
+      "家庭光纤300GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-5G手机热点-300GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "5G手机热点300GB游戏加速器够用吗",
+      "5G手机热点300GB回国加速器够用吗",
+      "5G手机热点300GB网络加速器够用吗",
+      "5G手机热点300GB机场套餐够用吗",
+      "5G手机热点300GB代理服务够用吗",
+      "5G手机热点300GB计时加速器够用吗",
+      "5G手机热点300GB包月加速器够用吗",
+      "5G手机热点300GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-国内宽带-500GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "国内宽带500GB游戏加速器够用吗",
+      "国内宽带500GB回国加速器够用吗",
+      "国内宽带500GB网络加速器够用吗",
+      "国内宽带500GB机场套餐够用吗",
+      "国内宽带500GB代理服务够用吗",
+      "国内宽带500GB计时加速器够用吗",
+      "国内宽带500GB包月加速器够用吗",
+      "国内宽带500GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-校园网-500GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "校园网500GB游戏加速器够用吗",
+      "校园网500GB回国加速器够用吗",
+      "校园网500GB网络加速器够用吗",
+      "校园网500GB机场套餐够用吗",
+      "校园网500GB代理服务够用吗",
+      "校园网500GB计时加速器够用吗",
+      "校园网500GB包月加速器够用吗",
+      "校园网500GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-马来西亚华人-500GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "马来西亚华人500GB游戏加速器够用吗",
+      "马来西亚华人500GB回国加速器够用吗",
+      "马来西亚华人500GB网络加速器够用吗",
+      "马来西亚华人500GB机场套餐够用吗",
+      "马来西亚华人500GB代理服务够用吗",
+      "马来西亚华人500GB计时加速器够用吗",
+      "马来西亚华人500GB包月加速器够用吗",
+      "马来西亚华人500GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-新加坡海外-500GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "新加坡海外500GB游戏加速器够用吗",
+      "新加坡海外500GB回国加速器够用吗",
+      "新加坡海外500GB网络加速器够用吗",
+      "新加坡海外500GB机场套餐够用吗",
+      "新加坡海外500GB代理服务够用吗",
+      "新加坡海外500GB计时加速器够用吗",
+      "新加坡海外500GB包月加速器够用吗",
+      "新加坡海外500GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-北美留学-500GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "北美留学500GB游戏加速器够用吗",
+      "北美留学500GB回国加速器够用吗",
+      "北美留学500GB网络加速器够用吗",
+      "北美留学500GB机场套餐够用吗",
+      "北美留学500GB代理服务够用吗",
+      "北美留学500GB计时加速器够用吗",
+      "北美留学500GB包月加速器够用吗",
+      "北美留学500GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-家庭光纤-500GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "家庭光纤500GB游戏加速器够用吗",
+      "家庭光纤500GB回国加速器够用吗",
+      "家庭光纤500GB网络加速器够用吗",
+      "家庭光纤500GB机场套餐够用吗",
+      "家庭光纤500GB代理服务够用吗",
+      "家庭光纤500GB计时加速器够用吗",
+      "家庭光纤500GB包月加速器够用吗",
+      "家庭光纤500GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-5G手机热点-500GB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "5G手机热点500GB游戏加速器够用吗",
+      "5G手机热点500GB回国加速器够用吗",
+      "5G手机热点500GB网络加速器够用吗",
+      "5G手机热点500GB机场套餐够用吗",
+      "5G手机热点500GB代理服务够用吗",
+      "5G手机热点500GB计时加速器够用吗",
+      "5G手机热点500GB包月加速器够用吗",
+      "5G手机热点500GB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-国内宽带-1TB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "国内宽带1TB游戏加速器够用吗",
+      "国内宽带1TB回国加速器够用吗",
+      "国内宽带1TB网络加速器够用吗",
+      "国内宽带1TB机场套餐够用吗",
+      "国内宽带1TB代理服务够用吗",
+      "国内宽带1TB计时加速器够用吗",
+      "国内宽带1TB包月加速器够用吗",
+      "国内宽带1TB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-校园网-1TB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "校园网1TB游戏加速器够用吗",
+      "校园网1TB回国加速器够用吗",
+      "校园网1TB网络加速器够用吗",
+      "校园网1TB机场套餐够用吗",
+      "校园网1TB代理服务够用吗",
+      "校园网1TB计时加速器够用吗",
+      "校园网1TB包月加速器够用吗",
+      "校园网1TB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-马来西亚华人-1TB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "马来西亚华人1TB游戏加速器够用吗",
+      "马来西亚华人1TB回国加速器够用吗",
+      "马来西亚华人1TB网络加速器够用吗",
+      "马来西亚华人1TB机场套餐够用吗",
+      "马来西亚华人1TB代理服务够用吗",
+      "马来西亚华人1TB计时加速器够用吗",
+      "马来西亚华人1TB包月加速器够用吗",
+      "马来西亚华人1TB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-新加坡海外-1TB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "新加坡海外1TB游戏加速器够用吗",
+      "新加坡海外1TB回国加速器够用吗",
+      "新加坡海外1TB网络加速器够用吗",
+      "新加坡海外1TB机场套餐够用吗",
+      "新加坡海外1TB代理服务够用吗",
+      "新加坡海外1TB计时加速器够用吗",
+      "新加坡海外1TB包月加速器够用吗",
+      "新加坡海外1TB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-北美留学-1TB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "北美留学1TB游戏加速器够用吗",
+      "北美留学1TB回国加速器够用吗",
+      "北美留学1TB网络加速器够用吗",
+      "北美留学1TB机场套餐够用吗",
+      "北美留学1TB代理服务够用吗",
+      "北美留学1TB计时加速器够用吗",
+      "北美留学1TB包月加速器够用吗",
+      "北美留学1TB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-家庭光纤-1TB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "家庭光纤1TB游戏加速器够用吗",
+      "家庭光纤1TB回国加速器够用吗",
+      "家庭光纤1TB网络加速器够用吗",
+      "家庭光纤1TB机场套餐够用吗",
+      "家庭光纤1TB代理服务够用吗",
+      "家庭光纤1TB计时加速器够用吗",
+      "家庭光纤1TB包月加速器够用吗",
+      "家庭光纤1TB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-TRF-5G手机热点-1TB",
+    "canonicalURL": "/billing/",
+    "keywordCount": 10,
+    "sampleKeywords": [
+      "5G手机热点1TB游戏加速器够用吗",
+      "5G手机热点1TB回国加速器够用吗",
+      "5G手机热点1TB网络加速器够用吗",
+      "5G手机热点1TB机场套餐够用吗",
+      "5G手机热点1TB代理服务够用吗",
+      "5G手机热点1TB计时加速器够用吗",
+      "5G手机热点1TB包月加速器够用吗",
+      "5G手机热点1TB主机加速器够用吗"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-01",
+    "canonicalURL": "/vpn-vs-accelerator/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Jichang 机场拼音",
+      "Jichang 是什么意思",
+      "Airport 航空机场",
+      "Airport 是什么意思",
+      "VPN 虚拟专用网络",
+      "VPN 是什么意思",
+      "Proxy 网络代理",
+      "Proxy 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-02",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Guide 指南",
+      "Guide 是什么意思",
+      "Review 评测",
+      "Review 是什么意思",
+      "Rank 名次或排名",
+      "Rank 是什么意思",
+      "Ranking 排名或榜单",
+      "Ranking 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-03",
+    "canonicalURL": "/billing/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Price 价格",
+      "Price 是什么意思",
+      "Value 性价比或价值",
+      "Value 是什么意思",
+      "Budget 预算",
+      "Budget 是什么意思",
+      "Deals 优惠信息",
+      "Deals 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-04",
+    "canonicalURL": "/quality/speed/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Speed 速度",
+      "Speed 是什么意思",
+      "Fast 快速的",
+      "Fast 是什么意思",
+      "Stable 稳定的",
+      "Stable 是什么意思",
+      "Turbo 涡轮增压，借指加速",
+      "Turbo 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-05",
+    "canonicalURL": "/brands/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Nova 新星",
+      "Nova 是什么意思",
+      "NovaCloud 新星云，组合示例",
+      "NovaCloud 是什么意思",
+      "Nexus 连接枢纽",
+      "Nexus 是什么意思",
+      "Orbit 轨道",
+      "Orbit 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-06",
+    "canonicalURL": "/gaming/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Ultra 超级",
+      "Ultra 是什么意思",
+      "Hyper 超强",
+      "Hyper 是什么意思",
+      "Max 最大值",
+      "Max 是什么意思",
+      "Pro 专业版",
+      "Pro 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-07",
+    "canonicalURL": "/quality/speed/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Test 测试",
+      "Test 是什么意思",
+      "Research 研究",
+      "Research 是什么意思",
+      "Benchmark 基准测试",
+      "Benchmark 是什么意思",
+      "Monitor 监测或监视器",
+      "Monitor 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-08",
+    "canonicalURL": "/return/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "World 世界",
+      "World 是什么意思",
+      "Globe 地球",
+      "Globe 是什么意思",
+      "International 国际的",
+      "International 是什么意思",
+      "Fiber 光纤",
+      "Fiber 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-09",
+    "canonicalURL": "/tools/needs/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Nav 导航简称",
+      "Nav 是什么意思",
+      "Directory 分类目录",
+      "Directory 是什么意思",
+      "Atlas 图集或地图集",
+      "Atlas 是什么意思",
+      "Map 地图",
+      "Map 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-10",
+    "canonicalURL": "/billing/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Monthly 月付或每月",
+      "Monthly 是什么意思",
+      "Quarterly 季付或每季",
+      "Quarterly 是什么意思",
+      "Annual 年度的",
+      "Annual 是什么意思",
+      "Billing Cycle 账期",
+      "Billing Cycle 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-11",
+    "canonicalURL": "/clients/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Setup 初始设置",
+      "Setup 是什么意思",
+      "Install 安装",
+      "Install 是什么意思",
+      "Config 配置简称",
+      "Config 是什么意思",
+      "Profile 配置文件",
+      "Profile 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-12",
+    "canonicalURL": "/research/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Report 报告",
+      "Report 是什么意思",
+      "Methodology 研究方法",
+      "Methodology 是什么意思",
+      "Dataset 数据集",
+      "Dataset 是什么意思",
+      "Sample 样本",
+      "Sample 是什么意思"
+    ]
+  },
+  {
+    "clusterId": "CL-LEX-13",
+    "canonicalURL": "/recommend/",
+    "keywordCount": 32,
+    "sampleKeywords": [
+      "Tizi 梯子",
+      "Tizi 是什么意思",
+      "Yun 云",
+      "Yun 是什么意思",
+      "Jiedian 节点",
+      "Jiedian 是什么意思",
+      "Xianlu 线路",
+      "Xianlu 是什么意思"
+    ]
+  }
+]

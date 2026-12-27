@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-preview/
+dist-production/
+.astro/
+.DS_Store
+*.log
+.env
+.env.*
+private-release/
+screenshots/
+test-results/
+playwright-report/
+data-private/raw/
+data-private/audit/
+*.zip

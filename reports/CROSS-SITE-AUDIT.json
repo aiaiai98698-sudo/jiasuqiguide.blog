@@ -1,0 +1,5 @@
+{
+  "status": "NOT_RUN_NO_OTHER_SITE_CORPUS",
+  "note": "其他 5 个规划站点尚未提供真实线上正文语料，故跨站正文哈希与 TF-IDF 查重如实标为 NOT_RUN；已完成意图边界与 URL 归属登记。",
+  "reviewedAt": "2026-12-27"
+}

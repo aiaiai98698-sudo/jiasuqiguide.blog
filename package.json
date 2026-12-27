@@ -1,0 +1,63 @@
+{
+  "name": "jiasuqiguide-blog",
+  "version": "4.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1 --port 4321",
+    "check": "astro check && tsc --noEmit",
+    "test": "vitest run",
+    "data:import": "tsx scripts/data-import.ts",
+    "lexicon:import": "tsx scripts/lexicon-import.ts",
+    "lexicon:audit": "tsx scripts/lexicon-audit.ts",
+    "data:validate": "tsx scripts/data-validate.ts",
+    "data:audit": "tsx scripts/data-audit.ts",
+    "research:recalculate": "tsx scripts/research-recalculate.ts",
+    "billing:test": "vitest run tests/billing.test.ts",
+    "experience:test": "vitest run tests/experience.test.ts",
+    "serp:import": "tsx scripts/serp-tools.ts import",
+    "serp:diff": "tsx scripts/serp-tools.ts diff",
+    "keywords:discover": "tsx scripts/keywords-tools.ts discover",
+    "keywords:cluster": "tsx scripts/keywords-tools.ts cluster",
+    "keywords:audit": "tsx scripts/keywords-tools.ts audit",
+    "pages:matrix": "tsx scripts/pages-tools.ts matrix",
+    "pages:upgrade-plan": "tsx scripts/pages-tools.ts upgrade-plan",
+    "content:count": "tsx scripts/content-tools.ts count",
+    "content:audit": "tsx scripts/content-tools.ts audit",
+    "links:recommend": "tsx scripts/links-tools.ts recommend",
+    "links:graph": "tsx scripts/links-tools.ts graph",
+    "links:audit": "tsx scripts/links-tools.ts audit",
+    "links:official": "tsx scripts/check-official-links.ts",
+    "og:generate": "tsx scripts/generate-og-cards.ts",
+    "seo:audit": "tsx scripts/seo-audit.ts",
+    "privacy:audit": "tsx scripts/privacy-audit.ts",
+    "build": "astro build && npm run search:index",
+    "build:preview": "INDEXABLE=false SITE_ENV=preview astro build --outDir dist-preview && npx pagefind --site dist-preview --output-subdir pagefind",
+    "build:production": "INDEXABLE=true SITE_ENV=production astro build --outDir dist && npx pagefind --site dist --output-subdir pagefind",
+    "search:index": "npx pagefind --site dist --output-subdir pagefind",
+    "test:e2e": "tsx scripts/e2e-verify.ts",
+    "growth:weekly": "tsx scripts/growth-weekly.ts --offline",
+    "knowledge:build": "tsx scripts/build-knowledge-assets.ts",
+    "v3:audit": "tsx scripts/v3-upgrade-audit.ts",
+    "apache:verify": "tsx scripts/apache-verify.ts",
+    "release:check": "tsx scripts/release-check.ts",
+    "indexnow": "tsx scripts/indexnow.ts --dry-run"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/mdx": "^8.2.1",
+    "astro": "^7.5.3",
+    "pagefind": "^1.6.0",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}

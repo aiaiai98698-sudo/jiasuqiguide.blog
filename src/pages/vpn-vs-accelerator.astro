@@ -1,0 +1,103 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '选购指南', href: '/recommend/' },
+  { name: 'VPN区别', href: '/vpn-vs-accelerator/' },
+];
+
+const faqs = [
+  {
+    question: '游戏加速器、商业 VPN、代理软件和机场服务是同一种东西吗？',
+    answer: '不是。代理软件（如 Clash Verge Rev、v2rayN）只是本地配置工具，不含节点；机场服务提供按流量或周期计费的代理节点订阅；游戏加速器专注特定游戏进程与区服的 UDP 路由优化；商业 VPN 侧重系统级加密隧道。四者在用途、计费和配置门槛上明显不同。',
+  },
+  {
+    question: '买了付费代理客户端（例如 Shadowrocket）还需要买节点或加速服务吗？',
+    answer: '需要。付费客户端软件只收取一次性或订阅软件授权费，软件内部不包含任何可用线路或流量，必须配合自有合规网络节点配置使用。',
+  },
+];
+---
+<TopicLayout
+  title="加速器、VPN、代理软件与机场服务有什么区别？产品类别决策表｜加速器指南"
+  description="面向不了解产品分类的新手用户，系统拆解游戏加速器、回国加速器、VPN、代理客户端软件与机场服务的用途差异、覆盖范围、收费条件与不可互替边界。"
+  h1="加速器和 VPN、代理软件、机场服务有什么区别？"
+  canonicalPath="/vpn-vs-accelerator/"
+  categoryLabel="选购指南"
+  contentLevel="S 完整专题"
+  evidenceBadge="实体概念与分类核对"
+  answerFirst="“加速器”并不是单一技术名词，而是面向不同任务的几类产品的统称。核心区别在于：游戏加速器只优化指定游戏联机路径；回国加速器面向海外访问国内链路的特定场景；商业 VPN 建立设备级加密隧道；代理客户端只是不含线路的本地软件；机场则是按流量或周期提供代理节点的服务。不先选对类别，谈性价比毫无意义。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '网络加速需求自测工具', href: '/tools/needs/' },
+    { title: '客户端选择与软件费用专题', href: '/clients/' },
+    { title: '收费方式万字完整指南', href: '/billing/' },
+    { title: '79 家机场品牌资料库', href: '/brands/' },
+  ]}
+>
+  <h2>一、五类产品核心差异决策表</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>产品类别</th>
+          <th>核心解决任务</th>
+          <th>流量覆盖范围</th>
+          <th>典型收费模式</th>
+          <th>配置与使用门槛</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>游戏专线加速器</strong></td>
+          <td>降低特定联机游戏延迟与跨区丢包</td>
+          <td>仅接管所选游戏进程或主机联机流量</td>
+          <td>可暂停按小时包、包月、包季</td>
+          <td>低（安装官方客户端选游戏即可）</td>
+        </tr>
+        <tr>
+          <td><strong>海外回国加速器</strong></td>
+          <td>海外用户优化访问国内应用与国服链路</td>
+          <td>定向回国应用或分流模式</td>
+          <td>月付、季付、年付会员</td>
+          <td>低（需核对版权区域与商店续费）</td>
+        </tr>
+        <tr>
+          <td><strong>商业 VPN</strong></td>
+          <td>公共 Wi-Fi 加密传输与跨区系统级隧道</td>
+          <td>通常为全设备系统级隧道</td>
+          <td>包月、年付、多年付（常含自动续费）</td>
+          <td>低至中（官方自有客户端为主）</td>
+        </tr>
+        <tr>
+          <td><strong>代理服务（机场）</strong></td>
+          <td>提供多地区代理节点与分流订阅额度</td>
+          <td>依赖规则分流，按节点倍率计费</td>
+          <td>月付/年付周期流量、一次性流量包</td>
+          <td>中（需搭配第三方代理客户端使用）</td>
+        </tr>
+        <tr>
+          <td><strong>第三方代理客户端软件</strong></td>
+          <td>本地规则路由、订阅管理与内核调度</td>
+          <td>仅本地管理，本身不提供任何外部线路</td>
+          <td>开源免费或商店独立买断/订阅</td>
+          <td>中至高（需区分内核与配置格式）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>二、最常见的四类概念混淆与反例</h2>
+  <ul>
+    <li><strong>混淆一：把底层内核（Mihomo / sing-box / Xray）当作客户端或服务商。</strong>内核负责网络协议处理，图形客户端（如 Clash Verge Rev、FlClash）负责界面与配置管理，二者均不附带服务器流量。</li>
+    <li><strong>混淆二：用游戏加速器替代常规办公或网页代理。</strong>游戏加速器默认仅对游戏名单进程生效，无法覆盖非游戏类办公或开发软件。</li>
+    <li><strong>混淆三：泛化所有产品的隐私与加密特性。</strong>不同协议、客户端与服务商的日志政策、加密机制和合规适用范围差异极大，严禁把某一类产品的特性套用到全部产品上。</li>
+    <li><strong>混淆四：跨品类横向比价。</strong>把小时计费游戏包与按 GB 计费机场包直接按单价排名属于逻辑错配，必须先按用户任务分组。</li>
+  </ul>
+
+  <h2>三、下一步行动</h2>
+  <p>
+    如果您还不确定自己的具体问题对应哪一类产品，请先完成 <a href="/tools/needs/">网络加速需求自测</a>；如已经确认需要搭配代理客户端，请前往 <a href="/clients/">客户端选择专题</a> 核对各平台开源与付费软件费用。
+  </p>
+</TopicLayout>

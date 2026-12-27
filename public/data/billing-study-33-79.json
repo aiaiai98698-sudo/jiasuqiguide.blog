@@ -1,0 +1,110 @@
+{
+  "studyId": "RESEARCH-01-BILLING-MODELS",
+  "title": "79家机场品牌套餐计费方式与购买周期资料研究",
+  "observedAt": "2026-12-27",
+  "method": "以独立【JC-NNN】编号档案为品牌边界，提取〔套餐价格表〕至〔套餐详细介绍〕间有效数据行（跳过表头），以全角分隔符｜切分，统计第2列价格文字中 /月、/年、/次 的品牌命中数与原始行命中数；补充统计全行包含“不限时”与“一次性”的品牌数与行数。",
+  "sample": {
+    "totalBrands": 79,
+    "promoBrands": 34,
+    "nonPromoBrands": 45,
+    "totalPlanRows": 560,
+    "promoPlanRows": 267,
+    "nonPromoPlanRows": 293
+  },
+  "unitCoverage": {
+    "monthly": {
+      "label": "价格栏出现 /月",
+      "brands": 71,
+      "brandPct": 89.87,
+      "rows": 345,
+      "rowPct": 61.61
+    },
+    "yearly": {
+      "label": "价格栏出现 /年",
+      "brands": 55,
+      "brandPct": 69.62,
+      "rows": 126,
+      "rowPct": 22.5
+    },
+    "oneTime": {
+      "label": "价格栏出现 /次",
+      "brands": 42,
+      "brandPct": 53.16,
+      "rows": 136,
+      "rowPct": 24.29
+    }
+  },
+  "headlineMetric": {
+    "numerator": 33,
+    "denominator": 79,
+    "percentage": 41.77,
+    "displayFraction": "33 / 79",
+    "caption": "价格栏同时出现 /年 和 /次",
+    "strictCaveat": "该指标为79家资料价格栏文字命中统计，不等同于已核实在线可购的在售品牌数量。",
+    "matchedBrandIds": [
+      "JC-001",
+      "JC-002",
+      "JC-003",
+      "JC-004",
+      "JC-005",
+      "JC-006",
+      "JC-007",
+      "JC-010",
+      "JC-011",
+      "JC-012",
+      "JC-018",
+      "JC-020",
+      "JC-021",
+      "JC-022",
+      "JC-024",
+      "JC-025",
+      "JC-026",
+      "JC-027",
+      "JC-028",
+      "JC-029",
+      "JC-030",
+      "JC-031",
+      "JC-032",
+      "JC-033",
+      "JC-040",
+      "JC-045",
+      "JC-047",
+      "JC-054",
+      "JC-061",
+      "JC-064",
+      "JC-068",
+      "JC-070",
+      "JC-077"
+    ]
+  },
+  "overlapMatrix": {
+    "monthAndYear": 51,
+    "monthAndOnce": 41,
+    "yearAndOnce": 33,
+    "allThree": 33,
+    "note": "同一原始行或同一品牌可同时包含多个计费标签，禁止将各单位行数直接相加替代总行数。"
+  },
+  "supplementKeywords": {
+    "unlimitedTime": {
+      "keyword": "不限时",
+      "scope": "全套餐行文本",
+      "brands": 33,
+      "brandPct": 41.77,
+      "rows": 103
+    },
+    "oneTimeWord": {
+      "keyword": "一次性",
+      "scope": "全套餐行文本",
+      "brands": 16,
+      "brandPct": 20.25,
+      "rows": 67
+    },
+    "separationNote": "“不限时”与“一次性”两项独立统计，样本并不完全重合，不可互相直接替代。"
+  },
+  "limitations": [
+    "全部统计基于 2026-12-27 整理之 79 家静态文本档案，价格与可售状态未经实时结算页逐一验证。",
+    "价格栏出现 /月 仅代表文字层面含月度价格，部分行可能同时写有季付/年付折算，不能直接等同于真实在售 SKU 数。",
+    "暂停条件、退款条款、精确重置锚点及流量结转规则在多数原始档案中未完整披露，归类为未知。"
+  ],
+  "citation": "加速器指南 (AccelGuide) https://jiasuqiguide.blog/research/billing-models/"
+}

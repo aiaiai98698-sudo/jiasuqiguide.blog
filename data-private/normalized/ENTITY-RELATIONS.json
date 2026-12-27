@@ -1,0 +1,2163 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-27",
+  "chain": [
+    "使用场景",
+    "用户需求",
+    "网络质量指标",
+    "服务类型",
+    "品牌",
+    "套餐",
+    "计费方式",
+    "使用条件",
+    "实际支出",
+    "体验验证",
+    "更新与复查"
+  ],
+  "summary": {
+    "scenarios": 10,
+    "brands": 79,
+    "plans": 560,
+    "clients": 28,
+    "topics": 24,
+    "totalEdges": 356
+  },
+  "edges": [
+    {
+      "from": "SC-01",
+      "relation": "REQUIRES_METRICS",
+      "to": "往返延迟(ms)|抖动(ms)|丢包率(%)|本地FPS",
+      "evidenceId": "EV-SCENARIO-MODEL"
+    },
+    {
+      "from": "SC-01",
+      "relation": "SERVED_BY_PAGE",
+      "to": "/scenes/pc/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "SC-02",
+      "relation": "REQUIRES_METRICS",
+      "to": "延迟(ms)|丢包(%)|切网重连",
+      "evidenceId": "EV-SCENARIO-MODEL"
+    },
+    {
+      "from": "SC-02",
+      "relation": "SERVED_BY_PAGE",
+      "to": "/scenes/mobile/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "SC-03",
+      "relation": "REQUIRES_METRICS",
+      "to": "NAT类型|UDP转发|延迟(ms)",
+      "evidenceId": "EV-SCENARIO-MODEL"
+    },
+    {
+      "from": "SC-03",
+      "relation": "SERVED_BY_PAGE",
+      "to": "/scenes/console/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "SC-04",
+      "relation": "REQUIRES_METRICS",
+      "to": "持续上传(Mbps)|抖动(ms)|丢包率(%)|负载延迟",
+      "evidenceId": "EV-SCENARIO-MODEL"
+    },
+    {
+      "from": "SC-04",
+      "relation": "SERVED_BY_PAGE",
+      "to": "/scenes/meeting/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "SC-05",
+      "relation": "REQUIRES_METRICS",
+      "to": "持续下行(Mbps)|平均码率|月度计费流量(GB)",
+      "evidenceId": "EV-SCENARIO-MODEL"
+    },
+    {
+      "from": "SC-05",
+      "relation": "SERVED_BY_PAGE",
+      "to": "/scenes/video/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "SC-06",
+      "relation": "REQUIRES_METRICS",
+      "to": "持续上传(Mbps)|1.35x-1.5x余量|网络丢帧(%)",
+      "evidenceId": "EV-SCENARIO-MODEL"
+    },
+    {
+      "from": "SC-06",
+      "relation": "SERVED_BY_PAGE",
+      "to": "/scenes/live/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "SC-07",
+      "relation": "REQUIRES_METRICS",
+      "to": "Mbps与MB/s换算|GB与GiB差值|协议开销",
+      "evidenceId": "EV-SCENARIO-MODEL"
+    },
+    {
+      "from": "SC-07",
+      "relation": "SERVED_BY_PAGE",
+      "to": "/scenes/transfer/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "SC-08",
+      "relation": "REQUIRES_METRICS",
+      "to": "目标平台版权条款|账号风控|物理距离底噪",
+      "evidenceId": "EV-SCENARIO-MODEL"
+    },
+    {
+      "from": "SC-08",
+      "relation": "SERVED_BY_PAGE",
+      "to": "/return/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "SC-09",
+      "relation": "REQUIRES_METRICS",
+      "to": "并发公网IP限制|账号共享条款|家庭SQM/QoS",
+      "evidenceId": "EV-SCENARIO-MODEL"
+    },
+    {
+      "from": "SC-09",
+      "relation": "SERVED_BY_PAGE",
+      "to": "/scenes/family/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "SC-10",
+      "relation": "REQUIRES_METRICS",
+      "to": "目标服务官方文档|本地基线数据",
+      "evidenceId": "EV-SCENARIO-MODEL"
+    },
+    {
+      "from": "SC-10",
+      "relation": "SERVED_BY_PAGE",
+      "to": "/tools/needs/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "JC-001",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/guangsuyun/",
+      "evidenceId": "EV-BRAND79-JC-001"
+    },
+    {
+      "from": "JC-001",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-001"
+    },
+    {
+      "from": "JC-001",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-001"
+    },
+    {
+      "from": "JC-001",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-001"
+    },
+    {
+      "from": "JC-002",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/twilight/",
+      "evidenceId": "EV-BRAND79-JC-002"
+    },
+    {
+      "from": "JC-002",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-002"
+    },
+    {
+      "from": "JC-002",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-002"
+    },
+    {
+      "from": "JC-002",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-002"
+    },
+    {
+      "from": "JC-003",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/flycat/",
+      "evidenceId": "EV-BRAND79-JC-003"
+    },
+    {
+      "from": "JC-003",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-003"
+    },
+    {
+      "from": "JC-003",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-003"
+    },
+    {
+      "from": "JC-003",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-003"
+    },
+    {
+      "from": "JC-004",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/breezenet/",
+      "evidenceId": "EV-BRAND79-JC-004"
+    },
+    {
+      "from": "JC-004",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-004"
+    },
+    {
+      "from": "JC-004",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-004"
+    },
+    {
+      "from": "JC-004",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-004"
+    },
+    {
+      "from": "JC-005",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/dalaoyun/",
+      "evidenceId": "EV-BRAND79-JC-005"
+    },
+    {
+      "from": "JC-005",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-005"
+    },
+    {
+      "from": "JC-005",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-005"
+    },
+    {
+      "from": "JC-005",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-005"
+    },
+    {
+      "from": "JC-006",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/xingdaomeng/",
+      "evidenceId": "EV-BRAND79-JC-006"
+    },
+    {
+      "from": "JC-006",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-006"
+    },
+    {
+      "from": "JC-006",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-006"
+    },
+    {
+      "from": "JC-006",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-006"
+    },
+    {
+      "from": "JC-007",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/jilianyun/",
+      "evidenceId": "EV-BRAND79-JC-007"
+    },
+    {
+      "from": "JC-007",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-007"
+    },
+    {
+      "from": "JC-007",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-007"
+    },
+    {
+      "from": "JC-007",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-007"
+    },
+    {
+      "from": "JC-008",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/speedworld/",
+      "evidenceId": "EV-BRAND79-JC-008"
+    },
+    {
+      "from": "JC-008",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-008"
+    },
+    {
+      "from": "JC-009",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/invisible/",
+      "evidenceId": "EV-BRAND79-JC-009"
+    },
+    {
+      "from": "JC-009",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-009"
+    },
+    {
+      "from": "JC-010",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/u1s1/",
+      "evidenceId": "EV-BRAND79-JC-010"
+    },
+    {
+      "from": "JC-010",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-010"
+    },
+    {
+      "from": "JC-010",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-010"
+    },
+    {
+      "from": "JC-010",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-010"
+    },
+    {
+      "from": "JC-011",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/weitu/",
+      "evidenceId": "EV-BRAND79-JC-011"
+    },
+    {
+      "from": "JC-011",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-011"
+    },
+    {
+      "from": "JC-011",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-011"
+    },
+    {
+      "from": "JC-011",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-011"
+    },
+    {
+      "from": "JC-012",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/guangnianti/",
+      "evidenceId": "EV-BRAND79-JC-012"
+    },
+    {
+      "from": "JC-012",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-012"
+    },
+    {
+      "from": "JC-012",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-012"
+    },
+    {
+      "from": "JC-012",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-012"
+    },
+    {
+      "from": "JC-013",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/kuaili/",
+      "evidenceId": "EV-BRAND79-JC-013"
+    },
+    {
+      "from": "JC-013",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-013"
+    },
+    {
+      "from": "JC-013",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-013"
+    },
+    {
+      "from": "JC-014",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/ermaoyun/",
+      "evidenceId": "EV-BRAND79-JC-014"
+    },
+    {
+      "from": "JC-014",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-014"
+    },
+    {
+      "from": "JC-015",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/roxi/",
+      "evidenceId": "EV-BRAND79-JC-015"
+    },
+    {
+      "from": "JC-015",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-015"
+    },
+    {
+      "from": "JC-015",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "QUARTERLY",
+      "evidenceId": "EV-BRAND79-JC-015"
+    },
+    {
+      "from": "JC-015",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-015"
+    },
+    {
+      "from": "JC-015",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "UNKNOWN",
+      "evidenceId": "EV-BRAND79-JC-015"
+    },
+    {
+      "from": "JC-016",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/xiaoming-cloud/",
+      "evidenceId": "EV-BRAND79-JC-016"
+    },
+    {
+      "from": "JC-016",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-016"
+    },
+    {
+      "from": "JC-016",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-016"
+    },
+    {
+      "from": "JC-017",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/worryfree/",
+      "evidenceId": "EV-BRAND79-JC-017"
+    },
+    {
+      "from": "JC-017",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-017"
+    },
+    {
+      "from": "JC-018",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/firefly/",
+      "evidenceId": "EV-BRAND79-JC-018"
+    },
+    {
+      "from": "JC-018",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-018"
+    },
+    {
+      "from": "JC-018",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-018"
+    },
+    {
+      "from": "JC-018",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-018"
+    },
+    {
+      "from": "JC-019",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/yuzoucloud/",
+      "evidenceId": "EV-BRAND79-JC-019"
+    },
+    {
+      "from": "JC-019",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-019"
+    },
+    {
+      "from": "JC-020",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/civetnet/",
+      "evidenceId": "EV-BRAND79-JC-020"
+    },
+    {
+      "from": "JC-020",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-020"
+    },
+    {
+      "from": "JC-020",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-020"
+    },
+    {
+      "from": "JC-020",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-020"
+    },
+    {
+      "from": "JC-021",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/yifanyun/",
+      "evidenceId": "EV-BRAND79-JC-021"
+    },
+    {
+      "from": "JC-021",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-021"
+    },
+    {
+      "from": "JC-021",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-021"
+    },
+    {
+      "from": "JC-022",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/sogoyun/",
+      "evidenceId": "EV-BRAND79-JC-022"
+    },
+    {
+      "from": "JC-022",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-022"
+    },
+    {
+      "from": "JC-022",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-022"
+    },
+    {
+      "from": "JC-022",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-022"
+    },
+    {
+      "from": "JC-023",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/kexinyun/",
+      "evidenceId": "EV-BRAND79-JC-023"
+    },
+    {
+      "from": "JC-023",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-023"
+    },
+    {
+      "from": "JC-024",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/flashleap/",
+      "evidenceId": "EV-BRAND79-JC-024"
+    },
+    {
+      "from": "JC-024",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-024"
+    },
+    {
+      "from": "JC-024",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-024"
+    },
+    {
+      "from": "JC-024",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-024"
+    },
+    {
+      "from": "JC-025",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/globalcloud/",
+      "evidenceId": "EV-BRAND79-JC-025"
+    },
+    {
+      "from": "JC-025",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-025"
+    },
+    {
+      "from": "JC-025",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-025"
+    },
+    {
+      "from": "JC-025",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-025"
+    },
+    {
+      "from": "JC-026",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/shandianshu/",
+      "evidenceId": "EV-BRAND79-JC-026"
+    },
+    {
+      "from": "JC-026",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-026"
+    },
+    {
+      "from": "JC-026",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-026"
+    },
+    {
+      "from": "JC-026",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-026"
+    },
+    {
+      "from": "JC-027",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/yunjiexian/",
+      "evidenceId": "EV-BRAND79-JC-027"
+    },
+    {
+      "from": "JC-027",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-027"
+    },
+    {
+      "from": "JC-027",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-027"
+    },
+    {
+      "from": "JC-027",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-027"
+    },
+    {
+      "from": "JC-028",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/liulianyun/",
+      "evidenceId": "EV-BRAND79-JC-028"
+    },
+    {
+      "from": "JC-028",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-028"
+    },
+    {
+      "from": "JC-028",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-028"
+    },
+    {
+      "from": "JC-028",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-028"
+    },
+    {
+      "from": "JC-029",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/shenxing/",
+      "evidenceId": "EV-BRAND79-JC-029"
+    },
+    {
+      "from": "JC-029",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-029"
+    },
+    {
+      "from": "JC-029",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-029"
+    },
+    {
+      "from": "JC-029",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-029"
+    },
+    {
+      "from": "JC-030",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/huanqiuti/",
+      "evidenceId": "EV-BRAND79-JC-030"
+    },
+    {
+      "from": "JC-030",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-030"
+    },
+    {
+      "from": "JC-030",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-030"
+    },
+    {
+      "from": "JC-030",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-030"
+    },
+    {
+      "from": "JC-031",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/tiziyun/",
+      "evidenceId": "EV-BRAND79-JC-031"
+    },
+    {
+      "from": "JC-031",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-031"
+    },
+    {
+      "from": "JC-031",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-031"
+    },
+    {
+      "from": "JC-031",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-031"
+    },
+    {
+      "from": "JC-032",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/lingdongcloud/",
+      "evidenceId": "EV-BRAND79-JC-032"
+    },
+    {
+      "from": "JC-032",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-032"
+    },
+    {
+      "from": "JC-032",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-032"
+    },
+    {
+      "from": "JC-032",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-032"
+    },
+    {
+      "from": "JC-033",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/wavenet/",
+      "evidenceId": "EV-BRAND79-JC-033"
+    },
+    {
+      "from": "JC-033",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-033"
+    },
+    {
+      "from": "JC-033",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-033"
+    },
+    {
+      "from": "JC-033",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-033"
+    },
+    {
+      "from": "JC-034",
+      "relation": "IN_PROMO_GROUP",
+      "to": "/brands/edgenova/",
+      "evidenceId": "EV-BRAND79-JC-034"
+    },
+    {
+      "from": "JC-034",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-034"
+    },
+    {
+      "from": "JC-034",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "QUARTERLY",
+      "evidenceId": "EV-BRAND79-JC-034"
+    },
+    {
+      "from": "JC-034",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "SUBSCRIPTION_OTHER",
+      "evidenceId": "EV-BRAND79-JC-034"
+    },
+    {
+      "from": "JC-034",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-034"
+    },
+    {
+      "from": "JC-035",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-035/",
+      "evidenceId": "EV-BRAND79-JC-035"
+    },
+    {
+      "from": "JC-035",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-035"
+    },
+    {
+      "from": "JC-036",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-036/",
+      "evidenceId": "EV-BRAND79-JC-036"
+    },
+    {
+      "from": "JC-036",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-036"
+    },
+    {
+      "from": "JC-036",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-036"
+    },
+    {
+      "from": "JC-037",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-037-sakuracat/",
+      "evidenceId": "EV-BRAND79-JC-037"
+    },
+    {
+      "from": "JC-037",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-037"
+    },
+    {
+      "from": "JC-037",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-037"
+    },
+    {
+      "from": "JC-038",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-038-ikuuu/",
+      "evidenceId": "EV-BRAND79-JC-038"
+    },
+    {
+      "from": "JC-038",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "SUBSCRIPTION_OTHER",
+      "evidenceId": "EV-BRAND79-JC-038"
+    },
+    {
+      "from": "JC-038",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-038"
+    },
+    {
+      "from": "JC-039",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-039-glados/",
+      "evidenceId": "EV-BRAND79-JC-039"
+    },
+    {
+      "from": "JC-039",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-039"
+    },
+    {
+      "from": "JC-040",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-040/",
+      "evidenceId": "EV-BRAND79-JC-040"
+    },
+    {
+      "from": "JC-040",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-040"
+    },
+    {
+      "from": "JC-040",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-040"
+    },
+    {
+      "from": "JC-040",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-040"
+    },
+    {
+      "from": "JC-041",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-041-cocoduck/",
+      "evidenceId": "EV-BRAND79-JC-041"
+    },
+    {
+      "from": "JC-041",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-041"
+    },
+    {
+      "from": "JC-041",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-041"
+    },
+    {
+      "from": "JC-042",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-042/",
+      "evidenceId": "EV-BRAND79-JC-042"
+    },
+    {
+      "from": "JC-042",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-042"
+    },
+    {
+      "from": "JC-042",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-042"
+    },
+    {
+      "from": "JC-043",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-043-mitce/",
+      "evidenceId": "EV-BRAND79-JC-043"
+    },
+    {
+      "from": "JC-043",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-043"
+    },
+    {
+      "from": "JC-044",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-044-night-furyx/",
+      "evidenceId": "EV-BRAND79-JC-044"
+    },
+    {
+      "from": "JC-044",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-044"
+    },
+    {
+      "from": "JC-044",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "QUARTERLY",
+      "evidenceId": "EV-BRAND79-JC-044"
+    },
+    {
+      "from": "JC-044",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-044"
+    },
+    {
+      "from": "JC-045",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-045-riolu/",
+      "evidenceId": "EV-BRAND79-JC-045"
+    },
+    {
+      "from": "JC-045",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-045"
+    },
+    {
+      "from": "JC-045",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-045"
+    },
+    {
+      "from": "JC-045",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-045"
+    },
+    {
+      "from": "JC-046",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-046/",
+      "evidenceId": "EV-BRAND79-JC-046"
+    },
+    {
+      "from": "JC-046",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "SUBSCRIPTION_OTHER",
+      "evidenceId": "EV-BRAND79-JC-046"
+    },
+    {
+      "from": "JC-046",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-046"
+    },
+    {
+      "from": "JC-047",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-047-fscloud/",
+      "evidenceId": "EV-BRAND79-JC-047"
+    },
+    {
+      "from": "JC-047",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-047"
+    },
+    {
+      "from": "JC-047",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-047"
+    },
+    {
+      "from": "JC-047",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-047"
+    },
+    {
+      "from": "JC-048",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-048/",
+      "evidenceId": "EV-BRAND79-JC-048"
+    },
+    {
+      "from": "JC-048",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-048"
+    },
+    {
+      "from": "JC-049",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-049-mesl-cloud/",
+      "evidenceId": "EV-BRAND79-JC-049"
+    },
+    {
+      "from": "JC-049",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-049"
+    },
+    {
+      "from": "JC-049",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "QUARTERLY",
+      "evidenceId": "EV-BRAND79-JC-049"
+    },
+    {
+      "from": "JC-049",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-049"
+    },
+    {
+      "from": "JC-050",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-050-xfltd/",
+      "evidenceId": "EV-BRAND79-JC-050"
+    },
+    {
+      "from": "JC-050",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-050"
+    },
+    {
+      "from": "JC-050",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "UNKNOWN",
+      "evidenceId": "EV-BRAND79-JC-050"
+    },
+    {
+      "from": "JC-050",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-050"
+    },
+    {
+      "from": "JC-051",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-051/",
+      "evidenceId": "EV-BRAND79-JC-051"
+    },
+    {
+      "from": "JC-051",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-051"
+    },
+    {
+      "from": "JC-051",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-051"
+    },
+    {
+      "from": "JC-051",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "QUARTERLY",
+      "evidenceId": "EV-BRAND79-JC-051"
+    },
+    {
+      "from": "JC-052",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-052-bitz-net/",
+      "evidenceId": "EV-BRAND79-JC-052"
+    },
+    {
+      "from": "JC-052",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "QUARTERLY",
+      "evidenceId": "EV-BRAND79-JC-052"
+    },
+    {
+      "from": "JC-053",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-053-cokecloud/",
+      "evidenceId": "EV-BRAND79-JC-053"
+    },
+    {
+      "from": "JC-053",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-053"
+    },
+    {
+      "from": "JC-054",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-054-liltpupu/",
+      "evidenceId": "EV-BRAND79-JC-054"
+    },
+    {
+      "from": "JC-054",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-054"
+    },
+    {
+      "from": "JC-054",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-054"
+    },
+    {
+      "from": "JC-055",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-055-ykkcloud/",
+      "evidenceId": "EV-BRAND79-JC-055"
+    },
+    {
+      "from": "JC-055",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-055"
+    },
+    {
+      "from": "JC-056",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-056-catnet/",
+      "evidenceId": "EV-BRAND79-JC-056"
+    },
+    {
+      "from": "JC-056",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-056"
+    },
+    {
+      "from": "JC-057",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-057/",
+      "evidenceId": "EV-BRAND79-JC-057"
+    },
+    {
+      "from": "JC-057",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-057"
+    },
+    {
+      "from": "JC-058",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-058/",
+      "evidenceId": "EV-BRAND79-JC-058"
+    },
+    {
+      "from": "JC-058",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "QUARTERLY",
+      "evidenceId": "EV-BRAND79-JC-058"
+    },
+    {
+      "from": "JC-058",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-058"
+    },
+    {
+      "from": "JC-058",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-058"
+    },
+    {
+      "from": "JC-059",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-059-bigme/",
+      "evidenceId": "EV-BRAND79-JC-059"
+    },
+    {
+      "from": "JC-059",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-059"
+    },
+    {
+      "from": "JC-059",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-059"
+    },
+    {
+      "from": "JC-060",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-060-justmysocks/",
+      "evidenceId": "EV-BRAND79-JC-060"
+    },
+    {
+      "from": "JC-060",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-060"
+    },
+    {
+      "from": "JC-061",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-061-taishan-net/",
+      "evidenceId": "EV-BRAND79-JC-061"
+    },
+    {
+      "from": "JC-061",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-061"
+    },
+    {
+      "from": "JC-061",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-061"
+    },
+    {
+      "from": "JC-062",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-062-wgetcloud/",
+      "evidenceId": "EV-BRAND79-JC-062"
+    },
+    {
+      "from": "JC-062",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "SUBSCRIPTION_OTHER",
+      "evidenceId": "EV-BRAND79-JC-062"
+    },
+    {
+      "from": "JC-063",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-063/",
+      "evidenceId": "EV-BRAND79-JC-063"
+    },
+    {
+      "from": "JC-063",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-063"
+    },
+    {
+      "from": "JC-063",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-063"
+    },
+    {
+      "from": "JC-064",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-064-cyberguard-cg/",
+      "evidenceId": "EV-BRAND79-JC-064"
+    },
+    {
+      "from": "JC-064",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-064"
+    },
+    {
+      "from": "JC-064",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-064"
+    },
+    {
+      "from": "JC-065",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-065/",
+      "evidenceId": "EV-BRAND79-JC-065"
+    },
+    {
+      "from": "JC-065",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-065"
+    },
+    {
+      "from": "JC-066",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-066-nexitally/",
+      "evidenceId": "EV-BRAND79-JC-066"
+    },
+    {
+      "from": "JC-066",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "SUBSCRIPTION_OTHER",
+      "evidenceId": "EV-BRAND79-JC-066"
+    },
+    {
+      "from": "JC-067",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-067-tag/",
+      "evidenceId": "EV-BRAND79-JC-067"
+    },
+    {
+      "from": "JC-067",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-067"
+    },
+    {
+      "from": "JC-067",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-067"
+    },
+    {
+      "from": "JC-068",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-068-cylink/",
+      "evidenceId": "EV-BRAND79-JC-068"
+    },
+    {
+      "from": "JC-068",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "SUBSCRIPTION_OTHER",
+      "evidenceId": "EV-BRAND79-JC-068"
+    },
+    {
+      "from": "JC-068",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-068"
+    },
+    {
+      "from": "JC-068",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "QUARTERLY",
+      "evidenceId": "EV-BRAND79-JC-068"
+    },
+    {
+      "from": "JC-068",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-068"
+    },
+    {
+      "from": "JC-068",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-068"
+    },
+    {
+      "from": "JC-069",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-069/",
+      "evidenceId": "EV-BRAND79-JC-069"
+    },
+    {
+      "from": "JC-069",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-069"
+    },
+    {
+      "from": "JC-069",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-069"
+    },
+    {
+      "from": "JC-069",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-069"
+    },
+    {
+      "from": "JC-070",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-070-fastlink/",
+      "evidenceId": "EV-BRAND79-JC-070"
+    },
+    {
+      "from": "JC-070",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-070"
+    },
+    {
+      "from": "JC-070",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-070"
+    },
+    {
+      "from": "JC-070",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-070"
+    },
+    {
+      "from": "JC-071",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-071-amytelecom/",
+      "evidenceId": "EV-BRAND79-JC-071"
+    },
+    {
+      "from": "JC-071",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-071"
+    },
+    {
+      "from": "JC-071",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "SUBSCRIPTION_OTHER",
+      "evidenceId": "EV-BRAND79-JC-071"
+    },
+    {
+      "from": "JC-071",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-071"
+    },
+    {
+      "from": "JC-072",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-072/",
+      "evidenceId": "EV-BRAND79-JC-072"
+    },
+    {
+      "from": "JC-072",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-072"
+    },
+    {
+      "from": "JC-072",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-072"
+    },
+    {
+      "from": "JC-073",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-073-flowercloud/",
+      "evidenceId": "EV-BRAND79-JC-073"
+    },
+    {
+      "from": "JC-073",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-073"
+    },
+    {
+      "from": "JC-074",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-074-ssrdog/",
+      "evidenceId": "EV-BRAND79-JC-074"
+    },
+    {
+      "from": "JC-074",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-074"
+    },
+    {
+      "from": "JC-075",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-075/",
+      "evidenceId": "EV-BRAND79-JC-075"
+    },
+    {
+      "from": "JC-075",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-075"
+    },
+    {
+      "from": "JC-075",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-075"
+    },
+    {
+      "from": "JC-076",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-076-infiniport/",
+      "evidenceId": "EV-BRAND79-JC-076"
+    },
+    {
+      "from": "JC-076",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-076"
+    },
+    {
+      "from": "JC-076",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-076"
+    },
+    {
+      "from": "JC-077",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-077/",
+      "evidenceId": "EV-BRAND79-JC-077"
+    },
+    {
+      "from": "JC-077",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-077"
+    },
+    {
+      "from": "JC-077",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "ONE_TIME_TRAFFIC",
+      "evidenceId": "EV-BRAND79-JC-077"
+    },
+    {
+      "from": "JC-078",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-078-fatcat/",
+      "evidenceId": "EV-BRAND79-JC-078"
+    },
+    {
+      "from": "JC-078",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "YEARLY",
+      "evidenceId": "EV-BRAND79-JC-078"
+    },
+    {
+      "from": "JC-078",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "MONTHLY",
+      "evidenceId": "EV-BRAND79-JC-078"
+    },
+    {
+      "from": "JC-079",
+      "relation": "IN_NON_PROMO_GROUP",
+      "to": "/brands/jc-079/",
+      "evidenceId": "EV-BRAND79-JC-079"
+    },
+    {
+      "from": "JC-079",
+      "relation": "HAS_BILLING_MODEL",
+      "to": "HYBRID",
+      "evidenceId": "EV-BRAND79-JC-079"
+    },
+    {
+      "from": "CLIENT-clash-verge-rev",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Windows|macOS|Linux",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-clash-verge-rev",
+      "relation": "USES_CORE",
+      "to": "Mihomo (Clash.Meta)",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-v2rayn",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Windows|macOS|Linux",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-v2rayn",
+      "relation": "USES_CORE",
+      "to": "sing-box",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-flclash",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Windows|Android|macOS|Linux",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-flclash",
+      "relation": "USES_CORE",
+      "to": "Mihomo (Clash.Meta)",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-clash-nyanpasu",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Windows|macOS|Linux",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-clash-nyanpasu",
+      "relation": "USES_CORE",
+      "to": "以官方说明为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-hiddify",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Windows|Android|iOS/iPadOS|macOS|Linux",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-hiddify",
+      "relation": "USES_CORE",
+      "to": "sing-box",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-karing",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Windows|Android|iOS/iPadOS|macOS|Linux",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-karing",
+      "relation": "USES_CORE",
+      "to": "sing-box",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-clash-mi",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Windows|Android|iOS/iPadOS|macOS|Linux",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-clash-mi",
+      "relation": "USES_CORE",
+      "to": "Mihomo (Clash.Meta)",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-clash-party",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Windows|macOS|Linux安装包需按发行版核对",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-clash-party",
+      "relation": "USES_CORE",
+      "to": "以官方说明为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-v2rayng",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Android",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-v2rayng",
+      "relation": "USES_CORE",
+      "to": "Xray / 多核心",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-clash-meta-for-android",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Android",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-clash-meta-for-android",
+      "relation": "USES_CORE",
+      "to": "以官方说明为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-nekobox-android",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Android",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-nekobox-android",
+      "relation": "USES_CORE",
+      "to": "以官方说明为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-sing-box-android",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Android",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-sing-box-android",
+      "relation": "USES_CORE",
+      "to": "sing-box",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-shadowrocket",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "iOS/iPadOS|其他Apple设备以商店为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-shadowrocket",
+      "relation": "USES_CORE",
+      "to": "以官方说明为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-stash",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "iOS/iPadOS|Apple TV等以商店为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-stash",
+      "relation": "USES_CORE",
+      "to": "以官方说明为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-quantumult-x",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "iOS/iPadOS|其他Apple设备以商店为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-quantumult-x",
+      "relation": "USES_CORE",
+      "to": "以官方说明为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-surge-ios",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "iOS/iPadOS",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-surge-ios",
+      "relation": "USES_CORE",
+      "to": "Surge 专有内核",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-sing-box-ios",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "iOS/iPadOS",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-sing-box-ios",
+      "relation": "USES_CORE",
+      "to": "sing-box",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-streisand",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "iOS/iPadOS",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-streisand",
+      "relation": "USES_CORE",
+      "to": "以官方说明为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-potatso",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "iOS/iPadOS",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-potatso",
+      "relation": "USES_CORE",
+      "to": "Mihomo (Clash.Meta)",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-oneclick",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "iOS/iPadOS|其他Apple设备以商店为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-oneclick",
+      "relation": "USES_CORE",
+      "to": "以官方说明为准",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-surge-mac",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "macOS",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-surge-mac",
+      "relation": "USES_CORE",
+      "to": "Surge 专有内核",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-sing-box-macos",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "macOS",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-sing-box-macos",
+      "relation": "USES_CORE",
+      "to": "sing-box",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-v2raya",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Linux|部分路由与网关|项目亦列Windows|macOS",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-v2raya",
+      "relation": "USES_CORE",
+      "to": "Xray / 多核心",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-sing-box-desktop",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "Linux|官方目录另列Windows",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-sing-box-desktop",
+      "relation": "USES_CORE",
+      "to": "sing-box",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-openclash",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "OpenWrt",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-openclash",
+      "relation": "USES_CORE",
+      "to": "Mihomo (Clash.Meta)",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-passwall2",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "OpenWrt",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-passwall2",
+      "relation": "USES_CORE",
+      "to": "sing-box",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-nikki",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "OpenWrt",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-nikki",
+      "relation": "USES_CORE",
+      "to": "Mihomo (Clash.Meta)",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-homeproxy",
+      "relation": "RUNS_ON_PLATFORMS",
+      "to": "OpenWrt/ImmortalWrt环境",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "CLIENT-homeproxy",
+      "relation": "USES_CORE",
+      "to": "sing-box",
+      "evidenceId": "EV-CLIENT-KB-V2"
+    },
+    {
+      "from": "TOPIC-A1",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/recommend/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-A2",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/gaming/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-A3",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/return/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-A4",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/vpn-vs-accelerator/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-A5",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/reviews/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-A6",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/trial/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-A7",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/billing/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-A8",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/renewal/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-B1",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/scenes/pc/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-B2",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/scenes/mobile/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-B3",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/scenes/console/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-B4",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/scenes/meeting/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-B5",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/scenes/video/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-B6",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/scenes/live/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-B7",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/scenes/transfer/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-B8",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/scenes/family/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-C1",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/quality/speed/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-C2",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/quality/latency/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-C3",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/quality/loss/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-C4",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/quality/jitter/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-C5",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/quality/peak/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-C6",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/traffic/multiplier/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-C7",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/traffic/reset/",
+      "evidenceId": "EV-SITE-NAV"
+    },
+    {
+      "from": "TOPIC-C8",
+      "relation": "OWNED_BY_CANONICAL",
+      "to": "/clients/",
+      "evidenceId": "EV-SITE-NAV"
+    }
+  ]
+}

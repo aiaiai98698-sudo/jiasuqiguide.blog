@@ -1,0 +1,67 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import MultiplierCalculator from '../../components/tools/MultiplierCalculator.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '体验排查', href: '/quality/speed/' },
+  { name: '流量倍率', href: '/traffic/multiplier/' },
+];
+
+const faqs = [
+  {
+    question: '实际使用了 10 GB，经过 2 倍率节点后计费流量是多少？',
+    answer: '按公式 10 GB × 2 = 20 GB。如果面板上显示的 20 GB 已经是计费后的结果，就绝不能再次乘以 2 误算为 40 GB。',
+  },
+  {
+    question: '节点倍率 0.5x 或 0.2x 是什么意思？',
+    answer: '低倍率节点表示实际双向传输 10 GB 时，后台仅按 5 GB 或 2 GB 扣减套餐流量额度，常见于成本较低的常规中转或大流量下载节点。',
+  },
+];
+---
+<TopicLayout
+  title="机场流量倍率怎么算？实际传输量与计费流量换算器｜加速器指南"
+  description="解释机场节点 0.5x、1x、2x、3x 流量倍率的计算原理，内置防重复乘倍率计算器，帮助准确估算套餐真实可用容量并与刷新周期联动核算。"
+  h1="机场流量倍率怎么算：实际传输量、计费量与防重复乘计算器"
+  canonicalPath="/traffic/multiplier/"
+  categoryLabel="体验排查"
+  contentLevel="S 完整专题"
+  evidenceBadge="可复算公式 + 交互计算器"
+  answerFirst="计费流量 = 实际双向传输流量（上传 + 下载）× 节点倍率。例如经过 2 倍率专线实际传输 10 GB，套餐会扣除 20 GB；但如果你读取的是机场后台面板已经结算的“已计费流量 20 GB”，严禁再次乘以倍率。选购前务必结合目标常用节点的真实倍率反推套餐有效容量。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '流量重置周期与日历工具', href: '/traffic/reset/' },
+    { title: '收费方式万字完整指南', href: '/billing/' },
+    { title: '高清视频流量预算工具', href: '/scenes/video/' },
+    { title: '计费对比计算器', href: '/tools/billing/' },
+  ]}
+>
+  <h2>一、交互式流量倍率计算器（支持防重复乘倍率）</h2>
+  <MultiplierCalculator />
+
+  <h2>二、常见节点倍率对 100 GB 套餐真实容量的影响对照</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>节点标注倍率</th>
+          <th>实际传输 10 GB 的计费扣减</th>
+          <th>100 GB 套餐实际可承载传输量</th>
+          <th>典型适用提醒</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="num">0.2× / 0.5×</td><td class="num">2 GB / 5 GB</td><td class="num">500 GB / 200 GB</td><td>适合合规大文件下载，但延迟与稳定性需单独核对</td></tr>
+        <tr><td class="num">1.0×（标准）</td><td class="num">10 GB</td><td class="num">100 GB</td><td>标称容量与实际双向传输量 1:1 对应</td></tr>
+        <tr><td class="num">2.0×（高倍率专线）</td><td class="num">20 GB</td><td class="num">50 GB</td><td>有效容量减半，高码率视频与大文件下载易提前爆量</td></tr>
+        <tr><td class="num">3.0× / 5.0×（稀缺地区/家宽）</td><td class="num">30 GB / 50 GB</td><td class="num">33.3 GB / 20 GB</td><td>仅适合低流量特定业务，切勿挂在全局模式下刷视频</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>三、结合 79 家品牌资料库的实务提醒</h2>
+  <p>
+    在本站收录的 79 家品牌中，部分品牌在资料里注明全节点 1 倍计费（例如光速云前六档常规套餐资料标注全节点 1 倍，但定制套餐需另行确认），也有大量品牌针对冷门地区、静态 IP 或高成本专线设置 1.5 倍至 5 倍不等的倍率。由于倍率可能随运营商采购成本动态调整，请始终以订阅导入后节点名称后缀与后台账单实时规则为准。
+  </p>
+</TopicLayout>

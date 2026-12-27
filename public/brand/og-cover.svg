@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="加速器指南 AccelGuide 分享图">
+  <defs>
+    <linearGradient id="ogSea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#042132"/>
+      <stop offset="55%" stop-color="#062F46"/>
+      <stop offset="100%" stop-color="#085368"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogSea)"/>
+  <!-- Nautical bathymetry contour lines -->
+  <g fill="none" stroke="#BCEDEA" stroke-opacity="0.14" stroke-width="1.5">
+    <path d="M-40 120 C220 70, 460 190, 740 120 C960 60, 1100 130, 1240 90"/>
+    <path d="M-40 240 C260 180, 520 310, 820 220 C1020 160, 1120 220, 1240 200"/>
+    <path d="M-40 420 C240 360, 500 480, 780 410 C980 355, 1100 420, 1240 385"/>
+    <path d="M-40 540 C260 500, 540 590, 840 520 C1040 475, 1140 530, 1240 505"/>
+  </g>
+  <!-- Stylized racing sailboat on right -->
+  <g transform="translate(830, 115)">
+    <path d="M125 20 L265 305 L35 305 Z" fill="#FCFBF7"/>
+    <path d="M105 60 L-25 305 L65 305 Z" fill="#087C83"/>
+    <path d="M135 120 L165 205 L135 260 L105 205 Z" fill="#062F46"/>
+    <path d="M135 120 L165 205 L135 190 Z" fill="#D7FB55"/>
+    <path d="M-55 340 C20 310, 115 315, 185 340 C240 360, 290 355, 330 330" fill="none" stroke="#BCEDEA" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- Left Editorial Typography -->
+  <rect x="76" y="76" width="168" height="36" rx="18" fill="#087C83"/>
+  <text x="100" y="100" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#FCFBF7">AccelGuide · V4.1</text>
+  <text x="76" y="212" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="64" font-weight="800" fill="#FCFBF7">加速器指南</text>
+  <text x="76" y="284" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="34" font-weight="700" fill="#D7FB55">从使用场景与频率出发，先判断有没有必要买</text>
+  <text x="76" y="362" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="24" fill="#BCEDEA">需求自测 · 计费对比 · 体验记录 · 79家品牌资料库</text>
+  <line x1="76" y1="430" x2="660" y2="430" stroke="#BCEDEA" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="76" y="485" font-family="SFMono-Regular, ui-monospace, monospace" font-size="26" font-weight="700" fill="#FCFBF7">https://jiasuqiguide.blog/</text>
+  <text x="76" y="530" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="18" fill="#BCEDEA">独立中文网络加速消费指南、计费研究与体验验证工具</text>
+</svg>

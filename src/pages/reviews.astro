@@ -1,0 +1,144 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+import BillingCoverageChart from '../components/charts/BillingCoverageChart.astro';
+import brands from '../data/approved/brands.json';
+import plans from '../data/approved/plans.json';
+
+const promoCount = brands.filter((b) => b.promotionEligible).length;
+const nonPromoCount = brands.filter((b) => !b.promotionEligible).length;
+const promoPlans = plans.filter((p) => p.promotionEligible);
+const nonPromoPlans = plans.filter((p) => !p.promotionEligible);
+const promoOnceBrands = new Set(promoPlans.filter((p) => p.sourcePriceText.includes('/次')).map((p) => p.brandId)).size;
+const nonPromoOnceBrands = new Set(nonPromoPlans.filter((p) => p.sourcePriceText.includes('/次')).map((p) => p.brandId)).size;
+const promoYearBrands = new Set(promoPlans.filter((p) => p.sourcePriceText.includes('/年')).map((p) => p.brandId)).size;
+const nonPromoYearBrands = new Set(nonPromoPlans.filter((p) => p.sourcePriceText.includes('/年')).map((p) => p.brandId)).size;
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '选购指南', href: '/recommend/' },
+  { name: '机场评测', href: '/reviews/' },
+];
+
+const faqs = [
+  {
+    question: '为什么推广资料组的品牌排在前面，它们就是质量最好的吗？',
+    answer: '不是。前 34 家推广资料组（JC-001 至 JC-034）与后 45 家非推广资料组（JC-035 至 JC-079）仅保留原始资料编号顺序，明确禁止将推广顺序当作客观质量得分或性能排行。',
+  },
+  {
+    question: '79 家品牌都做过独立晚高峰测速吗？',
+    answer: '没有。目前 79 家档案与 560 条套餐均处于“2026-12-27 资料摘录与计费结构复核”阶段，未进行独立网络测速，所有线路与峰值描述均如实标明为商家资料自述。',
+  },
+];
+---
+<TopicLayout
+  title="机场评测与 79 家品牌套餐研究方法｜透明维度、首付门槛与非推广隔离｜加速器指南"
+  description="不同于主观打分榜单，加速器指南从购买条件、流量有效期、使用天数成本、刷新方式、终端限制与资料透明度六大客观维度评测机场，完整开放 79 家品牌与 560 行套餐数据库。"
+  h1="机场评测方法与 79 家品牌资料去向总览"
+  canonicalPath="/reviews/"
+  categoryLabel="选购指南"
+  contentLevel="S+ 深度专题"
+  evidenceBadge="资料复算·推广与客观严格隔离"
+  answerFirst="本站的机场评测不以佣金比例或主观打分排座次，而是围绕“实际首付门槛、流量有效期与刷新机制、使用频率有效日成本、终端并发约束、退款续费透明度、证据核验状态”六项可核查维度展开。当前已完整导入 79 家品牌（推广资料 34 家、非推广收录 45 家）及 560 行原始套餐，其中 45 家非推广品牌严禁任何推广链接与引导购买按钮。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '进入 79 家品牌完整资料库', href: '/brands/' },
+    { title: '光速云（JC-001）独立深度评测', href: '/brands/guangsuyun/' },
+    { title: '查询 560 条原始套餐价格库', href: '/plans/' },
+    { title: '79 家品牌计费方式调查（33/79）', href: '/research/billing-models/' },
+    { title: '计费对比计算器', href: '/tools/billing/' },
+  ]}
+>
+  <h2>一、79 家品牌资料去向与隔离边界</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>资料分组</th>
+          <th>编号范围</th>
+          <th>品牌数</th>
+          <th>原始套餐行</th>
+          <th>商业权限与隔离规则</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>推广资料组</strong></td>
+          <td class="num">JC-001 ～ JC-034</td>
+          <td class="num">{promoCount} 家</td>
+          <td class="num">267 行</td>
+          <td>保留固定资料顺序；站长已于 2026-12-27 人工确认有效并启用合规披露外链（<code>nofollow sponsored</code>）</td>
+        </tr>
+        <tr>
+          <td><strong>非推广收录组</strong></td>
+          <td class="num">JC-035 ～ JC-079</td>
+          <td class="num">{nonPromoCount} 家</td>
+          <td class="num">293 行</td>
+          <td><code>promotionEligible=false</code>，零推广链接、零邀请码、零购买引导按钮</td>
+        </tr>
+        <tr>
+          <td><strong>全库合计</strong></td>
+          <td class="num">JC-001 ～ JC-079</td>
+          <td class="num"><strong>{brands.length} 家</strong></td>
+          <td class="num"><strong>{plans.length} 行</strong></td>
+          <td>全部建立结构化独立档案页与单一事实数据源，缺口字段统一标未知</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>二、六大客观评测核查维度</h2>
+  <ol>
+    <li><strong>实际首次付款与月付可得性：</strong>拆穿“仅年付折算低价”，严格核查是否存在低门槛单月试错档位。</li>
+    <li><strong>流量有效期与一次性边界：</strong>区分按月/30 天周期清零与一次性总量扣减，防止误将总流量当成月流量。</li>
+    <li><strong>刷新锚点与倍率透明度：</strong>核查是否明确公开自然月、购买日或固定 30 天规则及各节点真实倍率。</li>
+    <li><strong>设备数量与并发条款：</strong>明确“不限设备”不等同于允许跨户多人共享，核对并发公网 IP 约束。</li>
+    <li><strong>客户端软件附加成本：</strong>核对是否支持 Clash / Mihomo / sing-box / Xray 通用订阅，提醒 iOS 付费软件开销。</li>
+    <li><strong>证据与实测透明度：</strong>严格区分商家宣传描述与真实可复验观测，未经实测绝不宣称“晚高峰不卡”或“解锁全平台”。</li>
+  </ol>
+
+  <h2>三、推广资料组（34家）与非推广收录组（45家）计费结构对照</h2>
+  <p>以下统计直接由 560 条结构化套餐库动态复算，确保两类分组在客观数据上完全透明：</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>资料分组</th>
+          <th>品牌数</th>
+          <th>原始套餐行</th>
+          <th>含 /年 品牌数</th>
+          <th>含 /次 品牌数</th>
+          <th>商业边界</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>推广资料组（JC-001～JC-034）</strong></td>
+          <td class="num">{promoCount} 家</td>
+          <td class="num">{promoPlans.length} 行</td>
+          <td class="num">{promoYearBrands} 家</td>
+          <td class="num">{promoOnceBrands} 家</td>
+          <td>已核验并启用合规推广外链（带佣金披露与 <code>nofollow sponsored</code>）</td>
+        </tr>
+        <tr>
+          <td><strong>非推广收录组（JC-035～JC-079）</strong></td>
+          <td class="num">{nonPromoCount} 家</td>
+          <td class="num">{nonPromoPlans.length} 行</td>
+          <td class="num">{nonPromoYearBrands} 家</td>
+          <td class="num">{nonPromoOnceBrands} 家</td>
+          <td>零推广链接、零优惠码、零引导购买按钮</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>四、79 家品牌计费文字分布概览</h2>
+  <BillingCoverageChart />
+
+  <h2>五、快速入口</h2>
+  <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px;">
+    <a href="/brands/" class="btn btn-primary">浏览全部 79 家品牌档案 →</a>
+    <a href="/plans/" class="btn btn-outline">检索 560 条套餐价格库</a>
+    <a href="/brands/guangsuyun/" class="btn btn-outline">查看光速云重点评测档案</a>
+  </div>
+</TopicLayout>

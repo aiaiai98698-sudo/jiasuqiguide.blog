@@ -1,0 +1,70 @@
+{
+  "totalPages": 131,
+  "totalInternalEdges": 11721,
+  "brokenCount": 0,
+  "brokenLinks": [],
+  "orphanPages": [],
+  "unreachableCoreTools": [],
+  "topInboundTargets": [
+    {
+      "route": "/tools/billing/",
+      "inbound": 494
+    },
+    {
+      "route": "/tools/experience/",
+      "inbound": 410
+    },
+    {
+      "route": "/tools/needs/",
+      "inbound": 406
+    },
+    {
+      "route": "/",
+      "inbound": 390
+    },
+    {
+      "route": "/brands/",
+      "inbound": 320
+    },
+    {
+      "route": "/billing/",
+      "inbound": 297
+    },
+    {
+      "route": "/clients/",
+      "inbound": 295
+    },
+    {
+      "route": "/recommend/",
+      "inbound": 294
+    },
+    {
+      "route": "/quality/latency/",
+      "inbound": 288
+    },
+    {
+      "route": "/quality/speed/",
+      "inbound": 286
+    },
+    {
+      "route": "/vpn-vs-accelerator/",
+      "inbound": 285
+    },
+    {
+      "route": "/gaming/",
+      "inbound": 282
+    },
+    {
+      "route": "/return/",
+      "inbound": 280
+    },
+    {
+      "route": "/scenes/pc/",
+      "inbound": 272
+    },
+    {
+      "route": "/traffic/multiplier/",
+      "inbound": 271
+    }
+  ]
+}

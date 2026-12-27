@@ -1,0 +1,278 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '../../config/site';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '独立工具', href: '/tools/needs/' },
+  { name: '需求自测', href: '/tools/needs/' },
+];
+---
+<BaseLayout
+  title="网络加速需求自测工具｜先判断有没有必要买加速器｜加速器指南"
+  description="通过四步公开透明规则，结合使用场景、实际网络现象、每周使用频率与本地环境，判断是否需要购买加速器、是否应先排查本地网络或先申请官方试用。"
+  canonicalPath="/tools/needs/"
+  ogImagePath="/brand/og/og-tools-needs.png"
+  pageType="WebApplication"
+  breadcrumbs={breadcrumbs}
+  currentPath="/tools/needs/"
+>
+  <div class="container tool-page" data-pagefind-filter="分类:工具">
+    <nav class="breadcrumb" aria-label="面包屑导航" data-pagefind-ignore="all">
+      <a href="/">首页</a><span>/</span><span>独立工具</span><span>/</span><span aria-current="page">需求自测</span>
+    </nav>
+
+    <header class="tool-hero">
+      <h1>网络加速需求自测</h1>
+      <p class="tool-lead">
+        按实际使用场景、网络问题、使用频率与环境条件四步推演。所有规则在本地浏览器运行，默认不收集任何个人数据，结果完全不受商业推广配置影响，支持得出“暂时不需要购买”“优先排查本地网络”或“资料不足”等真实结论。
+      </p>
+      <div class="badge-row">
+        <span class="badge badge-sea">本地纯前端运算</span>
+        <span class="badge badge-pass">允许得出不购买结论</span>
+        <span class="badge badge-unknown">复核日期：{SITE_CONFIG.researchBaselineDate}</span>
+      </div>
+    </header>
+
+    <div class="tool-layout">
+      <form id="needs-form" class="card needs-form" novalidate>
+        <fieldset class="step-box">
+          <legend>第一步：选择主要用途</legend>
+          <div class="field-grid">
+            <label>
+              <span>核心使用场景</span>
+              <select id="n-scenario" name="scenario">
+                <option value="pc_game">电脑游戏联机</option>
+                <option value="mobile_game">手机游戏</option>
+                <option value="console_game">主机联机（PS / Xbox / Switch）</option>
+                <option value="meeting">视频会议与远程办公</option>
+                <option value="hd_video">高清视频与流媒体</option>
+                <option value="live_stream">直播推流</option>
+                <option value="file_transfer">大文件上传与云端传输</option>
+                <option value="return_cn">海外回国服务需求</option>
+                <option value="family_share">家庭多设备共享</option>
+                <option value="other">其他未列场景</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="step-box">
+          <legend>第二步：选择当前实际遇到的问题</legend>
+          <div class="field-grid">
+            <label>
+              <span>主要现象</span>
+              <select id="n-issue" name="issue">
+                <option value="high_latency">延迟高（Ping 偏高或跨区响应慢）</option>
+                <option value="sudden_stutter">突然卡顿或画面瞬移</option>
+                <option value="packet_loss">丢包或连接反复重连</option>
+                <option value="quality_drop">视频画质下降或缓冲转圈</option>
+                <option value="low_upload">上传不足或推流掉帧</option>
+                <option value="cannot_connect">软件或目标服务无法连接</option>
+                <option value="peak_only">仅晚高峰（20:00–23:30）明显异常</option>
+                <option value="no_issue_prebuy">目前没有明确问题，只是想提前购买</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="step-box">
+          <legend>第三步：填写使用频率与暂停偏好</legend>
+          <div class="field-grid two-col">
+            <label>
+              <span>每周使用天数（1–7 天）</span>
+              <input type="number" id="n-days" min="1" max="7" value="2" />
+            </label>
+            <label>
+              <span>每次平均时长（小时）</span>
+              <input type="number" id="n-hours" min="0.5" max="24" step="0.5" value="3" />
+            </label>
+          </div>
+          <div class="check-grid">
+            <label class="inline-check"><input type="checkbox" id="n-weekend" checked /> 主要集中在周末或节假日</label>
+            <label class="inline-check"><input type="checkbox" id="n-continuous" /> 需要全天长期连续在线</label>
+            <label class="inline-check"><input type="checkbox" id="n-pause" checked /> 希望不用时可暂停计费</label>
+            <label class="inline-check"><input type="checkbox" id="n-multi" /> 涉及多人或多台设备同时在线</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="step-box">
+          <legend>第四步：核对网络环境与预算边界</legend>
+          <div class="field-grid two-col">
+            <label>
+              <span>当前主要接入环境</span>
+              <select id="n-env">
+                <option value="fiber_wired">家庭宽带 · 网线直连</option>
+                <option value="home_wifi">家庭宽带 · Wi-Fi 无线</option>
+                <option value="campus_or_office">校园网或公司办公内网</option>
+                <option value="mobile_4g5g">手机 4G/5G 蜂窝网络</option>
+                <option value="overseas">身处海外网络环境</option>
+                <option value="unknown">暂不清楚 / 尚未核对</option>
+              </select>
+            </label>
+            <label>
+              <span>计划首次付款预算上限（元，选填）</span>
+              <input type="number" id="n-budget" min="0" step="10" placeholder="例如 100" value="100" />
+            </label>
+          </div>
+          <div class="check-grid">
+            <label class="inline-check"><input type="checkbox" id="n-baseline" /> 我已经记录过裸连基线数据（延迟/丢包/速率）</label>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-volt">生成自测判断结论</button>
+          <button type="button" class="btn btn-outline" id="needs-reset">恢复默认示例</button>
+        </div>
+      </form>
+
+      <section class="card needs-result" id="needs-result" aria-live="polite">
+        <div class="result-placeholder">
+          <span class="badge badge-aqua">等待提交或已按 URL 参数预填</span>
+          <h2>自测结果将在此处展开</h2>
+          <p>点击左侧“生成自测判断结论”即可查看主要判断、优先排查动作、适用与不适用产品类别、推荐研究的计费方式及下一步工具。</p>
+        </div>
+      </section>
+    </div>
+
+    <noscript>
+      <div class="callout" style="margin-top:20px;">
+        <strong>无 JavaScript 决策规则摘要：</strong>若当前无明确网络障碍，结论为“暂时不需要购买”；若无线/蜂窝/校园网出现突然卡顿或丢包且未测有线基线，结论为“优先排查本地网络”；海外回国需先核对目标平台区域条款；家庭共享与主机联机需先核对并发与硬件成本；确认存在跨区瓶颈后再按每周使用天数对比计时、包月与一次性流量。
+      </div>
+    </noscript>
+  </div>
+</BaseLayout>
+
+<script>
+  import { evaluateNeeds, type IssueKey, type NeedsAssessmentInput, type ScenarioKey } from '../../utils/needs';
+
+  const form = document.getElementById('needs-form') as HTMLFormElement | null;
+  const resultEl = document.getElementById('needs-result');
+  const resetBtn = document.getElementById('needs-reset');
+
+  function readInput(): NeedsAssessmentInput {
+    const budgetRaw = (document.getElementById('n-budget') as HTMLInputElement).value.trim();
+    return {
+      scenario: (document.getElementById('n-scenario') as HTMLSelectElement).value as ScenarioKey,
+      issue: (document.getElementById('n-issue') as HTMLSelectElement).value as IssueKey,
+      weeklyDays: Math.max(1, Math.min(7, Number((document.getElementById('n-days') as HTMLInputElement).value) || 2)),
+      hoursPerSession: Math.max(0.5, Number((document.getElementById('n-hours') as HTMLInputElement).value) || 2),
+      weekendOnly: (document.getElementById('n-weekend') as HTMLInputElement).checked,
+      needContinuous: (document.getElementById('n-continuous') as HTMLInputElement).checked,
+      needPause: (document.getElementById('n-pause') as HTMLInputElement).checked,
+      multiDevice: (document.getElementById('n-multi') as HTMLInputElement).checked,
+      networkEnv: (document.getElementById('n-env') as HTMLSelectElement).value as NeedsAssessmentInput['networkEnv'],
+      hasMeasuredBaseline: (document.getElementById('n-baseline') as HTMLInputElement).checked,
+      budgetYuan: budgetRaw === '' ? null : Number(budgetRaw),
+    };
+  }
+
+  function render() {
+    if (!resultEl) return;
+    const res = evaluateNeeds(readInput());
+    const badgeMap: Record<string, string> = {
+      NO_NEED_NOW: 'badge-pass',
+      CHECK_LOCAL_FIRST: 'badge-warn',
+      VERIFY_TARGET_FIRST: 'badge-warn',
+      CONSIDER_TRIAL: 'badge-aqua',
+      NOT_DIRECTLY_COMPARABLE: 'badge-warn',
+      INSUFFICIENT_DATA: 'badge-unknown',
+    };
+    const badgeCls = badgeMap[res.verdictCode] || 'badge-sea';
+
+    resultEl.innerHTML = `
+      <div class="verdict-head">
+        <span class="badge ${badgeCls}" data-verdict-code="${res.verdictCode}">主要需求判断</span>
+        <span class="badge badge-unknown">${res.suggestTrialFirst ? '建议先申请官方试用' : '暂不建议直接付费'}</span>
+      </div>
+      <h2 style="margin-top:10px; margin-bottom:10px;">${res.verdictTitle}</h2>
+      <p>${res.verdictSummary}</p>
+
+      <h3>一、优先核对与排查动作</h3>
+      <ul>${res.priorityChecks.map((x) => `<li>${x}</li>`).join('')}</ul>
+
+      <h3>二、适用与不适用产品类别</h3>
+      <p><strong>可评估类别：</strong>${res.suitableCategories.join('；')}</p>
+      <p><strong>不适用或高风险类别：</strong>${res.unsuitableCategories.join('；')}</p>
+
+      <h3>三、适合优先研究的计费方式</h3>
+      <ul>${res.recommendedBillingDirections.map((x) => `<li>${x}</li>`).join('')}</ul>
+
+      <h3>四、购买前仍需核对的证据</h3>
+      <ul>${res.evidenceToVerify.map((x) => `<li>${x}</li>`).join('')}</ul>
+
+      <h3>五、相关专题与下一步工具</h3>
+      <ul>${res.relatedArticles.map((a) => `<li><a href="${a.href}">${a.title}</a></li>`).join('')}</ul>
+      <div style="margin-top:14px;">
+        <a href="${res.nextTool.href}" class="btn btn-primary">${res.nextTool.title} →</a>
+      </div>
+
+      <details style="margin-top:16px; font-size:0.84rem; color:var(--color-ink-muted);">
+        <summary style="cursor:pointer; font-weight:700;">查看本次触发的公开判定规则</summary>
+        <ul style="margin-top:8px;">${res.ruleTrace.map((t) => `<li>${t}</li>`).join('')}</ul>
+      </details>
+    `;
+  }
+
+  // Hydrate from URL query params (e.g. from homepage hero selector)
+  const params = new URLSearchParams(window.location.search);
+  const qScenario = params.get('scenario');
+  const qDays = params.get('weeklyDays');
+  if (qScenario) {
+    const sel = document.getElementById('n-scenario') as HTMLSelectElement | null;
+    if (sel && Array.from(sel.options).some((o) => o.value === qScenario)) sel.value = qScenario;
+  }
+  if (qDays) {
+    const inp = document.getElementById('n-days') as HTMLInputElement | null;
+    if (inp) inp.value = qDays;
+  }
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    render();
+  });
+
+  resetBtn?.addEventListener('click', () => {
+    (document.getElementById('n-scenario') as HTMLSelectElement).value = 'pc_game';
+    (document.getElementById('n-issue') as HTMLSelectElement).value = 'high_latency';
+    (document.getElementById('n-days') as HTMLInputElement).value = '2';
+    (document.getElementById('n-hours') as HTMLInputElement).value = '3';
+    (document.getElementById('n-weekend') as HTMLInputElement).checked = true;
+    (document.getElementById('n-continuous') as HTMLInputElement).checked = false;
+    (document.getElementById('n-pause') as HTMLInputElement).checked = true;
+    (document.getElementById('n-multi') as HTMLInputElement).checked = false;
+    (document.getElementById('n-env') as HTMLSelectElement).value = 'fiber_wired';
+    (document.getElementById('n-budget') as HTMLInputElement).value = '100';
+    (document.getElementById('n-baseline') as HTMLInputElement).checked = false;
+    render();
+  });
+
+  // Render initial state immediately so homepage -> /tools/needs/ lands with immediate clear output
+  render();
+</script>
+
+<style>
+  .tool-page { padding-block: var(--space-8) var(--space-16); }
+  .tool-hero { margin-bottom: var(--space-6); }
+  .tool-lead { max-width: 72ch; color: var(--color-ink-secondary); }
+  .badge-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tool-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: var(--space-6); align-items: start; }
+  .step-box { border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 14px 16px; margin: 0 0 14px; background: var(--color-warm-white); }
+  .step-box legend { font-weight: 800; color: var(--color-deep-sea); padding-inline: 6px; font-size: 0.94rem; }
+  .field-grid { display: grid; gap: 12px; }
+  .field-grid.two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .needs-form label:not(.inline-check) { display: flex; flex-direction: column; gap: 5px; font-size: 0.86rem; font-weight: 600; color: var(--color-deep-sea); }
+  .needs-form select, .needs-form input[type="number"] { padding: 9px 10px; border: 1px solid var(--color-border-strong); border-radius: 4px; font-size: 0.94rem; background: #FFFFFF; font-family: inherit; }
+  .check-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; margin-top: 12px; }
+  .inline-check { display: flex; align-items: center; gap: 7px; font-size: 0.86rem; font-weight: 500; color: var(--color-ink); cursor: pointer; }
+  .form-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+  .verdict-head { display: flex; gap: 8px; flex-wrap: wrap; }
+  .needs-result h3 { font-size: 1rem; margin-top: 16px; margin-bottom: 6px; }
+  .needs-result ul { padding-left: 1.25rem; margin: 0 0 10px; }
+  @media (max-width: 960px) {
+    .tool-layout { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .field-grid.two-col, .check-grid { grid-template-columns: 1fr; }
+  }
+</style>

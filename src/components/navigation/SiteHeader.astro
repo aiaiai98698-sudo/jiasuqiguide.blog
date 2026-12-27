@@ -1,0 +1,329 @@
+---
+import { NAV_GROUPS, SITE_CONFIG, TOOL_NAV } from '../../config/site';
+
+export interface Props {
+  currentPath?: string;
+}
+
+const { currentPath = '/' } = Astro.props;
+---
+<header class="site-header" data-pagefind-ignore="all">
+  <!-- Row 1: Brand + Independent Tools Utility Bar -->
+  <div class="header-top">
+    <div class="container header-top-inner">
+      <a class="brand-lockup" href="/" aria-label="加速器指南首页">
+        <img
+          src="/brand/logo-mark.svg"
+          alt="加速器指南风帆指南针标志"
+          width="40"
+          height="40"
+          class="brand-mark"
+        />
+        <span class="brand-text">
+          <span class="brand-zh">{SITE_CONFIG.brandZh}</span>
+          <span class="brand-domain">{SITE_CONFIG.domain}</span>
+        </span>
+      </a>
+
+      <nav class="tools-nav" aria-label="独立工具导航">
+        {TOOL_NAV.map((item) => (
+          <a
+            href={item.href}
+            class:list={['tool-link', { active: currentPath === item.href }]}
+            aria-current={currentPath === item.href ? 'page' : undefined}
+          >
+            {item.label}
+          </a>
+        ))}
+      </nav>
+    </div>
+  </div>
+
+  <!-- Row 2: Three Groups × 8 Topics = 24 SEO Topics (Desktop fully expanded, Mobile accessible accordion) -->
+  <nav class="topics-nav-desktop" aria-label="三大主题专题导航">
+    <div class="container">
+      {NAV_GROUPS.map((group) => (
+        <div class="topic-row">
+          <span class="group-arrow-tag">{group.label}</span>
+          <ul class="topic-links">
+            {group.items.map((item) => (
+              <li>
+                <a
+                  href={item.href}
+                  class:list={['topic-link', { active: currentPath === item.href }]}
+                  aria-current={currentPath === item.href ? 'page' : undefined}
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </nav>
+
+  <!-- Mobile Accessible Collapsible 3-Group Navigation -->
+  <nav class="topics-nav-mobile" aria-label="移动端三大专题导航">
+    <div class="container mobile-groups-stack">
+      {NAV_GROUPS.map((group, idx) => (
+        <details class="mobile-topic-group" open={idx === 0}>
+          <summary class="mobile-group-summary">
+            <span class="group-arrow-tag">{group.label}</span>
+            <span class="mobile-group-hint">8 个专题</span>
+          </summary>
+          <ul class="mobile-topic-grid">
+            {group.items.map((item) => (
+              <li>
+                <a
+                  href={item.href}
+                  class:list={['mobile-topic-link', { active: currentPath === item.href }]}
+                  aria-current={currentPath === item.href ? 'page' : undefined}
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </div>
+  </nav>
+</header>
+
+<style>
+  .site-header {
+    background: #FFFFFF;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .header-top {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .header-top-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-block: 12px;
+    flex-wrap: wrap;
+  }
+
+  .brand-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+  .brand-mark {
+    flex-shrink: 0;
+    border-radius: 8px;
+  }
+
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+  }
+
+  .brand-zh {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--color-deep-sea);
+    letter-spacing: 0.02em;
+  }
+
+  .brand-domain {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--color-teal);
+  }
+
+  .tools-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .tool-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 14px;
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--color-deep-sea);
+    background: var(--color-surface-muted);
+    border: 1px solid var(--color-border);
+    text-decoration: none;
+    transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+  }
+
+  .tool-link:hover,
+  .tool-link.active {
+    background: var(--color-deep-sea);
+    color: var(--color-warm-white);
+    border-color: var(--color-deep-sea);
+  }
+
+  /* Desktop 3-row fully expanded navigation */
+  .topics-nav-desktop {
+    background: #FFFFFF;
+    padding-block: 6px;
+  }
+
+  .topic-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-block: 6px;
+    border-bottom: 1px solid #E7EFF2;
+  }
+
+  .topic-row:last-child {
+    border-bottom: none;
+  }
+
+  .group-arrow-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-width: 92px;
+    padding: 4px 18px 4px 12px;
+    background: var(--color-deep-sea);
+    color: #FFFFFF;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%);
+  }
+
+  .topic-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    row-gap: 4px;
+  }
+
+  .topic-links li {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .topic-links li + li::before {
+    content: '';
+    display: inline-block;
+    width: 1px;
+    height: 13px;
+    background: var(--color-border-strong);
+    margin-inline: 10px;
+  }
+
+  .topic-link {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-ink);
+    text-decoration: none;
+    padding: 2px 4px;
+    border-radius: 3px;
+  }
+
+  .topic-link:hover {
+    color: var(--color-teal-dark);
+    background: var(--color-aqua-soft);
+  }
+
+  .topic-link.active {
+    color: var(--color-teal-dark);
+    background: var(--color-aqua);
+    font-weight: 700;
+  }
+
+  /* Mobile accordion nav */
+  .topics-nav-mobile {
+    display: none;
+    background: #FFFFFF;
+    padding-block: 8px;
+  }
+
+  .mobile-groups-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .mobile-topic-group {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background: var(--color-warm-white);
+  }
+
+  .mobile-group-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .mobile-group-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .mobile-group-hint {
+    font-size: 0.8rem;
+    color: var(--color-ink-muted);
+    font-weight: 600;
+  }
+
+  .mobile-topic-grid {
+    list-style: none;
+    margin: 0;
+    padding: 6px 10px 10px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    border-top: 1px solid var(--color-border);
+    background: #FFFFFF;
+  }
+
+  .mobile-topic-link {
+    display: block;
+    padding: 7px 10px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--color-ink);
+    text-decoration: none;
+    border: 1px solid #E5EEF1;
+    border-radius: 4px;
+    background: var(--color-warm-white);
+  }
+
+  .mobile-topic-link.active {
+    background: var(--color-aqua);
+    border-color: var(--color-teal);
+    color: var(--color-deep-sea);
+  }
+
+  @media (max-width: 900px) {
+    .topics-nav-desktop {
+      display: none;
+    }
+    .topics-nav-mobile {
+      display: block;
+    }
+    .tool-link {
+      padding: 5px 10px;
+      font-size: 0.84rem;
+    }
+  }
+</style>

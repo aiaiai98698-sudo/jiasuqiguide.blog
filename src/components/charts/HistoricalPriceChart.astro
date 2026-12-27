@@ -1,0 +1,50 @@
+---
+export interface Props {
+  brandName?: string;
+  snapshotDate?: string;
+  planCount?: number;
+}
+const { brandName = '79家品牌资料库', snapshotDate = '2026-12-27', planCount = 560 } = Astro.props;
+---
+<figure class="chart-card">
+  <h3 class="chart-title">价格历史快照状态（{brandName}）</h3>
+  <p class="chart-sub">当前有效快照数：1 期（{snapshotDate} 基线）｜收录原始套餐行：{planCount} 条</p>
+  <div class="callout" style="margin-block: 10px;">
+    <strong>为什么此处不绘制“历史涨跌曲线”？</strong>
+    <p style="margin:6px 0 0; font-size:0.9rem;">
+      本站严禁虚构过往价格或凭单期数据拉直生成伪趋势图。目前仅完成 <code>{snapshotDate}</code> 首期基线入库；待后续执行第 2 期及以上真实价格复核并写入 <code>PRICE-HISTORY</code> 增量快照后，本组件将按实际新增、变更、取消与未知状态自动展开多期对照。
+    </p>
+  </div>
+  <div class="table-wrap" style="margin-bottom:0;">
+    <table>
+      <thead>
+        <tr>
+          <th>快照编号</th>
+          <th>记录日期</th>
+          <th>套餐行数</th>
+          <th>新增</th>
+          <th>变更</th>
+          <th>下架/取消</th>
+          <th>说明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="num">SNAP-2026-12-27-BASELINE</td>
+          <td class="num">{snapshotDate}</td>
+          <td class="num">{planCount}</td>
+          <td class="num">{planCount}</td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td>首期原始资料基线快照（待结算页复核）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</figure>
+
+<style>
+  .chart-card { margin: 24px 0; padding: 20px; background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+  .chart-title { margin: 0 0 4px; font-size: 1.06rem; }
+  .chart-sub { margin: 0 0 10px; font-size: 0.82rem; color: var(--color-ink-muted); }
+</style>

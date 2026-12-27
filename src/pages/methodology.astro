@@ -1,0 +1,89 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+import { SITE_CONFIG } from '../config/site';
+import glossary from '../data/approved/glossary.json';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '研究方法与证据规范', href: '/methodology/' },
+];
+---
+<TopicLayout
+  title="研究方法与证据治理规范｜加速器指南"
+  description="公开加速器指南的六类事实分级标准、单一数据源原则、可复算研究流程、缺失值处理规范与商业隔离测试机制。"
+  h1="研究方法与事实证据治理规范"
+  canonicalPath="/methodology/"
+  categoryLabel="研究"
+  contentLevel="A 治理说明"
+  evidenceBadge="公开透明规范"
+  answerFirst="加速器指南对全站所有事实严格区分“官方声明”“用户资料”“第三方观察”“本站实测”“可复算推导”与“编辑分析”六类属性。未核实项目保持未知、不自动填零、不虚构测速成绩或历史价格曲线，且任何工具运算均与商业推广配置完全解耦。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '资料来源与知识库融合清单', href: '/sources/' },
+    { title: '推广披露与商业隔离声明', href: '/disclosure/' },
+    { title: '原创研究中心', href: '/research/' },
+    { title: '更新记录', href: '/updates/' },
+  ]}
+>
+  <h2>一、六类事实分级与不可逾越红线</h2>
+  <ul>
+    <li><strong>官方声明：</strong>来自服务商、会议软件或流媒体官方公开帮助文档的条款与参数。</li>
+    <li><strong>用户资料：</strong>由用户在本机体验记录工具主动输入的观测数据，不冒充本站独立实测。</li>
+    <li><strong>第三方观察：</strong>来自公开整理档案或公开可访问说明页的数据（例如 79 家资料汇编）。</li>
+    <li><strong>本站实测：</strong>仅指在明确授权的自有环境中按同条件采集并公开日志的实测数据（本期未开展大规模在线节点测速，严格如实披露）。</li>
+    <li><strong>可复算推导：</strong>由公开输入与开源脚本自动计算得出的研究指标（例如 33/79 计费覆盖率、有效日成本、十进制视频流量估算）。</li>
+    <li><strong>编辑分析：</strong>基于上述事实撰写的选购建议、反例拆解与消费风险提示。</li>
+  </ul>
+
+  <h2>二、核心红线清单</h2>
+  <ol>
+    <li>禁止虚构品牌成立年份、套餐价格、优惠码有效性、测速成绩、延迟排名、流媒体解锁能力、用户数、销量、收录量与 AI 引用。</li>
+    <li>禁止把“仅年付折算月均”塞入“真实可单月购买”对比榜；禁止把“一次性共 247 GB”写成“每月 247 GB”。</li>
+    <li>禁止将普通公开检索伪装为 Google 马来西亚或 Bing 中国大陆指定市场的自动化 Top 10 排名快照。</li>
+    <li>禁止在缺少两期以上真实价格快照时绘制虚构历史趋势图。</li>
+    <li>禁止通过机械改写其他站点文章或批量生成无信息增量的空壳页面充数。</li>
+  </ol>
+
+  <h2>三、发布审核与复测机制</h2>
+  <p>
+    全站研究与核心工具由 TypeScript 独立模块编写，配套 21 项单元测试（涵盖 19 条强制计算与反例验收规则）、内容汉字统计审计、SEO 结构化数据校验、隐私泄露扫描与真实浏览器（Playwright）多视口端到端核查。基线日期：{SITE_CONFIG.researchBaselineDate}。
+  </p>
+
+  <h2>四、中英文核心术语与命名口径规范（{glossary.categoryCount} 类 {glossary.termCount} 词）</h2>
+  <p>
+    为减少跨语言与行业俗称导致的理解偏差，本站统一执行 6 条易混词使用口径（包括区分 <code>Review</code> 资料整理与 <code>Lab</code> 独立实测、区分 <code>Upfront Cost</code> 首次实付金额与 <code>Monthly Equivalent</code> 年付折算月均、不在无多期快照时滥用 <code>Price Tracker</code> 历史追踪，以及明确区分软件项目名与商业服务商），并将 {glossary.termCount} 个中英对照核心术语映射到站内对应专题与工具，支持在<a href="/search/">全站搜索</a>中直接以英文或中文检索。
+  </p>
+
+  <h3>易混词与表达边界（6 条站内自检规则）</h3>
+  <ul>
+    {glossary.guardrails.map((g) => (
+      <li><strong>{g.topic}：</strong>{g.rule}</li>
+    ))}
+  </ul>
+
+  <h3>中英术语速查与站内入口</h3>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>分类</th>
+          <th>英文 / 拼音术语</th>
+          <th>中文口径释义</th>
+          <th>对应专题 / 工具</th>
+        </tr>
+      </thead>
+      <tbody>
+        {glossary.categories.flatMap((cat) =>
+          cat.terms.map((item) => (
+            <tr>
+              <td>{cat.code} {cat.name}</td>
+              <td><code>{item.term}</code></td>
+              <td>{item.meaningZh}</td>
+              <td><a href={item.mappedUrl}>{item.mappedUrl}</a></td>
+            </tr>
+          ))
+        )}
+      </tbody>
+    </table>
+  </div>
+</TopicLayout>

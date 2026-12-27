@@ -1,0 +1,58 @@
+[
+  {
+    "taskId": "UPG-P0-01",
+    "pageId": "JC-001",
+    "issue": "光速云原始推广链接与优惠码 AMM 尚未人工核验实时结算页",
+    "reason": "未核验前禁止启用直接购买转化与促销文案",
+    "priority": "P0",
+    "evidence": "EV-BRAND79-JC-001",
+    "affectedEntities": [
+      "JC-001",
+      "/brands/guangsuyun/",
+      "/"
+    ],
+    "recommendedAction": "真人核对结算页价格、优惠码适用范围与退款政策后更新 commercial.json",
+    "requiredData": "实时结算页核验记录与日期",
+    "acceptance": "优惠状态与链接可访问性由人工确认并签字",
+    "owner": "站长/人工审核",
+    "reviewDate": "2026-12-27",
+    "rollback": "将 commercial.json 中 enabled 保持 false"
+  },
+  {
+    "taskId": "UPG-P1-01",
+    "pageId": "SERP-MY-CN",
+    "issue": "Google 马来西亚简体中文与 Bing 中国大陆首轮 20 词排名快照缺失",
+    "reason": "本期未接入付费 API 且禁止自动绕过搜索引擎验证",
+    "priority": "P1",
+    "evidence": "SERP-2026-12-27-MY-GOOGLE-ZH-DESKTOP",
+    "affectedEntities": [
+      "SERP-SNAPSHOTS",
+      "KEYWORD-MASTER"
+    ],
+    "recommendedAction": "通过授权站长平台或合规人工采样按模板导入 data-private/serp/import-template.csv",
+    "requiredData": "完整 Top 10 规范快照",
+    "acceptance": "两期同条件快照齐全后运行 npm run serp:diff",
+    "owner": "SEO研究负责人",
+    "reviewDate": "2026-12-27",
+    "rollback": "保持 NOT_RUN 标注不虚构"
+  },
+  {
+    "taskId": "UPG-P1-02",
+    "pageId": "A8",
+    "issue": "79 家品牌官方退款政策与精确流量重置时区大量为未知",
+    "reason": "原始资料未完整载明各品牌售后条款",
+    "priority": "P1",
+    "evidence": "DATA-AUDIT.md",
+    "affectedEntities": [
+      "BRAND-DATABASE",
+      "PLAN-DATABASE",
+      "/renewal/"
+    ],
+    "recommendedAction": "分批查核重点品牌官网条款页并写入带日期证据的新版本快照",
+    "requiredData": "品牌官方条款页原文与抓取日期",
+    "acceptance": "每条补齐字段均绑定 evidenceId 与 verifiedAt",
+    "owner": "内容核验员",
+    "reviewDate": "2026-12-27",
+    "rollback": "保留未知标记"
+  }
+]

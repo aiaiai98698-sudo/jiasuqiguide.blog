@@ -1,0 +1,35 @@
+{
+  "site": "jiasuqiguide.blog",
+  "contributions": [
+    {
+      "id": "OC-01",
+      "route": "/research/billing-models/",
+      "title": "79家机场品牌560行原始套餐计费方式可复算调查（33/79）",
+      "verifiable": true
+    },
+    {
+      "id": "OC-02",
+      "route": "/billing/",
+      "title": "万字级加速器收费机制完整消费指南（实际首付 vs 折算月均 vs 一次性边界）",
+      "verifiable": true
+    },
+    {
+      "id": "OC-03",
+      "route": "/research/active-day-cost/",
+      "title": "7类使用频率有效日成本与小时成本模型",
+      "verifiable": true
+    },
+    {
+      "id": "OC-04",
+      "route": "/research/experience-method/",
+      "title": "22字段个人使用前后对照与反粉饰负值保留规范",
+      "verifiable": true
+    },
+    {
+      "id": "OC-05",
+      "route": "/tools/needs/",
+      "title": "允许得出“暂时不需要购买/优先排查本地”的透明规则自测引擎",
+      "verifiable": true
+    }
+  ]
+}

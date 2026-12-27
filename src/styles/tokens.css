@@ -1,0 +1,56 @@
+:root {
+  /* Brand Palette: Deep Sea Sailing & Compass Editorial System */
+  --color-deep-sea: #062F46;
+  --color-deep-sea-900: #042132;
+  --color-deep-sea-700: #0B4666;
+  --color-teal: #087C83;
+  --color-teal-dark: #065E63;
+  --color-volt: #D7FB55;
+  --color-volt-hover: #C8F03A;
+  --color-aqua: #BCEDEA;
+  --color-aqua-soft: #E5F8F6;
+  --color-warm-white: #FCFBF7;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F3F6F7;
+  --color-ink: #101C25;
+  --color-ink-secondary: #354754;
+  --color-ink-muted: #566977;
+  --color-border: #D5E0E5;
+  --color-border-strong: #B4C6CF;
+
+  /* Semantic Status Colors (never color-only; always paired with text) */
+  --color-pass: #0F6B4B;
+  --color-pass-bg: #E6F6EF;
+  --color-warn: #8A5300;
+  --color-warn-bg: #FEF5E4;
+  --color-danger: #A62626;
+  --color-danger-bg: #FCEAEA;
+  --color-unknown: #475866;
+  --color-unknown-bg: #EDF2F5;
+
+  /* Typography */
+  --font-sans: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', Menlo, Consolas, monospace;
+
+  /* 8px Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Layout */
+  --max-width: 1280px;
+  --reading-width: 820px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-sm: 0 1px 3px rgba(6, 47, 70, 0.08);
+  --shadow-md: 0 6px 20px rgba(6, 47, 70, 0.10);
+  --focus-ring: 0 0 0 3px rgba(8, 124, 131, 0.35);
+}

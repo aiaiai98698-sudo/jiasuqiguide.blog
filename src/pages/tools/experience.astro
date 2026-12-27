@@ -1,0 +1,360 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '独立工具', href: '/tools/experience/' },
+  { name: '体验记录', href: '/tools/experience/' },
+];
+---
+<BaseLayout
+  title="网络加速使用前后体验记录工具｜本地对照与CSV/JSON导出｜加速器指南"
+  description="在本地浏览器双列记录使用加速器前后的延迟、丢包、抖动与上下行速率，自动校验测试条件一致性、保留变差负值并支持本地导出 CSV 与 JSON。"
+  canonicalPath="/tools/experience/"
+  pageType="WebApplication"
+  breadcrumbs={breadcrumbs}
+  currentPath="/tools/experience/"
+>
+  <div class="container tool-page" data-pagefind-filter="分类:工具">
+    <nav class="breadcrumb" aria-label="面包屑导航" data-pagefind-ignore="all">
+      <a href="/">首页</a><span>/</span><span>独立工具</span><span>/</span><span aria-current="page">体验记录</span>
+    </nav>
+
+    <header class="tool-hero">
+      <h1>使用前后个人体验记录工具</h1>
+      <p class="tool-lead">
+        本工具仅用于记录您主动测得并输入的体验数据，<strong>不会在未授权条件下自动探测设备或外部网络</strong>，默认不向任何服务器上传。请勿在此输入订阅链接、账号密码、认证 Token 或敏感个人隐私信息。
+      </p>
+      <div class="badge-row">
+        <span class="badge badge-sea">纯本地记录</span>
+        <span class="badge badge-pass">保留负值不隐藏变差</span>
+        <span class="badge badge-warn">条件不一致时禁止因果归因</span>
+      </div>
+    </header>
+
+    <div class="callout" style="margin-bottom:20px;">
+      <label class="inline-check" style="font-weight:700;">
+        <input type="checkbox" id="exp-persist-toggle" />
+        允许在当前浏览器本地（localStorage）暂存我的记录（关闭即不落盘，随时可一键彻底清除）
+      </label>
+    </div>
+
+    <form id="exp-form" class="exp-grid" novalidate>
+      <section class="card">
+        <h2 style="margin-top:0; font-size:1.12rem;">左列：使用前（裸连基线）</h2>
+        <div class="field-stack">
+          <label><span>使用场景</span><input type="text" id="b-scene" value="电脑游戏" /></label>
+          <label><span>测试目标（如游戏区服/会议区域）</span><input type="text" id="b-target" value="东京区服（示例输入）" /></label>
+          <label><span>设备与系统</span><input type="text" id="b-device" value="Desktop PC / Windows 11" /></label>
+          <label><span>接入网络类型</span>
+            <select id="b-net">
+              <option value="有线光纤">有线光纤</option>
+              <option value="Wi-Fi 5GHz">Wi-Fi 5GHz</option>
+              <option value="Wi-Fi 2.4GHz">Wi-Fi 2.4GHz</option>
+              <option value="5G 移动网络">5G 移动网络</option>
+              <option value="校园网/办公网">校园网/办公网</option>
+            </select>
+          </label>
+          <div class="num-grid">
+            <label><span>延迟 (ms)</span><input type="number" id="b-lat" value="60" min="0" step="0.1" /></label>
+            <label><span>抖动 (ms)</span><input type="number" id="b-jit" value="12" min="0" step="0.1" /></label>
+            <label><span>丢包率 (%)</span><input type="number" id="b-loss" value="3" min="0" max="100" step="0.1" /></label>
+            <label><span>下载 (Mbps)</span><input type="number" id="b-down" value="100" min="0" step="0.1" /></label>
+            <label><span>上传 (Mbps)</span><input type="number" id="b-up" value="30" min="0" step="0.1" /></label>
+          </div>
+          <label><span>主观体验备注（禁止填订阅/密码）</span><input type="text" id="b-note" value="晚间偶发瞬移" /></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 style="margin-top:0; font-size:1.12rem;">右列：使用后（开启服务对照）</h2>
+        <div class="field-stack">
+          <label><span>使用场景</span><input type="text" id="a-scene" value="电脑游戏" /></label>
+          <label><span>测试目标（保持与左列一致）</span><input type="text" id="a-target" value="东京区服（示例输入）" /></label>
+          <label><span>设备与系统（保持与左列一致）</span><input type="text" id="a-device" value="Desktop PC / Windows 11" /></label>
+          <label><span>接入网络类型（保持与左列一致）</span>
+            <select id="a-net">
+              <option value="有线光纤">有线光纤</option>
+              <option value="Wi-Fi 5GHz">Wi-Fi 5GHz</option>
+              <option value="Wi-Fi 2.4GHz">Wi-Fi 2.4GHz</option>
+              <option value="5G 移动网络">5G 移动网络</option>
+              <option value="校园网/办公网">校园网/办公网</option>
+            </select>
+          </label>
+          <div class="num-grid">
+            <label><span>延迟 (ms)</span><input type="number" id="a-lat" value="45" min="0" step="0.1" /></label>
+            <label><span>抖动 (ms)</span><input type="number" id="a-jit" value="5" min="0" step="0.1" /></label>
+            <label><span>丢包率 (%)</span><input type="number" id="a-loss" value="1" min="0" max="100" step="0.1" /></label>
+            <label><span>下载 (Mbps)</span><input type="number" id="a-down" value="110" min="0" step="0.1" /></label>
+            <label><span>上传 (Mbps)</span><input type="number" id="a-up" value="32" min="0" step="0.1" /></label>
+          </div>
+          <label><span>主观体验与环境差异备注</span><input type="text" id="a-note" value="同时间段对照样本" /></label>
+        </div>
+      </section>
+    </form>
+
+    <div class="exp-actions">
+      <button type="button" class="btn btn-volt" id="exp-calc-btn">计算并写入对照列表</button>
+      <button type="button" class="btn btn-outline" id="exp-csv-btn">本地导出 CSV</button>
+      <button type="button" class="btn btn-outline" id="exp-json-btn">本地导出 JSON</button>
+      <button type="button" class="btn btn-outline" id="exp-clear-btn">一键清空全部记录</button>
+    </div>
+
+    <section class="card" id="exp-result" aria-live="polite"></section>
+
+    <section class="card" style="margin-top:20px;" id="exp-history-wrap">
+      <h2 style="margin-top:0; font-size:1.1rem;">已记录样本清单（仅存本地会话）</h2>
+      <div id="exp-history-body">暂无保存记录。点击上方“计算并写入对照列表”即可追加。</div>
+    </section>
+
+    <noscript>
+      <div class="callout" style="margin-top:20px;">
+        <strong>无 JavaScript 计算说明：</strong>延迟/抖动/丢包变化 = 基线 − 使用后（正为改善，负为变差，丢包优先以“个百分点”报告）；下载/上传变化 = 使用后 − 基线；仅当设备、网络类型与测试目标完全一致时允许做出对照判断。
+      </div>
+    </noscript>
+  </div>
+</BaseLayout>
+
+<script>
+  import {
+    compareExperienceSamples,
+    containsSensitiveCredential,
+    exportSamplesToCSV,
+    type ExperienceSample,
+  } from '../../utils/experience';
+
+  const STORAGE_KEY = 'accelguide_local_experience_samples_v1';
+  const persistToggle = document.getElementById('exp-persist-toggle') as HTMLInputElement;
+  const resultEl = document.getElementById('exp-result')!;
+  const historyBody = document.getElementById('exp-history-body')!;
+
+  let savedSamples: ExperienceSample[] = [];
+
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) {
+      savedSamples = JSON.parse(raw);
+      persistToggle.checked = true;
+    }
+  } catch {
+    savedSamples = [];
+  }
+
+  function numOrNull(id: string): number | null {
+    const v = (document.getElementById(id) as HTMLInputElement).value.trim();
+    if (v === '') return null;
+    const n = Number(v);
+    return Number.isFinite(n) ? n : null;
+  }
+
+  function readPair(): { before: ExperienceSample; after: ExperienceSample } {
+    const now = new Date().toISOString();
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'Asia/Shanghai';
+    const bDevRaw = (document.getElementById('b-device') as HTMLInputElement).value.trim();
+    const aDevRaw = (document.getElementById('a-device') as HTMLInputElement).value.trim();
+    const [bDev, bOs = '未知系统'] = bDevRaw.split('/').map((s) => s.trim());
+    const [aDev, aOs = '未知系统'] = aDevRaw.split('/').map((s) => s.trim());
+
+    const before: ExperienceSample = {
+      sampleId: `B-${Date.now()}`,
+      timestamp: now,
+      timezone: tz,
+      scenario: (document.getElementById('b-scene') as HTMLInputElement).value.trim(),
+      target: (document.getElementById('b-target') as HTMLInputElement).value.trim(),
+      device: bDev || '未填',
+      operatingSystem: bOs,
+      networkType: (document.getElementById('b-net') as HTMLSelectElement).value,
+      serviceMode: 'BEFORE',
+      measurementMethod: '用户主动输入',
+      latencyMs: numOrNull('b-lat'),
+      jitterMs: numOrNull('b-jit'),
+      packetLossPct: numOrNull('b-loss'),
+      downloadMbps: numOrNull('b-down'),
+      uploadMbps: numOrNull('b-up'),
+      subjectiveExperience: (document.getElementById('b-note') as HTMLInputElement).value.trim(),
+    };
+
+    const after: ExperienceSample = {
+      sampleId: `A-${Date.now()}`,
+      timestamp: now,
+      timezone: tz,
+      scenario: (document.getElementById('a-scene') as HTMLInputElement).value.trim(),
+      target: (document.getElementById('a-target') as HTMLInputElement).value.trim(),
+      device: aDev || '未填',
+      operatingSystem: aOs,
+      networkType: (document.getElementById('a-net') as HTMLSelectElement).value,
+      serviceMode: 'AFTER',
+      measurementMethod: '用户主动输入',
+      latencyMs: numOrNull('a-lat'),
+      jitterMs: numOrNull('a-jit'),
+      packetLossPct: numOrNull('a-loss'),
+      downloadMbps: numOrNull('a-down'),
+      uploadMbps: numOrNull('a-up'),
+      subjectiveExperience: (document.getElementById('a-note') as HTMLInputElement).value.trim(),
+    };
+
+    return { before, after };
+  }
+
+  function persistIfAllowed() {
+    try {
+      if (persistToggle.checked) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(savedSamples));
+      } else {
+        localStorage.removeItem(STORAGE_KEY);
+      }
+    } catch {
+      // ignore storage quota errors
+    }
+  }
+
+  function renderHistory() {
+    if (savedSamples.length === 0) {
+      historyBody.innerHTML = '<p style="margin:0; color:var(--color-ink-muted);">暂无保存记录。</p>';
+      return;
+    }
+    historyBody.innerHTML = `
+      <div class="table-wrap" style="margin:0;">
+        <table>
+          <thead><tr><th>阶段</th><th>目标</th><th>网络</th><th>延迟(ms)</th><th>抖动(ms)</th><th>丢包(%)</th><th>下载/上传(Mbps)</th></tr></thead>
+          <tbody>
+            ${savedSamples
+              .map(
+                (s) => `
+              <tr>
+                <td><span class="badge ${s.serviceMode === 'BEFORE' ? 'badge-unknown' : 'badge-aqua'}">${s.serviceMode === 'BEFORE' ? '使用前' : '使用后'}</span></td>
+                <td>${s.target}</td>
+                <td>${s.networkType}</td>
+                <td class="num">${s.latencyMs ?? '—'}</td>
+                <td class="num">${s.jitterMs ?? '—'}</td>
+                <td class="num">${s.packetLossPct ?? '—'}</td>
+                <td class="num">${s.downloadMbps ?? '—'} / ${s.uploadMbps ?? '—'}</td>
+              </tr>`
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>`;
+  }
+
+  function runCalc(append: boolean) {
+    const { before, after } = readPair();
+    const combinedText = `${before.target} ${before.subjectiveExperience} ${after.target} ${after.subjectiveExperience}`;
+    if (containsSensitiveCredential(combinedText)) {
+      resultEl.innerHTML = '<p class="badge badge-danger">检测到疑似订阅链接、令牌或密码凭据，系统已拒绝保存，请清除敏感内容后重试。</p>';
+      return;
+    }
+
+    if (append) {
+      savedSamples.push(before, after);
+      persistIfAllowed();
+      renderHistory();
+    }
+
+    const pairCount = Math.max(1, Math.floor(savedSamples.length / 2));
+    const res = compareExperienceSamples(before, after, pairCount);
+    const dirBadge = (d: string) =>
+      d === 'IMPROVED' ? 'badge-pass' : d === 'WORSENED' ? 'badge-danger' : 'badge-unknown';
+
+    // Build visual before vs after SVG bar comparison (latency, jitter, packetLoss)
+    const chartRows = [
+      { label: '往返延迟 (ms)', b: before.latencyMs ?? 0, a: after.latencyMs ?? 0, dir: res.latency.direction },
+      { label: '网络抖动 (ms)', b: before.jitterMs ?? 0, a: after.jitterMs ?? 0, dir: res.jitter.direction },
+      { label: '丢包率 (%)', b: before.packetLossPct ?? 0, a: after.packetLossPct ?? 0, dir: res.packetLoss.direction },
+    ];
+    const svgBars = `<svg viewBox="0 0 640 165" width="640" height="165" role="img" aria-label="使用前后指标可视化对比图" style="margin:12px 0; max-width:100%;">
+      ${chartRows
+        .map((r, i) => {
+          const y = 10 + i * 52;
+          const maxV = Math.max(r.b, r.a, 1);
+          const wb = Math.round((r.b / maxV) * 320);
+          const wa = Math.round((r.a / maxV) * 320);
+          const afterColor = r.dir === 'WORSENED' ? '#A62626' : '#087C83';
+          return `<g transform="translate(0, ${y})">
+            <text x="0" y="16" font-size="13" font-weight="700" fill="#101C25">${r.label}</text>
+            <rect x="135" y="2" width="${wb}" height="14" rx="3" fill="#8EA4B2" />
+            <text x="${142 + wb}" y="14" font-size="12" fill="#354754">前: ${r.b}</text>
+            <rect x="135" y="20" width="${wa}" height="14" rx="3" fill="${afterColor}" />
+            <text x="${142 + wa}" y="32" font-size="12" font-weight="700" fill="${afterColor}">后: ${r.a}</text>
+          </g>`;
+        })
+        .join('')}
+    </svg>`;
+
+    resultEl.innerHTML = `
+      <h2 style="margin-top:0; font-size:1.15rem;">对照分析结果与可视化对比图</h2>
+      ${
+        !res.comparable
+          ? `<div class="callout callout-warn"><strong>条件不一致警告（禁止直接得出因果改善结论）：</strong><ul style="margin:6px 0 0;">${res.mismatchReasons.map((r) => `<li>${r}</li>`).join('')}</ul></div>`
+          : `<p><span class="badge badge-pass">测试设备、系统、网络类型与目标一致，具备单次对照资格</span></p>`
+      }
+      ${svgBars}
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>指标</th><th>使用前</th><th>使用后</th><th>变化结果（保留负值）</th></tr></thead>
+          <tbody>
+            ${[res.latency, res.jitter, res.packetLoss, res.download, res.upload]
+              .map(
+                (m) => `
+              <tr>
+                <td><strong>${m.metric}</strong></td>
+                <td class="num">${m.before ?? '缺失'}</td>
+                <td class="num">${m.after ?? '缺失'}</td>
+                <td><span class="badge ${dirBadge(m.direction)}">${m.displayText}</span></td>
+              </tr>`
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.84rem; color:var(--color-ink-muted); margin-bottom:0;">${res.sampleWarning} 以上为您手动录入的个人记录，不等同于本站独立实测成绩。</p>
+    `;
+  }
+
+  function downloadFile(content: string, filename: string, mime: string) {
+    const blob = new Blob([content], { type: mime });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  document.getElementById('exp-calc-btn')?.addEventListener('click', () => runCalc(true));
+  document.getElementById('exp-csv-btn')?.addEventListener('click', () => {
+    const list = savedSamples.length > 0 ? savedSamples : Object.values(readPair());
+    downloadFile(exportSamplesToCSV(list), 'accelguide-experience-records.csv', 'text/csv;charset=utf-8');
+  });
+  document.getElementById('exp-json-btn')?.addEventListener('click', () => {
+    const list = savedSamples.length > 0 ? savedSamples : Object.values(readPair());
+    downloadFile(JSON.stringify(list, null, 2), 'accelguide-experience-records.json', 'application/json');
+  });
+  document.getElementById('exp-clear-btn')?.addEventListener('click', () => {
+    savedSamples = [];
+    try { localStorage.removeItem(STORAGE_KEY); } catch {}
+    renderHistory();
+    resultEl.innerHTML = '<p style="margin:0;">已清空全部本地体验记录。</p>';
+  });
+  persistToggle.addEventListener('change', persistIfAllowed);
+
+  renderHistory();
+  runCalc(false);
+</script>
+
+<style>
+  .tool-page { padding-block: var(--space-8) var(--space-16); }
+  .tool-hero { margin-bottom: var(--space-5); }
+  .tool-lead { max-width: 74ch; color: var(--color-ink-secondary); }
+  .badge-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .exp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+  .field-stack { display: flex; flex-direction: column; gap: 10px; }
+  .field-stack label { display: flex; flex-direction: column; gap: 4px; font-size: 0.84rem; font-weight: 600; color: var(--color-deep-sea); }
+  .field-stack input, .field-stack select { padding: 8px 10px; border: 1px solid var(--color-border-strong); border-radius: 4px; font-size: 0.92rem; background: var(--color-warm-white); font-family: inherit; }
+  .num-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; }
+  .exp-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-block: 16px; }
+  .inline-check { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; cursor: pointer; }
+  @media (max-width: 860px) {
+    .exp-grid { grid-template-columns: 1fr; }
+  }
+</style>

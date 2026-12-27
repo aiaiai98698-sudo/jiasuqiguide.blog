@@ -1,0 +1,36 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+import { SITE_CONFIG } from '../config/site';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '更新记录', href: '/updates/' },
+];
+---
+<TopicLayout
+  title="网站更新记录与版本日志｜加速器指南"
+  description="记录加速器指南（jiasuqiguide.blog）的数据快照更新、原创研究复算、工具迭代与内容核查历史，拒绝无实质内容的日期刷新。"
+  h1="更新记录与版本日志"
+  canonicalPath="/updates/"
+  categoryLabel="研究"
+  contentLevel="A 治理说明"
+  evidenceBadge="真实工程变更日志"
+  answerFirst="本站拒绝通过批量替换年份或修改日期来伪造更新。以下仅记录真实发生的数据导入、原创研究复算、工具功能上线与核验状态变化。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '研究方法', href: '/methodology/' },
+    { title: '原创研究中心', href: '/research/' },
+    { title: '联系纠错', href: '/contact/' },
+  ]}
+>
+  <h2>2026-12-27｜V4.1 首期完整工程基线建成</h2>
+  <ul>
+    <li>完成 79 家机场品牌（推广资料 34 家、非推广收录 45 家）与 560 行原始套餐价格记录基线导入（快照 <code>SNAP-2026-12-27-BASELINE</code>）。</li>
+    <li>完成 28 份代理客户端档案结构化导入，并在 <code>/clients/</code> 完成软件授权费用与官方入口整理。</li>
+    <li>完成全站 3 组 24 个固定 SEO 专题上线，其中 <code>/billing/</code>（收费方式）完成超万字去重原创核心支柱。</li>
+    <li>完成三项原创研究：79 家品牌计费方式复算（确认 <code>33 / 79</code> 即 41.77% 同时出现 <code>/年</code> 与 <code>/次</code>）、7 场景有效使用成本模型与 22 字段体验前后对照方法论。</li>
+    <li>上线三项核心交互工具（需求自测、计费对比、本地体验记录）、五项嵌入式辅助计算器与 Pagefind 中文全文检索。</li>
+    <li>完成商业推广开关隔离测试与 45 家非推广品牌零推广链接隔离校验；完成光速云（JC-001）深度档案（链接与优惠码标记待真人核验）。</li>
+  </ul>
+  <p>基线版本号：<code>{SITE_CONFIG.version}</code>｜最新复核日期：<code>{SITE_CONFIG.researchBaselineDate}</code></p>
+</TopicLayout>

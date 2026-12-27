@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" width="260" height="56" role="img" aria-label="加速器指南 AccelGuide">
+  <g transform="translate(2, 4)">
+    <rect width="48" height="48" rx="10" fill="#062F46"/>
+    <path d="M26 6 L39 33 L16 33 Z" fill="#FCFBF7"/>
+    <path d="M23 11 L10 33 L19 33 Z" fill="#087C83"/>
+    <path d="M27 15 L30 23 L27 29 L24 23 Z" fill="#062F46"/>
+    <path d="M27 15 L30 23 L27 21.5 Z" fill="#D7FB55"/>
+    <path d="M7 38 C13 34, 19 34, 24 37 C29 40, 35 40, 41 36" fill="none" stroke="#BCEDEA" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="62" y="27" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, sans-serif" font-size="22" font-weight="800" fill="#062F46" letter-spacing="0.5">加速器指南</text>
+  <text x="63" y="45" font-family="SFMono-Regular, ui-monospace, monospace" font-size="12" font-weight="600" fill="#087C83" letter-spacing="0.3">jiasuqiguide.blog</text>
+</svg>

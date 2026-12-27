@@ -1,0 +1,38 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import TransferTimeTool from '../../components/tools/TransferTimeTool.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '使用场景', href: '/scenes/pc/' },
+  { name: '大文件传输', href: '/scenes/transfer/' },
+];
+---
+<TopicLayout
+  title="大文件上传与下载耗时估算｜Mbps/MB/s 换算、AI 素材协作与吞吐分析｜加速器指南"
+  description="严格区分 Mbps 与 MB/s、GB 与 GiB，内置大文件传输耗时估算器，结合 AI 工具、AI 短剧与漫剧大体积视频工程协作上传场景解释协议开销与持续速度差异。"
+  h1="大文件传输耗时怎么算：单位换算、协议开销与创作协作预算"
+  canonicalPath="/scenes/transfer/"
+  categoryLabel="使用场景"
+  contentLevel="A 实用工具专题"
+  evidenceBadge="标准单位换算 + 创作场景融合"
+  answerFirst="估算大文件（如 AI 视频生成成品、AI 短剧/漫剧分镜工程包、云盘备份或大型镜像）上传下载耗时时，首要防错是换算单位：1 MB/s = 8 Mbps，1 GiB ≈ 1.0737 GB。例如 10 GB 文件在 100 Mbps（12.5 MB/s）理论纯耗时为 13 分 20 秒，但计入 TCP/TLS 加密、小文件碎片与服务器限速后，实际耗时通常会多出 10%–30% 以上。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '流量倍率计算器', href: '/traffic/multiplier/' },
+    { title: '收费方式与大流量选档', href: '/billing/' },
+    { title: '网络测速方法', href: '/quality/speed/' },
+    { title: '客户端与软件工具说明', href: '/clients/' },
+  ]}
+>
+  <h2>一、交互式大文件传输耗时估算器</h2>
+  <TransferTimeTool />
+
+  <h2>二、为什么实际传输总比理论算得慢？</h2>
+  <ul>
+    <li><strong>位（bit）与字节（Byte）混淆：</strong>宽带运营商宣传的“500M 宽带”单位是 Mbps（兆比特每秒），换算成下载软件显示的 MB/s 需要除以 8，理论极限为 62.5 MB/s。</li>
+    <li><strong>十进制 GB 与二进制 GiB 差值：</strong>硬盘与网络传输多采用十进制（1 GB = 10⁹ 字节），而 Windows 资源管理器常按二进制 GiB（1 GiB = 2³⁰ 字节）显示，两者相差约 7.37%。</li>
+    <li><strong>海量零散小文件开销：</strong>上传 1 个 10 GB 压缩包远快于直接上传 10,000 张总计 10 GB 的 AI 漫剧分镜序列帧，因为每个文件都会反复触发元数据握手与校检延迟。</li>
+    <li><strong>云端协作与 AI 短剧工作流提醒：</strong>依据本站融合的软件工具、AI 创作与短剧制作知识资料，团队跨设备同步 4K 渲染素材、模型权重与剪辑工程时，应优先打包归档、采用支持断点续传与分片并发的官方同步客户端，并在经过代理节点传输前先核对月度流量余额与节点倍率，防止一次批量上传瞬间清空全月额度。</li>
+  </ul>
+</TopicLayout>

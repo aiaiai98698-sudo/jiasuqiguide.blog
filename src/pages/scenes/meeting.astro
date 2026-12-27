@@ -1,0 +1,72 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import { MEETING_DEEP_SECTIONS } from '../../content/scenes/meeting-deep';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '使用场景', href: '/scenes/pc/' },
+  { name: '视频会议', href: '/scenes/meeting/' },
+];
+
+const faqs = [
+  {
+    question: '家里宽带下载有 300 Mbps，为什么 Zoom / Teams 开会时别人总说我声音断续、画面糊？',
+    answer: '视频会议卡顿的头号瓶颈往往不是下载速度，而是持续上传带宽不足、Wi-Fi 抖动（Jitter）或上行缓冲膨胀（Bufferbloat）。家庭宽带上下行严重不对称，若有人同时上传云盘或无线干扰严重，音视频上行流会最先受损。',
+  },
+  {
+    question: 'Zoom 1080p 高清视频会议除了网速，还有哪些官方硬件和设置限制？',
+    answer: '根据 Zoom 官方 KB0083105 与系统要求文档，发送 1080p 群组视频除了需要约 3.8 Mbps 上行与 3.0 Mbps 下行外，还要求相应授权账号类型、Intel i7 四核物理核心或同等 AMD 处理器，且必须关闭虚拟背景。',
+  },
+  {
+    question: '视频会议卡顿应该直接买加速器吗？',
+    answer: '不建议直接买。请先按会议前六步 SOP 检查有线直连、暂停云盘上传、关闭虚拟背景；跨国企业会议应优先核对公司合规专线或官方接入区域，切勿用未知个人代理传输涉密会议。',
+  },
+];
+---
+<TopicLayout
+  title="视频会议卡顿怎么查？Zoom 官方 KB0083105 带宽、上行抖动与会前排查指南｜加速器指南"
+  description="依据 Zoom 官方文档 KB0083105 深度拆解视频会议上传/下载带宽、CPU 与虚拟背景硬前提、家庭上行缓冲膨胀排查与会前六步零失误 SOP。"
+  h1="视频会议卡顿怎么查：带宽需求、抖动与会前核查清单"
+  canonicalPath="/scenes/meeting/"
+  categoryLabel="使用场景"
+  contentLevel="A 专业深度专题"
+  evidenceBadge="Zoom 官方文档 KB0083105 实时核对"
+  answerFirst="视频会议（如 Zoom、Microsoft Teams、Google Meet、腾讯会议）对网络的真正考验不是“下载峰值”，而是“持续稳定的上传带宽、低抖动与低丢包”。参照 2026-12-27 核对的 Zoom 官方文档（KB0083105），1080p 群组视频要求上行约 3.8 Mbps、下行约 3.0 Mbps，且要求四核以上主流 CPU 与关闭虚拟背景。"
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  relatedLinks={[
+    { title: '网络抖动怎么测试与解读', href: '/quality/jitter/' },
+    { title: '网络丢包率怎么看', href: '/quality/loss/' },
+    { title: '使用前后体验记录工具', href: '/tools/experience/' },
+    { title: '网络测速与负载延迟排查', href: '/quality/speed/' },
+  ]}
+>
+  {MEETING_DEEP_SECTIONS.map((sec) => (
+    <section id={sec.id}>
+      <h2>{sec.heading}</h2>
+      {sec.paragraphs.map((p) => (
+        <p>{p}</p>
+      ))}
+      {sec.id === 'meeting-zoom-prereq' && (
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>会议形态与画质</th>
+                <th>建议上传带宽（上行）</th>
+                <th>建议下载带宽（下行）</th>
+                <th>体验敏感重点</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>纯音频语音会议（VoIP）</td><td class="num">约 60–80 kbps</td><td class="num">约 60–80 kbps</td><td>极度敏感于丢包与突发抖动</td></tr>
+              <tr><td>一对一高清视频（720p）</td><td class="num">约 1.2 Mbps</td><td class="num">约 1.2 Mbps</td><td>保持持续稳定上行与低延迟</td></tr>
+              <tr><td>一对一 / 群组全高清（1080p）</td><td class="num">约 3.8 Mbps</td><td class="num">约 3.0 Mbps</td><td>需合规账号等级、i7 四核+ CPU 并关闭虚拟背景</td></tr>
+              <tr><td>仅屏幕共享（静态幻灯片）</td><td class="num">约 50–75 kbps</td><td class="num">约 50–75 kbps</td><td>共享动画或视频窗口时码率会成倍攀升</td></tr>
+            </tbody>
+          </table>
+        </div>
+      )}
+    </section>
+  ))}
+</TopicLayout>

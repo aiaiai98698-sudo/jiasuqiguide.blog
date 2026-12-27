@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-27",
+  "gaps": [
+    {
+      "taskId": "UPG-P0-01",
+      "priority": "P0",
+      "issue": "光速云原始推广链接与优惠码 AMM 尚未人工核验实时结算页",
+      "action": "真人核对结算页价格、优惠码适用范围与退款政策后更新 commercial.json"
+    },
+    {
+      "taskId": "UPG-P1-01",
+      "priority": "P1",
+      "issue": "Google 马来西亚简体中文与 Bing 中国大陆首轮 20 词排名快照缺失",
+      "action": "通过授权站长平台或合规人工采样按模板导入 data-private/serp/import-template.csv"
+    },
+    {
+      "taskId": "UPG-P1-02",
+      "priority": "P1",
+      "issue": "79 家品牌官方退款政策与精确流量重置时区大量为未知",
+      "action": "分批查核重点品牌官网条款页并写入带日期证据的新版本快照"
+    }
+  ]
+}

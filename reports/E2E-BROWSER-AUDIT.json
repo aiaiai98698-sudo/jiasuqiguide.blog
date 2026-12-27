@@ -1,0 +1,125 @@
+{
+  "checkedAt": "2026-12-27",
+  "distDir": "dist",
+  "labMetricsNote": "Laboratory headless Chromium timing only; NOT real-user field CrUX RUM data.",
+  "labMetrics": {
+    "domContentLoadedMs": 150,
+    "loadEventMs": 351,
+    "fcpMs": 536
+  },
+  "consoleErrors": [],
+  "failedRequests": [],
+  "checks": [
+    {
+      "name": "Homepage core elements",
+      "status": "PASS",
+      "detail": "H1=\"你需要哪种加速器？\", Topics=24, Metric=\"33 / 79\", BrokenImgs=0"
+    },
+    {
+      "name": "Viewport desktop-1440x1000 overflow",
+      "status": "PASS",
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "Viewport desktop-1280x900 overflow",
+      "status": "PASS",
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "Viewport tablet-768x1024 overflow",
+      "status": "PASS",
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "Viewport mobile-390x844 overflow",
+      "status": "PASS",
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "Viewport mobile-360x800 overflow",
+      "status": "PASS",
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "All 24 SEO topics reachable",
+      "status": "PASS",
+      "detail": "24/24 HTTP 200 with H1"
+    },
+    {
+      "name": "Needs Self-Test journey & NO_NEED_NOW verdict",
+      "status": "PASS",
+      "detail": "Initial=\"可以考虑官方试用，并按频率核算真实成本\", NoIssue=\"暂时不需要购买\""
+    },
+    {
+      "name": "Billing Comparison, 0-day edge & 560-plan DB picker",
+      "status": "PASS",
+      "detail": "0天显示不可计算，年付标示不可单月买，成功从560库导入非推广品牌魔戒"
+    },
+    {
+      "name": "Experience Recorder delta & condition mismatch",
+      "status": "PASS",
+      "detail": "前后变化与条件不一致校验通过"
+    },
+    {
+      "name": "Aux Tool 1: Multiplier anti-double-multiply",
+      "status": "PASS",
+      "detail": "已计费流量口径（不重复乘倍率）：计费消耗保持 20.00 GB，按 2× 反推原始实际传输量约为 10.00 GB。"
+    },
+    {
+      "name": "Aux Tool 2: Reset Calendar UNKNOWN rule",
+      "status": "PASS",
+      "detail": "未知规则（禁止擅自推断刷新日）\n\n服务商未披露明确重置机制时，不得推定为自然月 1 日或购买日。请核查控制台账单页的刷新时间、到期时间与扣款时间。"
+    },
+    {
+      "name": "Aux Tool 3: Video Traffic 8Mbps*2h=7.20GB",
+      "status": "PASS",
+      "detail": "模拟输入结果：8 Mbps × 3600 × 2 小时 ÷ 8000 = 7.20 GB（约 6.71 GiB）。\n\n说明：若叠加 2 倍率节点计费，面板计费流"
+    },
+    {
+      "name": "Aux Tool 4: Transfer Time estimator",
+      "status": "PASS",
+      "detail": "默认示例（10 GB @ 100 Mbps）：理论纯耗时约 13 分 20 秒（800 秒）；计入 10%–30% 协议与波动开销约 14 分 40 秒 ～ 1"
+    },
+    {
+      "name": "Aux Tool 5: Live Stream Upload Budget",
+      "status": "PASS",
+      "detail": "默认模拟示例（6000 + 160 kbps，1.5× 余量）：总码率 6.16 Mbps，建议稳定持续上行带宽 ≥ 9.24 Mbps，每小时上行流量约 2."
+    },
+    {
+      "name": "Pagefind Chinese & Brand Search",
+      "status": "PASS",
+      "detail": "{\"光速云\":20,\"计时加速器\":20,\"流量重置\":20,\"延迟高\":20,\"视频会议\":10,\"永久C套餐\":10,\"99元年付\":20,\"Android\":20}"
+    },
+    {
+      "name": "Guangsuyun deep review page",
+      "status": "PASS",
+      "detail": "7档套餐与未核验披露完整"
+    },
+    {
+      "name": "Open data, /llms.txt, /rss.xml, /plans/ pagination & /clients/ios/",
+      "status": "PASS",
+      "detail": "llms=200, rss=200, csv=200, plansPage1Rows=50"
+    },
+    {
+      "name": "Real HTTP 404 & noindex",
+      "status": "PASS",
+      "detail": "status=404, robots=noindex, nofollow"
+    },
+    {
+      "name": "No-JavaScript static HTML readability",
+      "status": "PASS",
+      "detail": "Static main text length=18073 chars"
+    },
+    {
+      "name": "Zero browser console errors",
+      "status": "PASS",
+      "detail": "count=0"
+    },
+    {
+      "name": "Zero failed static resource requests",
+      "status": "PASS",
+      "detail": "count=0"
+    }
+  ],
+  "allPassed": true
+}

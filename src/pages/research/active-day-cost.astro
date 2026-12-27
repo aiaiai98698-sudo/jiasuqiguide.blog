@@ -1,0 +1,85 @@
+---
+import TopicLayout from '../../layouts/TopicLayout.astro';
+import ActiveDayCostChart from '../../components/charts/ActiveDayCostChart.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '原创研究中心', href: '/research/' },
+  { name: '有效使用成本', href: '/research/active-day-cost/' },
+];
+
+const cases = [
+  { name: '1. 周末游戏玩家', pattern: '每周 2 天，每次 3 小时（4 周观察期 = 8 天 / 24 小时）', spend: '假设包月 24 元', daily: '3.00 元/日', hourly: '1.00 元/时', note: '20 天闲置（闲置日占比 71.43%）；可对比可暂停计时包消耗速度。' },
+  { name: '2. 每天短时使用', pattern: '每周 7 天，每次 1 小时（4 周 = 28 天 / 28 小时）', spend: '假设包月 25 元', daily: '0.89 元/日', hourly: '0.89 元/时', note: '闲置日为 0%；高频率下周期订阅的日均摊薄优势显著。' },
+  { name: '3. 假期集中使用', pattern: '仅节假日连续 7 天，每天 6 小时（4 周 = 7 天 / 42 小时）', spend: '假设包月 25 元', daily: '3.57 元/日', hourly: '0.60 元/时', note: '日成本高但单小时成本低；需核对短期高强度流量是否撞上额度上限。' },
+  { name: '4. 临时出差应急', pattern: '4 周内仅使用 3 天，每次 3 小时（3 天 / 9 小时）', spend: '假设包月 25 元', daily: '8.33 元/日', hourly: '2.78 元/时', note: '包月闲置率 89.29%；此时一次性不限时小流量包或按需计时更值得纳入对照。' },
+  { name: '5. 长期高频办公', pattern: '每周 5 天，每天 8 小时（4 周 = 20 天 / 160 小时）', spend: '假设月付 34 元', daily: '1.70 元/日', hourly: '0.21 元/时', note: '重点从单价转向抖动稳定性、上行带宽与故障备用线路。' },
+  { name: '6. 一次性流量包留存', pattern: '147 元/次 共 247 GB，首月实际用 30 GB', spend: '实际首付 147 元', daily: '首月摊销 17.85 元', hourly: '剩余 217 GB 未计浪费', note: '跨期尚未使用的 217 GB 权益不可自动计为浪费，但必须计入首付占用与有效期风险。' },
+  { name: '7. 家庭多设备共享', pattern: '3 台设备每周 7 天交替使用，叠加付费客户端 20 元', spend: '周期费 68 元 + 软件首期 20 元', daily: '3.14 元/日（首期含软件）', hourly: '视总并发时长而定', note: '必须将额外客户端/路由器成本计入首期总拥有成本，并核对并发限制条款。' },
+];
+---
+<TopicLayout
+  title="使用频率与有效支出成本研究｜相同价格在不同人群中的真实单日与小时成本｜加速器指南"
+  description="通过可复算公式拆解相同标价的加速器在周末游戏、每日短时、假期集中、临时出差、长期办公、一次性流量与家庭多设备7类场景下的有效使用日与小时成本。"
+  h1="原创研究二：使用频率与有效支出成本模型"
+  canonicalPath="/research/active-day-cost/"
+  categoryLabel="研究"
+  contentLevel="S+ 原创研究"
+  evidenceBadge="公开规则模型（模拟输入）"
+  answerFirst="标称月价相同的加速服务，对不同使用频率人群的真实负担可相差近 10 倍。在 4 周（28 天，不等同于自然月）观察期内，若实际使用 0 天，有效日成本严格记为“不可计算”（禁止输出 Infinity 或 NaN）；跨期尚未耗尽的一次性流量或可暂停时长不得自动视为浪费，须分别列出实际首付与剩余余额。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '计费对比交互计算器', href: '/tools/billing/' },
+    { title: '收费方式万字完整指南', href: '/billing/' },
+    { title: '原创研究一：79 家品牌计费调查', href: '/research/billing-models/' },
+  ]}
+>
+  <h2>一、核心计算公式与变量定义</h2>
+  <p>为确保所有试算结果可独立复核，本研究公开全部核心变量与五项基础公式：</p>
+  <ul>
+    <li><strong>有效使用日成本</strong> = 期间实际总支出 ÷ 实际使用天数（实际使用天数为 0 时显示“不可计算”）。</li>
+    <li><strong>有效使用小时成本</strong> = 期间实际总支出 ÷ 有效使用小时（实际小时为 0 时显示“不可计算”）。</li>
+    <li><strong>使用日占比</strong> = 实际使用天数 ÷ 观察周期天数。</li>
+    <li><strong>闲置日占比</strong> = (观察周期天数 − 实际使用天数) ÷ 观察周期天数。</li>
+    <li><strong>有效流量成本</strong> = 期间实际总支出 ÷ 实际使用流量（已计费流量与原始传输量须按节点倍率区分）。</li>
+  </ul>
+  <p>
+    <strong>重要口径约束：</strong>“期间实际总支出”在首期须单列客户端软件授权费（例如 iOS 付费应用或路由器硬件投入）与订阅首付；4 周（28 天）观察期仅作为标准化模拟窗口，不得恒定解释为自然月（28–31 天）。
+  </p>
+
+  <h2>二、不同频率模拟对照图表</h2>
+  <ActiveDayCostChart />
+
+  <h2>三、七类独立使用场景模拟案例（均标记为模拟输入）</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>场景类型</th>
+          <th>模拟输入条件</th>
+          <th>支出假设</th>
+          <th>有效使用日成本</th>
+          <th>有效小时成本</th>
+          <th>核心解释与限制</th>
+        </tr>
+      </thead>
+      <tbody>
+        {cases.map((c) => (
+          <tr>
+            <td><strong>{c.name}</strong></td>
+            <td>{c.pattern}</td>
+            <td>{c.spend}</td>
+            <td class="num"><strong>{c.daily}</strong></td>
+            <td class="num">{c.hourly}</td>
+            <td>{c.note}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>四、为什么不能宣称某一种计费方式必然更划算？</h2>
+  <p>
+    计时包依赖明确的暂停规则与长期有效期；包月/年付依赖高频稳定使用与较低的闲置率；一次性流量包依赖可控的流量消耗、低倍率节点与可接受的运营周期风险。任何脱离“每周使用天数、每次时长、流量规模与条款核对”的单一结论都是片面的。请直接前往 <a href="/tools/billing/">计费对比工具</a> 输入您自己的使用习惯与报价进行试算。
+  </p>
+</TopicLayout>

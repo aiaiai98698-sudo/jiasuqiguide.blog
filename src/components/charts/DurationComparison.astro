@@ -1,0 +1,43 @@
+---
+const rows = [
+  { dim: '核心计费单位', duration: '分钟或小时（按实际开启时长扣减）', periodic: '天/月/季/年（按自然时间流逝）', onetime: '总流量额度（GB/TB，按消耗扣减）' },
+  { dim: '暂停机制', duration: '部分支持手动暂停；须核对最低扣费与赠送时长规则', periodic: '通常不可暂停，未使用天数随到期失效', onetime: '不按月重置，闲置日不扣流量（受总有效期制约）' },
+  { dim: '首次付款门槛', duration: '常以小时包（如 500–9000 小时）一次性结算', periodic: '月付门槛低；年付折算低但一次性首付高', onetime: '按整包总额一次性付费，不可拆为单月买' },
+  { dim: '最易踩坑点', duration: '误把“赠送不可暂停时长”当成可暂停时长，或忘记手动暂停', periodic: '只看年付折合月均，忽略实际首付、刷新日与自动续费', onetime: '把“共 247GB”误读为“每月 247GB”，或忽略高倍率节点消耗' },
+  { dim: '低频场景适配度', duration: '高（前提：确认可暂停且有效期内能用完）', periodic: '偏低（闲置日占比高，推高有效使用日成本）', onetime: '高（前提：单次用量可控且有效期内能覆盖需求）' },
+];
+---
+<figure class="chart-card">
+  <h3 class="chart-title">三类主流加速计费模式结构对照</h3>
+  <p class="chart-sub">依据公开规则与 79 家资料模型整理｜对比范围：按时长 vs 按周期 vs 按流量</p>
+  <div class="table-wrap" style="margin-bottom:8px;">
+    <table>
+      <thead>
+        <tr>
+          <th>核对维度</th>
+          <th>按时长（计时）</th>
+          <th>按周期（包月/季/年）</th>
+          <th>按流量（一次性/按量）</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr>
+            <td><strong>{r.dim}</strong></td>
+            <td>{r.duration}</td>
+            <td>{r.periodic}</td>
+            <td>{r.onetime}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <figcaption class="chart-foot">说明：不同产品类别（如游戏专线计时加速器与机场代理流量套餐）解决的网络层问题不同，本表仅做计费结构对照，不代表可直接互替。</figcaption>
+</figure>
+
+<style>
+  .chart-card { margin: 24px 0; padding: 20px; background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+  .chart-title { margin: 0 0 4px; font-size: 1.06rem; }
+  .chart-sub { margin: 0 0 12px; font-size: 0.82rem; color: var(--color-ink-muted); }
+  .chart-foot { font-size: 0.82rem; color: var(--color-ink-muted); }
+</style>

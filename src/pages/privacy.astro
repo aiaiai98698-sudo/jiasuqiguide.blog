@@ -1,0 +1,37 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+
+const breadcrumbs = [
+  { name: '首页', href: '/' },
+  { name: '隐私说明', href: '/privacy/' },
+];
+---
+<TopicLayout
+  title="隐私与本地数据处理说明｜加速器指南"
+  description="说明加速器指南静态站点的零默认收集原则、体验记录工具纯前端本地保存选项、敏感凭据拦截机制及私有资料构建隔离策略。"
+  h1="隐私保护与本地数据处理说明"
+  canonicalPath="/privacy/"
+  categoryLabel="研究"
+  contentLevel="A 治理说明"
+  evidenceBadge="零默认收集 · 纯前端运算"
+  answerFirst="加速器指南为纯静态网站，不要求注册账号，不设置登录追踪。需求自测、计费对比、流量倍率、重置日历与体验记录等全部交互工具均在您自己的浏览器本地运行，默认不向服务器上传任何输入内容。"
+  breadcrumbs={breadcrumbs}
+  relatedLinks={[
+    { title: '体验记录工具（本地开关与一键清除）', href: '/tools/experience/' },
+    { title: '关于本站', href: '/about/' },
+    { title: '联系纠错', href: '/contact/' },
+  ]}
+>
+  <h2>一、交互工具的本地数据边界</h2>
+  <ul>
+    <li><strong>需求自测与计费计算器：</strong>所有选项与数值仅在当前页面内存中即时计算，刷新或关闭页面即清空，不上传、不建档。</li>
+    <li><strong>体验记录工具：</strong>默认仅存于当前会话；只有当您主动勾选“允许在当前浏览器本地（localStorage）暂存”后才会写入本地存储，并可随时通过“一键清空全部记录”彻底删除。</li>
+    <li><strong>敏感凭据拦截：</strong>请勿在本站任何输入框填写代理订阅链接、账号密码、Token、API 密钥或真实个人身份信息；体验记录工具内置正则校验，发现疑似凭据字符会自动拒绝保存。</li>
+    <li><strong>不做未授权网络探测：</strong>本站页面不会自动扫描或探测您的局域网设备与外部服务器。</li>
+  </ul>
+
+  <h2>二、工程私有资料隔离</h2>
+  <p>
+    站点的原始私有资料与内部审计台账存放在独立私有目录，静态构建与 Pagefind 索引流程经过自动化隐私扫描校验，确保不会将私有原始文档、未审核草稿、测试标记或任何个人凭据打包进入公开 HTML 与搜索索引。
+  </p>
+</TopicLayout>

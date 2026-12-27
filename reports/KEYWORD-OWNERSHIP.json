@@ -1,0 +1,38 @@
+[
+  {
+    "intentId": "INT-01",
+    "existingSite": "airporttop.com（规划）",
+    "existingURL": "NOT_RUN",
+    "candidateSite": "jiasuqiguide.blog",
+    "candidateURL": "/recommend/",
+    "userTask": "新用户判断有没有必要买加速器及按场景分流产品类别",
+    "differenceEvidence": "本站以“允许不购买”和场景需求自测为核心，不做主观综合排行",
+    "collisionRisk": "LOW",
+    "decision": "OWN_BY_JIASUQIGUIDE",
+    "reviewDate": "2026-12-27"
+  },
+  {
+    "intentId": "INT-02",
+    "existingSite": "jichangchoice.com（规划）",
+    "existingURL": "NOT_RUN",
+    "candidateSite": "jiasuqiguide.blog",
+    "candidateURL": "/billing/",
+    "userTask": "拆解按小时暂停、包月、年付首付与一次性流量计费机制",
+    "differenceEvidence": "万字原创计费机制研究与 33/79 数据复算，不重复单纯条件筛选页",
+    "collisionRisk": "LOW",
+    "decision": "OWN_BY_JIASUQIGUIDE",
+    "reviewDate": "2026-12-27"
+  },
+  {
+    "intentId": "INT-03",
+    "existingSite": "jiasuqiclash.com（规划）",
+    "existingURL": "NOT_RUN",
+    "candidateSite": "jiasuqiguide.blog",
+    "candidateURL": "/clients/",
+    "userTask": "对比客户端软件额外授权费用与购买门槛",
+    "differenceEvidence": "聚焦软件费用与服务边界，不承担完整代理规则与内核级排障教程",
+    "collisionRisk": "LOW",
+    "decision": "OWN_BY_JIASUQIGUIDE",
+    "reviewDate": "2026-12-27"
+  }
+]
